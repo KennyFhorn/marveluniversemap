@@ -3,11 +3,11 @@
 import { useState } from 'react';
 import type { Graph, Title } from '@/lib/types';
 
-type Props = { title: Title; graph: Graph; spoilers: boolean; onPick: (id: string) => void; onClose: () => void };
+type Props = { title: Title; graph: Graph; spoilers: boolean; onPick: (id: string) => void; onCharacter: (id: string) => void; onClose: () => void };
 type Tease = { key: string; other: string | null; text: string; slot: string; theory?: boolean; oneSource?: boolean };
 const SLOT: Record<string, string> = { mid: 'mid-credits', end: 'after the full credits', both: 'mid and end credits' };
 
-export default function Panel({ title, graph, spoilers, onPick, onClose }: Props) {
+export default function Panel({ title, graph, spoilers, onPick, onCharacter, onClose }: Props) {
   const [revealed, setRevealed] = useState(false);
   const show = spoilers || revealed;
   const name = (id: string) => graph.nodes.find((n) => n.id === id)?.title ?? id;
@@ -60,6 +60,17 @@ export default function Panel({ title, graph, spoilers, onPick, onClose }: Props
         </div>
         <button onClick={onClose} aria-label="Close" className="self-start rounded px-2 text-lg hover:bg-white/10">×</button>
       </div>
+
+      <section>
+        <h3 className="mb-1 text-xs uppercase tracking-wider text-slate-400">Characters</h3>
+        <div className="flex flex-wrap gap-1">
+          {graph.characters.filter((c) => c.titles.includes(title.id) || (show && c.credits.includes(title.id))).map((c) => (
+            <button key={c.id} onClick={() => onCharacter(c.id)} className="rounded bg-white/10 px-1.5 text-xs hover:bg-red-600">
+              {c.name}{c.credits.includes(title.id) && <span className="text-red-300"> (end credits)</span>}
+            </button>
+          ))}
+        </div>
+      </section>
 
       {!show && (out.length > 0 || into.length > 0 || crossovers.length > 0) && (
         <button onClick={() => setRevealed(true)} className="rounded-md bg-red-600 py-1 font-semibold hover:bg-red-500">

@@ -1,6 +1,7 @@
 // Builds data/graph.json from data/titles.mjs, adding IMDb IDs (Wikidata) and poster thumbnails (Wikipedia).
 import fs from 'node:fs';
 import { titles, storyOrder, credits, crossovers } from '../data/titles.mjs';
+import { buildCharacters } from './characters.mjs';
 
 const UA = { headers: { 'User-Agent': 'marveluniversemap-fan-project/0.1' } };
 const get = async (url) => {
@@ -18,6 +19,20 @@ for (let i = 0; i < titles.length; i += 40) {
   for (const r of [...(d.query.normalized ?? []), ...(d.query.redirects ?? [])])
     for (const [k, v] of resolved) if (v === r.from) resolved.set(k, r.to);
   for (const [k, v] of resolved) pages.set(k, d.query.pages.find((p) => p.title === v));
+}
+
+// Article text is fetched separately: the API caps how much content one request returns.
+const text = new Map();
+for (let i = 0; i < titles.length; i += 20) {
+  const batch = titles.slice(i, i + 20).map((t) => t.wiki);
+  const d = await get('https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=revisions&rvprop=content&rvslots=main&titles=' + encodeURIComponent(batch.join('|')));
+  for (const want of batch) {
+    let title = want;
+    for (const r of [...(d.query.normalized ?? []), ...(d.query.redirects ?? [])]) if (title === r.from) title = r.to;
+    const content = d.query.pages.find((p) => p.title === title)?.revisions?.[0]?.slots.main.content;
+    if (content) text.set(want, content);
+    else console.log('no article text:', want);
+  }
 }
 
 const qids = [...new Set([...pages.values()].map((p) => p?.pageprops?.wikibase_item).filter(Boolean))];
@@ -54,7 +69,12 @@ for (const c of credits) if (c.to) links.push({ source: c.from, target: c.to, ki
 for (const c of crossovers) links.push({ source: c.from, target: c.to, kind: 'crossover', text: c.text });
 const loose = credits.filter((c) => !c.to).map(({ from, slot, text }) => ({ from, slot, text }));
 
-fs.writeFileSync(new URL('../data/graph.json', import.meta.url), JSON.stringify({ nodes, links, loose }, null, 1));
+const { characters, teams } = buildCharacters(byDate.filter((t) => text.has(t.wiki)).map((t) => [t.id, text.get(t.wiki)]));
+console.log(`${characters.length} characters, ${characters.filter((c) => c.titles.length + c.credits.length > 1).length} in two or more titles`);
+const noCast = byDate.filter((t) => !characters.some((c) => c.titles.includes(t.id))).map((t) => t.id);
+console.log('no cast found:', noCast.join(' ') || 'none');
+
+fs.writeFileSync(new URL('../data/graph.json', import.meta.url), JSON.stringify({ nodes, links, loose, characters, teams }, null, 1));
 console.log(`${nodes.length} titles, ${links.length} links, ${loose.length} loose threads`);
 console.log('no IMDb id:', nodes.filter((n) => !n.imdb).map((n) => n.id).join(' ') || 'none');
 console.log('no poster:', nodes.filter((n) => !n.poster).map((n) => n.id).join(' ') || 'none');

@@ -17,3 +17,12 @@ create table if not exists loose_threads (
   source text not null references titles(id),
   data jsonb not null
 );
+create table if not exists characters (
+  id text primary key,
+  name text not null,
+  data jsonb not null
+);
+create table if not exists teams (
+  name text primary key,
+  data jsonb not null
+);
