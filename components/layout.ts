@@ -5,7 +5,7 @@ export type Order = 'release' | 'story';
 type Pos = { x: number; y: number; z: number };
 
 // Fixed positions for the two structured views; the "web" view lets the physics engine decide.
-export function positions(nodes: Title[], layout: LayoutName, order: Order): Map<string, Pos> {
+export function positions(nodes: Title[], layout: LayoutName, order: Order, cols = 9): Map<string, Pos> {
   const out = new Map<string, Pos>();
   if (layout === 'web') return out;
   const key = (n: Title) => (order === 'story' ? (n.storyOrder ?? 1000 + n.releaseOrder) : n.releaseOrder);
@@ -24,7 +24,6 @@ export function positions(nodes: Title[], layout: LayoutName, order: Order): Map
   const layer = (n: Title) => (n.universe === 'legacy' ? 2 : n.type === 'film' ? 0 : 1);
   for (const depth of [0, 1, 2]) {
     const row = sorted.filter((n) => layer(n) === depth);
-    const cols = 9;
     const rows = Math.ceil(row.length / cols);
     row.forEach((n, i) => {
       const r = Math.floor(i / cols);

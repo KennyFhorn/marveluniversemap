@@ -2,6 +2,9 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://marveluniversemap.vercel.app'),
+  openGraph: { type: 'website', siteName: 'Marvel Universe Map', url: '/' },
+  twitter: { card: 'summary_large_image' },
   title: 'Marvel Universe Map (unofficial fan project)',
   description: 'Every Marvel film and Disney+ series as a 3D web: release order, story order and end-credit teases.',
   applicationName: 'Marvel Map',
