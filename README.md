@@ -11,6 +11,9 @@ An unofficial fan project: every MCU film and Disney+ series (plus the other stu
 
 Spoiler text stays hidden until you reveal it.
 
+Search by title, character, actor, team or year, or pick from the character drop-down; matching titles light up.
+Characters come from each article's cast section; end-credit appearances, teams and spelling merges are in `data/cameos.mjs`.
+
 ## Stack
 Next.js, Tailwind CSS, react-force-graph (three.js), Neon Postgres. Without `DATABASE_URL` the app uses `data/graph.json`.
 

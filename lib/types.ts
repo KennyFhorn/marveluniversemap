@@ -7,4 +7,7 @@ export type Title = {
 };
 export type Link = { source: string; target: string; kind: Kind; slot?: string; text?: string; theory?: boolean; oneSource?: boolean };
 export type Loose = { from: string; slot: string; text: string };
-export type Graph = { nodes: Title[]; links: Link[]; loose: Loose[] };
+// `titles` comes from cast lists; `credits` are titles where the character only shows up in a mid or end-credit scene.
+export type Character = { id: string; name: string; aliases: string[]; actors: string[]; titles: string[]; credits: string[] };
+export type Team = { name: string; members: string[] };
+export type Graph = { nodes: Title[]; links: Link[]; loose: Loose[]; characters: Character[]; teams: Team[] };

@@ -7,7 +7,9 @@ import * as THREE from 'three';
 import type { Graph, Kind, Link, Title } from '@/lib/types';
 import { CARD_H, CARD_W, drawCard } from './card';
 import { positions, type LayoutName, type Order } from './layout';
+import CharacterMenu from './CharacterMenu';
 import Panel from './Panel';
+import { filterFor, search, type Suggestion } from './search';
 
 export const STRINGS: Record<Kind, { label: string; color: string; curve: number }> = {
   release: { label: 'Release order', color: '#38bdf8', curve: 0 },
@@ -41,6 +43,8 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
   const [selected, setSelected] = useState<string | null>(null);
   const [spoilers, setSpoilers] = useState(false);
   const [query, setQuery] = useState('');
+  const [picked, setPicked] = useState<{ kind: Suggestion['kind']; key: string } | null>(null);
+  const [cameos, setCameos] = useState(true);
   const [menu, setMenu] = useState(() => window.innerWidth > 768);
   const [size, setSize] = useState({ width: window.innerWidth, height: window.innerHeight });
   const [images, setImages] = useState(0);
@@ -113,9 +117,36 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     return ids;
   }, [selected, graph.links, on]);
 
-  const touches = (l: GraphLink) => !selected || endId(l.source) === selected || endId(l.target) === selected;
+  const found = useMemo(() => (picked ? null : search(graph, query, cameos)), [graph, picked, query, cameos]);
+  const filter = useMemo(() => (picked ? filterFor(graph, picked.kind, picked.key, cameos) : (found?.filter ?? null)), [graph, picked, found, cameos]);
+  // A search or character pick decides what is lit; otherwise the clicked title and its neighbors are.
+  const lit = filter?.titles ?? near;
+  const dim = filter ? 0.07 : 0.18;
+
+  const touches = (l: GraphLink) =>
+    filter ? filter.titles.has(endId(l.source)) && filter.titles.has(endId(l.target))
+      : !selected || endId(l.source) === selected || endId(l.target) === selected;
+
+  const pick = (kind: Suggestion['kind'], key: string) => {
+    setSelected(null);
+    setQuery('');
+    setPicked({ kind, key });
+    if (kind === 'title') focus(key);
+  };
+  const clear = () => { setPicked(null); setQuery(''); };
+
+  // Bring the lit titles into view after a pick.
+  useEffect(() => {
+    if (!picked || picked.kind === 'title') return;
+    const ids = filterFor(graph, picked.kind, picked.key, cameos).titles;
+    if (ids.size < 2) { const [only] = ids; if (only) focus(only); return; }
+    const timer = setTimeout(() => fg.current?.zoomToFit(900, 60, (n: GraphNode) => ids.has(n.id)), 100);
+    return () => clearTimeout(timer);
+    // focus changes with the layout; refitting on that alone would fight the user's camera.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [picked, cameos, layout, dims]);
   const linkColor = (l: GraphLink) => (touches(l) ? STRINGS[l.kind].color : '#1e293b');
-  const linkWidth = (l: GraphLink) => (selected && touches(l) ? 2.5 : l.kind === 'credits' ? 1.4 : 0.7);
+  const linkWidth = (l: GraphLink) => ((selected || filter) && touches(l) ? 2.5 : l.kind === 'credits' ? 1.4 : 0.7);
 
   const focus = useCallback((id: string) => {
     setSelected(id);
@@ -157,8 +188,9 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     fg.current?.zoomToFit(800, 40);
   };
 
-  const results = query.trim()
-    ? graph.nodes.filter((n) => n.title.toLowerCase().includes(query.trim().toLowerCase())).slice(0, 8)
+  const litTitles = filter
+    ? graph.nodes.filter((n) => filter.titles.has(n.id)).sort((a, b) =>
+        order === 'story' ? (a.storyOrder ?? 999) - (b.storyOrder ?? 999) : a.releaseOrder - b.releaseOrder)
     : [];
   const current = graph.nodes.find((n) => n.id === selected);
 
@@ -194,7 +226,8 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
           linkOpacity={0.55}
           nodeThreeObject={(n: GraphNode) => {
             const material = new THREE.SpriteMaterial({ map: card(n).texture, transparent: true });
-            material.opacity = near && !near.has(n.id) ? 0.18 : 1;
+            material.opacity = lit && !lit.has(n.id) ? dim : 1;
+            material.depthWrite = material.opacity === 1;
             const sprite = new THREE.Sprite(material);
             sprite.scale.set(30, (30 * CARD_H) / CARD_W, 1);
             return sprite;
@@ -207,7 +240,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
           linkWidth={linkWidth}
           autoPauseRedraw={false}
           nodeCanvasObject={(n: GraphNode, ctx: CanvasRenderingContext2D) => {
-            ctx.globalAlpha = near && !near.has(n.id) ? 0.18 : 1;
+            ctx.globalAlpha = lit && !lit.has(n.id) ? dim : 1;
             ctx.drawImage(card(n).canvas, n.x! - 15, n.y! - 25, 30, (30 * CARD_H) / CARD_W);
             ctx.globalAlpha = 1;
           }}
@@ -229,13 +262,37 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
         </div>
         {menu && (
           <>
-            <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Find a title…"
+            <input value={query} onChange={(e) => { setPicked(null); setQuery(e.target.value); }}
+              onKeyDown={(e) => e.key === 'Escape' && clear()}
+              placeholder="Title, character, actor, team, year…" aria-label="Search the map"
               className="rounded-md border border-white/15 bg-slate-900 px-2 py-1 outline-none focus:border-red-500" />
-            {results.map((n) => (
-              <button key={n.id} onClick={() => { focus(n.id); setQuery(''); }} className="truncate rounded px-2 text-left hover:bg-white/10">
-                {n.title} <span className="text-slate-500">{n.released.slice(0, 4)}</span>
-              </button>
-            ))}
+            <CharacterMenu graph={graph} cameos={cameos} onPick={pick} />
+            {filter && (
+              <div className="rounded-md border border-red-600/60 bg-red-950/30 p-2">
+                <div className="flex justify-between gap-2">
+                  <span className="font-semibold">{filter.label}: {filter.titles.size} {filter.titles.size === 1 ? 'title' : 'titles'}</span>
+                  <button onClick={clear} aria-label="Clear highlight" className="rounded px-1 hover:bg-white/10">×</button>
+                </div>
+                {found && found.suggestions.length > 1 && (
+                  <div className="mt-1 flex max-h-24 flex-wrap gap-1 overflow-y-auto">
+                    {found.suggestions.slice(0, 12).map((x) => (
+                      <button key={x.kind + x.key} onClick={() => pick(x.kind, x.key)} className="rounded bg-white/10 px-1.5 text-xs hover:bg-red-600">
+                        {x.label} <span className="text-slate-400">{x.kind}</span>
+                      </button>
+                    ))}
+                  </div>
+                )}
+                <ul className="mt-1 max-h-40 overflow-y-auto">
+                  {litTitles.map((n) => (
+                    <li key={n.id}>
+                      <button onClick={() => focus(n.id)} className="w-full truncate rounded px-1 text-left hover:bg-white/10">
+                        {n.title} {filter.creditOnly.has(n.id) && <span className="text-xs text-red-400">end credits</span>}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
             <Toggle value={dims} onChange={setDims} options={[['3d', '3D'], ['2d', '2D']]} />
             <Toggle value={layout} onChange={setLayout} options={[['web', 'Web'], ['spiral', 'Spiral'], ['layers', 'Layers']]} />
             <p className="text-xs text-slate-400">Number and arrange by</p>
@@ -252,7 +309,11 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
               <input type="checkbox" checked={spoilers} onChange={() => setSpoilers(!spoilers)} className="accent-red-600" />
               Show all spoilers
             </label>
-            <button onClick={() => { setSelected(null); fg.current?.zoomToFit(800, 40); }} className="rounded-md border border-white/15 py-1 hover:bg-white/10">
+            <label className="flex cursor-pointer items-center gap-2">
+              <input type="checkbox" checked={cameos} onChange={() => setCameos(!cameos)} className="accent-red-600" />
+              Count end-credit appearances
+            </label>
+            <button onClick={() => { setSelected(null); clear(); fg.current?.zoomToFit(800, 40); }} className="rounded-md border border-white/15 py-1 hover:bg-white/10">
               Show whole map
             </button>
             <p className="text-xs leading-snug text-slate-500">
@@ -263,7 +324,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
         )}
       </header>
 
-      {current && <Panel key={current.id} title={current} graph={graph} spoilers={spoilers} onPick={focus} onClose={() => setSelected(null)} />}
+      {current && <Panel key={current.id} title={current} graph={graph} spoilers={spoilers} onPick={focus} onCharacter={(id) => pick('character', id)} onClose={() => setSelected(null)} />}
     </main>
   );
 }

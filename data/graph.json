@@ -2294,5 +2294,9332 @@
    "slot": "mid",
    "text": "Ultron has kept Jocasta's data drive."
   }
+ ],
+ "characters": [
+  {
+   "id": "aarondavis",
+   "name": "Aaron Davis",
+   "aliases": [],
+   "actors": [
+    "Donald Glover"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "abilashtandon",
+   "name": "Abilash Tandon",
+   "aliases": [
+    "\"Norm Gentilucci\""
+   ],
+   "actors": [
+    "Asif Ali"
+   ],
+   "titles": [
+    "wandavision",
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "abraham",
+   "name": "Abraham",
+   "aliases": [],
+   "actors": [
+    "Abraham Attah"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "abrahamerskine",
+   "name": "Abraham Erskine",
+   "aliases": [],
+   "actors": [
+    "Stanley Tucci"
+   ],
+   "titles": [
+    "captain-america"
+   ],
+   "credits": []
+  },
+  {
+   "id": "abrahamwhistler",
+   "name": "Abraham Whistler",
+   "aliases": [],
+   "actors": [
+    "Kris Kristofferson"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "achilleokyriaco",
+   "name": "Achilleo Kyriaco",
+   "aliases": [],
+   "actors": [
+    "Thomas Cokenias"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "achilles",
+   "name": "Achilles",
+   "aliases": [],
+   "actors": [
+    "Adam Gold"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "adam",
+   "name": "Adam",
+   "aliases": [],
+   "actors": [
+    "Lou Taylor Pucci"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "adamwarlock",
+   "name": "Adam Warlock",
+   "aliases": [],
+   "actors": [
+    "Will Poulter"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "adriantoomes",
+   "name": "Adrian Toomes",
+   "aliases": [
+    "Vulture"
+   ],
+   "actors": [
+    "Michael Keaton"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "agathaharkness",
+   "name": "Agatha Harkness",
+   "aliases": [],
+   "actors": [
+    "Kathryn Hahn"
+   ],
+   "titles": [
+    "wandavision",
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "aisha",
+   "name": "Aisha",
+   "aliases": [],
+   "actors": [
+    "Mehwish Hayat"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ajak",
+   "name": "Ajak",
+   "aliases": [],
+   "actors": [
+    "Salma Hayek"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "akeya",
+   "name": "Akeya",
+   "aliases": [],
+   "actors": [
+    "Patricia Belcher"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "alansaunders",
+   "name": "Alan Saunders",
+   "aliases": [],
+   "actors": [
+    "Felix Torrez-Ponce"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "alansteverud",
+   "name": "Alan Steverud",
+   "aliases": [],
+   "actors": [
+    "Ty Jones"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "aldrichkillian",
+   "name": "Aldrich Killian",
+   "aliases": [],
+   "actors": [
+    "Guy Pearce"
+   ],
+   "titles": [
+    "iron-man-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "alekseisytsevich",
+   "name": "Aleksei Sytsevich",
+   "aliases": [
+    "The Rhino"
+   ],
+   "actors": [
+    "Paul Giamatti"
+   ],
+   "titles": [
+    "amazing-spider-man-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "aletaogord",
+   "name": "Aleta Ogord",
+   "aliases": [],
+   "actors": [
+    "Michelle Yeoh"
+   ],
+   "titles": [
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "alexanderpierce",
+   "name": "Alexander Pierce",
+   "aliases": [],
+   "actors": [
+    "Robert Redford"
+   ],
+   "titles": [
+    "winter-soldier",
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "alexeishostakov",
+   "name": "Alexei Shostakov",
+   "aliases": [
+    "Red Guardian"
+   ],
+   "actors": [
+    "David Harbour"
+   ],
+   "titles": [
+    "black-widow",
+    "thunderbolts",
+    "marvel-zombies",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "algrim",
+   "name": "Algrim",
+   "aliases": [
+    "Kurse"
+   ],
+   "actors": [
+    "Adewale Akinnuoye-Agbaje"
+   ],
+   "titles": [
+    "dark-world"
+   ],
+   "credits": []
+  },
+  {
+   "id": "alice",
+   "name": "Alice",
+   "aliases": [],
+   "actors": [
+    "Elizabeth Anweis"
+   ],
+   "titles": [
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "alicewugulliver",
+   "name": "Alice Wu-Gulliver",
+   "aliases": [],
+   "actors": [
+    "Ali Ahn"
+   ],
+   "titles": [
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "amadeuscho",
+   "name": "Amadeus Cho",
+   "aliases": [],
+   "actors": [
+    "Aleks Le"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "americachavez",
+   "name": "America Chavez",
+   "aliases": [],
+   "actors": [
+    "Xochitl Gomez"
+   ],
+   "titles": [
+    "multiverse-of-madness"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ammit",
+   "name": "Ammit",
+   "aliases": [],
+   "actors": [
+    "Saba Mubarak"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ancientone",
+   "name": "Ancient One",
+   "aliases": [],
+   "actors": [
+    "Tilda Swinton"
+   ],
+   "titles": [
+    "doctor-strange",
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "andrelincoln",
+   "name": "Andre Lincoln",
+   "aliases": [],
+   "actors": [
+    "Matte Martinez"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "aneka",
+   "name": "Aneka",
+   "aliases": [],
+   "actors": [
+    "Michaela Coel"
+   ],
+   "titles": [
+    "wakanda-forever"
+   ],
+   "credits": []
+  },
+  {
+   "id": "angeldust",
+   "name": "Angel Dust",
+   "aliases": [],
+   "actors": [
+    "Gina Carano"
+   ],
+   "titles": [
+    "deadpool"
+   ],
+   "credits": []
+  },
+  {
+   "id": "angeladeltoro",
+   "name": "Angela del Toro",
+   "aliases": [
+    "White Tiger"
+   ],
+   "actors": [
+    "Camila Rodriguez"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "angiekim",
+   "name": "Angie Kim",
+   "aliases": [],
+   "actors": [
+    "Ruibo Qian"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "anitolov",
+   "name": "Anitolov",
+   "aliases": [],
+   "actors": [
+    "Goran Kostić"
+   ],
+   "titles": [
+    "ant-man-wasp"
+   ],
+   "credits": []
+  },
+  {
+   "id": "annemariehoag",
+   "name": "Anne Marie Hoag",
+   "aliases": [],
+   "actors": [
+    "Tyne Daly"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "antonmogart",
+   "name": "Anton Mogart",
+   "aliases": [],
+   "actors": [
+    "Gaspard Ulliel"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "antoniadreykov",
+   "name": "Antonia Dreykov",
+   "aliases": [
+    "Taskmaster"
+   ],
+   "actors": [
+    "Olga Kurylenko"
+   ],
+   "titles": [
+    "black-widow",
+    "thunderbolts"
+   ],
+   "credits": []
+  },
+  {
+   "id": "arashmerati",
+   "name": "Arash Merati",
+   "aliases": [],
+   "actors": [
+    "Pej Vahdat"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "arianaiacovou",
+   "name": "Ariana Iacovou",
+   "aliases": [],
+   "actors": [
+    "Annie Parisse"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "armandduquesneiii",
+   "name": "Armand Duquesne III",
+   "aliases": [],
+   "actors": [
+    "Simon Callow"
+   ],
+   "titles": [
+    "hawkeye"
+   ],
+   "credits": []
+  },
+  {
+   "id": "arnimzola",
+   "name": "Arnim Zola",
+   "aliases": [],
+   "actors": [
+    "Toby Jones"
+   ],
+   "titles": [
+    "captain-america",
+    "winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "artemissledge",
+   "name": "Artemis Sledge",
+   "aliases": [],
+   "actors": [
+    "Katherine LaNasa"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "arthurharrow",
+   "name": "Arthur Harrow",
+   "aliases": [],
+   "actors": [
+    "Ethan Hawke"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "arthurrobbins",
+   "name": "Arthur Robbins",
+   "aliases": [],
+   "actors": [
+    "Paul Calderón"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "arthursledge",
+   "name": "Arthur Sledge",
+   "aliases": [],
+   "actors": [
+    "Daniel Gerroll"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "artiemaddicks",
+   "name": "Artie Maddicks",
+   "aliases": [],
+   "actors": [
+    "Bryce Hodgson"
+   ],
+   "titles": [
+    "x2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "asha",
+   "name": "Asha",
+   "aliases": [],
+   "actors": [
+    "Erica Luttrell"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "attlass",
+   "name": "Att-Lass",
+   "aliases": [],
+   "actors": [
+    "Algenis Pérez Soto"
+   ],
+   "titles": [
+    "captain-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "attuma",
+   "name": "Attuma",
+   "aliases": [],
+   "actors": [
+    "Alex Livinalli"
+   ],
+   "titles": [
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "augustuspugliese",
+   "name": "Augustus Pugliese",
+   "aliases": [
+    "Augustus \"Pug\" Pugliese"
+   ],
+   "actors": [
+    "Josh Segarra"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "avastarr",
+   "name": "Ava Starr",
+   "aliases": [
+    "Ghost"
+   ],
+   "actors": [
+    "Hannah John-Kamen"
+   ],
+   "titles": [
+    "ant-man-wasp",
+    "thunderbolts",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ayesha",
+   "name": "Ayesha",
+   "aliases": [],
+   "actors": [
+    "Elizabeth Debicki"
+   ],
+   "titles": [
+    "guardians-3",
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ayo",
+   "name": "Ayo",
+   "aliases": [],
+   "actors": [
+    "Florence Kasumba"
+   ],
+   "titles": [
+    "infinity-war",
+    "falcon-winter-soldier",
+    "wakanda-forever"
+   ],
+   "credits": []
+  },
+  {
+   "id": "azarel",
+   "name": "Azarel",
+   "aliases": [],
+   "actors": [
+    "Eugenie Bondurant"
+   ],
+   "titles": [
+    "werewolf-by-night"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bkai",
+   "name": "B'Kai",
+   "aliases": [],
+   "actors": [
+    "Larry Herron"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "babygroot",
+   "name": "Baby Groot",
+   "aliases": [],
+   "actors": [
+    "Vin Diesel"
+   ],
+   "titles": [
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "barasso",
+   "name": "Barasso",
+   "aliases": [],
+   "actors": [
+    "Daniel J. Watts"
+   ],
+   "titles": [
+    "werewolf-by-night"
+   ],
+   "credits": []
+  },
+  {
+   "id": "basha",
+   "name": "Basha",
+   "aliases": [],
+   "actors": [
+    "Jacques Colimon"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "baskinrobbins",
+   "name": "Baskin-Robbins",
+   "aliases": [],
+   "actors": [
+    "Gregg Turkington"
+   ],
+   "titles": [
+    "quantumania"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bastiancooper",
+   "name": "Bastian Cooper",
+   "aliases": [
+    "Muse"
+   ],
+   "actors": [
+    "Hunter Doohan"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bburich",
+   "name": "BB Urich",
+   "aliases": [],
+   "actors": [
+    "Genneya Walton"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bedlam",
+   "name": "Bedlam",
+   "aliases": [],
+   "actors": [
+    "Terry Crews"
+   ],
+   "titles": [
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bengrimm",
+   "name": "Ben Grimm",
+   "aliases": [
+    "The Thing"
+   ],
+   "actors": [
+    "Ebon Moss-Bachrach"
+   ],
+   "titles": [
+    "fantastic-four",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "benparker",
+   "name": "Ben Parker",
+   "aliases": [],
+   "actors": [
+    "Cliff Robertson",
+    "Martin Sheen"
+   ],
+   "titles": [
+    "spider-man",
+    "amazing-spider-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "benurich",
+   "name": "Ben Urich",
+   "aliases": [],
+   "actors": [
+    "Joe Pantoliano"
+   ],
+   "titles": [
+    "daredevil"
+   ],
+   "credits": []
+  },
+  {
+   "id": "benjaminhochberg",
+   "name": "Benjamin Hochberg",
+   "aliases": [],
+   "actors": [
+    "John Benjamin Hickey"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "benjaminpoindexter",
+   "name": "Benjamin Poindexter",
+   "aliases": [
+    "Benjamin \"Dex\" Poindexter",
+    "Bullseye"
+   ],
+   "actors": [
+    "Wilson Bethel"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bentleywittman",
+   "name": "Bentley Wittman",
+   "aliases": [],
+   "actors": [
+    "Paul F. Tompkins"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "berto",
+   "name": "Berto",
+   "aliases": [],
+   "actors": [
+    "Roberto Lopez"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "beto",
+   "name": "Beto",
+   "aliases": [],
+   "actors": [
+    "Samuel Adewunmi"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bettybrant",
+   "name": "Betty Brant",
+   "aliases": [],
+   "actors": [
+    "Angourie Rice"
+   ],
+   "titles": [
+    "homecoming",
+    "no-way-home"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bettyross",
+   "name": "Betty Ross",
+   "aliases": [],
+   "actors": [
+    "Jennifer Connelly",
+    "Liv Tyler"
+   ],
+   "titles": [
+    "hulk",
+    "incredible-hulk",
+    "brave-new-world"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bigdonovan",
+   "name": "Big Donovan",
+   "aliases": [],
+   "actors": [
+    "Leilani Barrett"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "billfoster",
+   "name": "Bill Foster",
+   "aliases": [],
+   "actors": [
+    "Laurence Fishburne"
+   ],
+   "titles": [
+    "ant-man-wasp"
+   ],
+   "credits": []
+  },
+  {
+   "id": "billmetzger",
+   "name": "Bill Metzger",
+   "aliases": [],
+   "actors": [
+    "Tramell Tillman"
+   ],
+   "titles": [
+    "brand-new-day"
+   ],
+   "credits": []
+  },
+  {
+   "id": "billyfitzgerald",
+   "name": "Billy Fitzgerald",
+   "aliases": [],
+   "actors": [
+    "David Ganly"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "billymaximoff",
+   "name": "Billy Maximoff",
+   "aliases": [],
+   "actors": [
+    "Joe Locke"
+   ],
+   "titles": [
+    "agatha",
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "biscuits",
+   "name": "Biscuits",
+   "aliases": [],
+   "actors": [
+    "Cody Lightning"
+   ],
+   "titles": [
+    "echo"
+   ],
+   "credits": []
+  },
+  {
+   "id": "blackpanther",
+   "name": "Black Panther",
+   "aliases": [],
+   "actors": [
+    "Anika Noni Rose"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "blacktomcassidy",
+   "name": "Black Tom Cassidy",
+   "aliases": [],
+   "actors": [
+    "Jack Kesy"
+   ],
+   "titles": [
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "blackagarboltagon",
+   "name": "Blackagar Boltagon",
+   "aliases": [
+    "Black Bolt"
+   ],
+   "actors": [
+    "Anson Mount"
+   ],
+   "titles": [
+    "multiverse-of-madness"
+   ],
+   "credits": []
+  },
+  {
+   "id": "blade",
+   "name": "Blade",
+   "aliases": [
+    "Eric Brooks"
+   ],
+   "actors": [
+    "Wesley Snipes"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": [
+    "eternals"
+   ]
+  },
+  {
+   "id": "bladeknight",
+   "name": "Blade Knight",
+   "aliases": [],
+   "actors": [
+    "Todd Williams"
+   ],
+   "titles": [
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "blindal",
+   "name": "Blind Al",
+   "aliases": [],
+   "actors": [
+    "Leslie Uggams"
+   ],
+   "titles": [
+    "deadpool",
+    "deadpool-2",
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "blurp",
+   "name": "Blurp",
+   "aliases": [],
+   "actors": [
+    "Dee Bradley Baker"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "boastfulloki",
+   "name": "Boastful Loki",
+   "aliases": [],
+   "actors": [
+    "DeObia Oparei"
+   ],
+   "titles": [
+    "loki"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bob",
+   "name": "Bob",
+   "aliases": [
+    "Robert \"Bob\" Reynolds",
+    "Sentry",
+    "Void",
+    "Robert Reynolds",
+    "Bob Reynolds"
+   ],
+   "actors": [
+    "Lewis Pullman"
+   ],
+   "titles": [
+    "thunderbolts",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bobbikennedy",
+   "name": "Bobbi Kennedy",
+   "aliases": [],
+   "actors": [
+    "Ann Akinjirin"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bobby",
+   "name": "Bobby",
+   "aliases": [],
+   "actors": [
+    "Shawn Ashmore"
+   ],
+   "titles": [
+    "x-men"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bobbydrake",
+   "name": "Bobby Drake",
+   "aliases": [
+    "Ice Man",
+    "Iceman"
+   ],
+   "actors": [
+    "Shawn Ashmore"
+   ],
+   "titles": [
+    "x2",
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bonnie",
+   "name": "Bonnie",
+   "aliases": [],
+   "actors": [
+    "Devery Jacobs"
+   ],
+   "titles": [
+    "echo"
+   ],
+   "credits": []
+  },
+  {
+   "id": "brahl",
+   "name": "Brahl",
+   "aliases": [],
+   "actors": [
+    "Stephen Blackehart"
+   ],
+   "titles": [
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "brettmahoney",
+   "name": "Brett Mahoney",
+   "aliases": [],
+   "actors": [
+    "Royce Johnson"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bridget",
+   "name": "Bridget",
+   "aliases": [],
+   "actors": [
+    "Charlotte Ross"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "brockrumlow",
+   "name": "Brock Rumlow",
+   "aliases": [],
+   "actors": [
+    "Frank Grillo"
+   ],
+   "titles": [
+    "winter-soldier",
+    "civil-war",
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "brogan",
+   "name": "Brogan",
+   "aliases": [],
+   "actors": [
+    "Ben Peel"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "broker",
+   "name": "Broker",
+   "aliases": [],
+   "actors": [
+    "Christopher Fairbank"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bronchar",
+   "name": "Bron-Char",
+   "aliases": [],
+   "actors": [
+    "Rune Temte"
+   ],
+   "titles": [
+    "captain-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "brucebanner",
+   "name": "Bruce Banner",
+   "aliases": [
+    "Hulk",
+    "Smart Hulk"
+   ],
+   "actors": [
+    "Eric Bana",
+    "Edward Norton",
+    "Lou Ferrigno",
+    "Rickson Gracie",
+    "Mark Ruffalo"
+   ],
+   "titles": [
+    "hulk",
+    "incredible-hulk",
+    "avengers",
+    "age-of-ultron",
+    "ragnarok",
+    "infinity-war",
+    "captain-marvel",
+    "endgame",
+    "she-hulk",
+    "brand-new-day",
+    "iron-man-3"
+   ],
+   "credits": [
+    "shang-chi"
+   ]
+  },
+  {
+   "id": "brunocarrelli",
+   "name": "Bruno Carrelli",
+   "aliases": [],
+   "actors": [
+    "Matt Lintz"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "buck",
+   "name": "Buck",
+   "aliases": [],
+   "actors": [
+    "cameos"
+   ],
+   "titles": [
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "buckcashman",
+   "name": "Buck Cashman",
+   "aliases": [],
+   "actors": [
+    "Arty Froushan"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "buckybarnes",
+   "name": "Bucky Barnes",
+   "aliases": [
+    "James Buchanan \"Bucky\" Barnes",
+    "James Buchanan Barnes",
+    "Winter Soldier"
+   ],
+   "actors": [
+    "Sebastian Stan"
+   ],
+   "titles": [
+    "captain-america",
+    "winter-soldier",
+    "civil-war",
+    "infinity-war",
+    "endgame",
+    "falcon-winter-soldier",
+    "thunderbolts",
+    "doomsday",
+    "black-panther",
+    "brave-new-world"
+   ],
+   "credits": [
+    "ant-man"
+   ]
+  },
+  {
+   "id": "bulldozer",
+   "name": "Bulldozer",
+   "aliases": [],
+   "actors": [
+    "Ettore Ewen"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bullseye",
+   "name": "Bullseye",
+   "aliases": [],
+   "actors": [
+    "Colin Farrell"
+   ],
+   "titles": [
+    "daredevil"
+   ],
+   "credits": []
+  },
+  {
+   "id": "butane",
+   "name": "Butane",
+   "aliases": [],
+   "actors": [
+    "Jake Green"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "bzermikitokolok",
+   "name": "Bzermikitokolok",
+   "aliases": [],
+   "actors": [
+    "Old 97's"
+   ],
+   "titles": [
+    "holiday-special"
+   ],
+   "credits": []
+  },
+  {
+   "id": "cable",
+   "name": "Cable",
+   "aliases": [],
+   "actors": [
+    "Josh Brolin"
+   ],
+   "titles": [
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "cainmarko",
+   "name": "Cain Marko",
+   "aliases": [
+    "Juggernaut"
+   ],
+   "actors": [
+    "Vinnie Jones"
+   ],
+   "titles": [
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "caliban",
+   "name": "Caliban",
+   "aliases": [],
+   "actors": [
+    "Stephen Merchant"
+   ],
+   "titles": [
+    "logan"
+   ],
+   "credits": []
+  },
+  {
+   "id": "captaingeorgestacy",
+   "name": "Captain George Stacy",
+   "aliases": [],
+   "actors": [
+    "James Cromwell"
+   ],
+   "titles": [
+    "spider-man-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "carlaconnors",
+   "name": "Carla Connors",
+   "aliases": [],
+   "actors": [
+    "Zehra Fazal"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "carmillablack",
+   "name": "Carmilla Black",
+   "aliases": [],
+   "actors": [
+    "Anairis Quiñones"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "caroldanvers",
+   "name": "Carol Danvers",
+   "aliases": [
+    "Vers",
+    "Captain Marvel"
+   ],
+   "actors": [
+    "Brie Larson"
+   ],
+   "titles": [
+    "captain-marvel",
+    "endgame",
+    "marvels",
+    "ms-marvel"
+   ],
+   "credits": [
+    "shang-chi"
+   ]
+  },
+  {
+   "id": "casey",
+   "name": "Casey",
+   "aliases": [],
+   "actors": [
+    "Eugene Cordero"
+   ],
+   "titles": [
+    "loki",
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "cassandranova",
+   "name": "Cassandra Nova",
+   "aliases": [],
+   "actors": [
+    "Emma Corrin"
+   ],
+   "titles": [
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "cassielang",
+   "name": "Cassie Lang",
+   "aliases": [
+    "Cassie"
+   ],
+   "actors": [
+    "Abby Ryder Fortson",
+    "Kathryn Newton"
+   ],
+   "titles": [
+    "ant-man",
+    "ant-man-wasp",
+    "quantumania",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "charles",
+   "name": "Charles",
+   "aliases": [],
+   "actors": [
+    "Patrick Stewart",
+    "Michael Barbieri"
+   ],
+   "titles": [
+    "logan",
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "charlesxavier",
+   "name": "Charles Xavier",
+   "aliases": [
+    "Xavier",
+    "Professor Charles Xavier",
+    "Professor X"
+   ],
+   "actors": [
+    "Patrick Stewart",
+    "James McAvoy"
+   ],
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-3",
+    "deadpool-2",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "charlie27",
+   "name": "Charlie-27",
+   "aliases": [],
+   "actors": [
+    "Ving Rhames"
+   ],
+   "titles": [
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ched",
+   "name": "Ched",
+   "aliases": [],
+   "actors": [
+    "Nicholas Cirillo"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "cherry",
+   "name": "Cherry",
+   "aliases": [],
+   "actors": [
+    "Clark Johnson"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "chesterphillips",
+   "name": "Chester Phillips",
+   "aliases": [],
+   "actors": [
+    "Tommy Lee Jones"
+   ],
+   "titles": [
+    "captain-america"
+   ],
+   "credits": []
+  },
+  {
+   "id": "chinatownhostageuncredited",
+   "name": "Chinatown hostage (uncredited)",
+   "aliases": [],
+   "actors": [
+    "Brenda Song"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "chrisstearns",
+   "name": "Chris Stearns",
+   "aliases": [],
+   "actors": [
+    "Christopher McDonald"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "christinaraynor",
+   "name": "Christina Raynor",
+   "aliases": [],
+   "actors": [
+    "Amy Aquino"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "christineeverhart",
+   "name": "Christine Everhart",
+   "aliases": [],
+   "actors": [
+    "Leslie Bibb"
+   ],
+   "titles": [
+    "iron-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "christinepalmer",
+   "name": "Christine Palmer",
+   "aliases": [],
+   "actors": [
+    "Rachel McAdams"
+   ],
+   "titles": [
+    "doctor-strange",
+    "multiverse-of-madness"
+   ],
+   "credits": []
+  },
+  {
+   "id": "christofisavva",
+   "name": "Christofi Savva",
+   "aliases": [],
+   "actors": [
+    "Yorgos Karamihos"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "chuckeastman",
+   "name": "Chuck Eastman",
+   "aliases": [],
+   "actors": [
+    "Blake Robbins"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "chula",
+   "name": "Chula",
+   "aliases": [],
+   "actors": [
+    "Tantoo Cardinal"
+   ],
+   "titles": [
+    "echo"
+   ],
+   "credits": []
+  },
+  {
+   "id": "cindy",
+   "name": "Cindy",
+   "aliases": [],
+   "actors": [
+    "Tiffany Espensen"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "clairetemple",
+   "name": "Claire Temple",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "brand-new-day"
+   ],
+   "credits": []
+  },
+  {
+   "id": "clancy",
+   "name": "Clancy",
+   "aliases": [],
+   "actors": [
+    "Ben Crompton"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "classicloki",
+   "name": "Classic Loki",
+   "aliases": [],
+   "actors": [
+    "Richard E. Grant"
+   ],
+   "titles": [
+    "loki"
+   ],
+   "credits": []
+  },
+  {
+   "id": "clea",
+   "name": "Clea",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "multiverse-of-madness"
+   ]
+  },
+  {
+   "id": "clintbarton",
+   "name": "Clint Barton",
+   "aliases": [
+    "Hawkeye",
+    "Ronin"
+   ],
+   "actors": [
+    "Jeremy Renner"
+   ],
+   "titles": [
+    "avengers",
+    "age-of-ultron",
+    "civil-war",
+    "endgame",
+    "hawkeye",
+    "black-widow",
+    "echo"
+   ],
+   "credits": []
+  },
+  {
+   "id": "clown",
+   "name": "Clown",
+   "aliases": [],
+   "actors": [
+    "Sonia Denis"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "coachwilson",
+   "name": "Coach Wilson",
+   "aliases": [],
+   "actors": [
+    "Hannibal Buress"
+   ],
+   "titles": [
+    "homecoming",
+    "no-way-home"
+   ],
+   "credits": []
+  },
+  {
+   "id": "colenorth",
+   "name": "Cole North",
+   "aliases": [],
+   "actors": [
+    "Jeremy Isaiah Earl"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "connorpowell",
+   "name": "Connor Powell",
+   "aliases": [],
+   "actors": [
+    "Hamish Allan-Headley"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "copperhead",
+   "name": "Copperhead",
+   "aliases": [],
+   "actors": [
+    "Jóhannes Haukur Jóhannesson"
+   ],
+   "titles": [
+    "brave-new-world"
+   ],
+   "credits": []
+  },
+  {
+   "id": "corvusglaive",
+   "name": "Corvus Glaive",
+   "aliases": [],
+   "actors": [
+    "Michael James Shaw"
+   ],
+   "titles": [
+    "infinity-war",
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "cosmo",
+   "name": "Cosmo",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "guardians",
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "craighollis",
+   "name": "Craig Hollis",
+   "aliases": [
+    "Mister Immortal"
+   ],
+   "actors": [
+    "David Pasquesi"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "cullobsidian",
+   "name": "Cull Obsidian",
+   "aliases": [],
+   "actors": [
+    "Terry Notary"
+   ],
+   "titles": [
+    "infinity-war",
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "curtconnors",
+   "name": "Curt Connors",
+   "aliases": [
+    "Lizard"
+   ],
+   "actors": [
+    "Rhys Ifans"
+   ],
+   "titles": [
+    "amazing-spider-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "curtishoyle",
+   "name": "Curtis Hoyle",
+   "aliases": [],
+   "actors": [
+    "Jason R. Moore"
+   ],
+   "titles": [
+    "punisher-last-kill"
+   ],
+   "credits": []
+  },
+  {
+   "id": "curtiswebb",
+   "name": "Curtis Webb",
+   "aliases": [],
+   "actors": [
+    "Tim Guinee"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "dume",
+   "name": "D.U.M.-E",
+   "aliases": [],
+   "actors": [
+    "Henry Lewis"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "dale",
+   "name": "Dale",
+   "aliases": [],
+   "actors": [
+    "Brian Quinn"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "danewhitman",
+   "name": "Dane Whitman",
+   "aliases": [],
+   "actors": [
+    "Kit Harington"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "danielblake",
+   "name": "Daniel Blake",
+   "aliases": [],
+   "actors": [
+    "Michael Gandolfini"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "danielle",
+   "name": "Danielle",
+   "aliases": [],
+   "actors": [
+    "Annabelle and Isabella Ivlev"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "dantejackson",
+   "name": "Dante Jackson",
+   "aliases": [],
+   "actors": [
+    "Coolio"
+   ],
+   "titles": [
+    "daredevil"
+   ],
+   "credits": []
+  },
+  {
+   "id": "darbenn",
+   "name": "Dar-Benn",
+   "aliases": [],
+   "actors": [
+    "Zawe Ashton"
+   ],
+   "titles": [
+    "marvels"
+   ],
+   "credits": []
+  },
+  {
+   "id": "darcylewis",
+   "name": "Darcy Lewis",
+   "aliases": [],
+   "actors": [
+    "Kat Dennings"
+   ],
+   "titles": [
+    "thor",
+    "dark-world",
+    "wandavision"
+   ],
+   "credits": []
+  },
+  {
+   "id": "darrencross",
+   "name": "Darren Cross",
+   "aliases": [
+    "Yellowjacket",
+    "M.O.D.O.K"
+   ],
+   "actors": [
+    "Corey Stoll"
+   ],
+   "titles": [
+    "ant-man",
+    "quantumania"
+   ],
+   "credits": []
+  },
+  {
+   "id": "dave",
+   "name": "Dave",
+   "aliases": [],
+   "actors": [
+    "Tip \"T.I.\" Harris"
+   ],
+   "titles": [
+    "ant-man",
+    "ant-man-wasp"
+   ],
+   "credits": []
+  },
+  {
+   "id": "davidbanner",
+   "name": "David Banner",
+   "aliases": [],
+   "actors": [
+    "Nick Nolte"
+   ],
+   "titles": [
+    "hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "deaconfrost",
+   "name": "Deacon Frost",
+   "aliases": [],
+   "actors": [
+    "Stephen Dorff"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "deadpool",
+   "name": "Deadpool",
+   "aliases": [
+    "Wade Wilson"
+   ],
+   "actors": [
+    "Ryan Reynolds"
+   ],
+   "titles": [
+    "deadpool",
+    "deadpool-2",
+    "deadpool-wolverine",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "death",
+   "name": "Death",
+   "aliases": [
+    "Rio Vidal"
+   ],
+   "actors": [
+    "Aubrey Plaza"
+   ],
+   "titles": [
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "deathdealer",
+   "name": "Death Dealer",
+   "aliases": [],
+   "actors": [
+    "Andy Le"
+   ],
+   "titles": [
+    "shang-chi"
+   ],
+   "credits": []
+  },
+  {
+   "id": "demarrdavis",
+   "name": "DeMarr Davis",
+   "aliases": [
+    "Doorman"
+   ],
+   "actors": [
+    "Byron Bowers"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "derek",
+   "name": "Derek",
+   "aliases": [],
+   "actors": [
+    "David Otunga"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "derekbishop",
+   "name": "Derek Bishop",
+   "aliases": [],
+   "actors": [
+    "Brian d'Arcy James"
+   ],
+   "titles": [
+    "hawkeye"
+   ],
+   "credits": []
+  },
+  {
+   "id": "detectivenickmanolis",
+   "name": "Detective Nick Manolis",
+   "aliases": [],
+   "actors": [
+    "Lennie Loftin"
+   ],
+   "titles": [
+    "daredevil"
+   ],
+   "credits": []
+  },
+  {
+   "id": "devlin",
+   "name": "Devlin",
+   "aliases": [],
+   "actors": [
+    "Cillian O'Sullivan"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "doctordoom",
+   "name": "Doctor Doom",
+   "aliases": [
+    "Victor von Doom",
+    "God Emperor Doom"
+   ],
+   "actors": [
+    "mid-credits scene",
+    "Robert Downey Jr."
+   ],
+   "titles": [
+    "fantastic-four",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": [
+    "endgame",
+    "visionquest"
+   ]
+  },
+  {
+   "id": "domino",
+   "name": "Domino",
+   "aliases": [],
+   "actors": [
+    "Zazie Beetz"
+   ],
+   "titles": [
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "donaldmenken",
+   "name": "Donald Menken",
+   "aliases": [],
+   "actors": [
+    "Colm Feore"
+   ],
+   "titles": [
+    "amazing-spider-man-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "donyamadani",
+   "name": "Donya Madani",
+   "aliases": [],
+   "actors": [
+    "Veronica Falcón"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "dopinder",
+   "name": "Dopinder",
+   "aliases": [],
+   "actors": [
+    "Karan Soni"
+   ],
+   "titles": [
+    "deadpool",
+    "deadpool-2",
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "dovich",
+   "name": "Dovich",
+   "aliases": [],
+   "actors": [
+    "Desmond Chiam"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "drax",
+   "name": "Drax",
+   "aliases": [
+    "Drax the Destroyer"
+   ],
+   "actors": [
+    "Dave Bautista"
+   ],
+   "titles": [
+    "guardians",
+    "guardians-2",
+    "infinity-war",
+    "endgame",
+    "holiday-special",
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "dre",
+   "name": "Dre",
+   "aliases": [],
+   "actors": [
+    "Andre Royo"
+   ],
+   "titles": [
+    "punisher-last-kill"
+   ],
+   "credits": []
+  },
+  {
+   "id": "dreykov",
+   "name": "Dreykov",
+   "aliases": [],
+   "actors": [
+    "Ray Winstone"
+   ],
+   "titles": [
+    "black-widow"
+   ],
+   "credits": []
+  },
+  {
+   "id": "druig",
+   "name": "Druig",
+   "aliases": [],
+   "actors": [
+    "Barry Keoghan"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "edith",
+   "name": "E.D.I.T.H",
+   "aliases": [],
+   "actors": [
+    "Emily Hampshire"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ev",
+   "name": "E.V",
+   "aliases": [],
+   "actors": [
+    "Naomi Watts"
+   ],
+   "titles": [
+    "brand-new-day"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ebo",
+   "name": "Ebo",
+   "aliases": [],
+   "actors": [
+    "Isaac Robinson-Smith"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ebonymaw",
+   "name": "Ebony Maw",
+   "aliases": [],
+   "actors": [
+    "Tom Vaughan-Lawlor"
+   ],
+   "titles": [
+    "infinity-war",
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "eddie",
+   "name": "Eddie",
+   "aliases": [],
+   "actors": [
+    "Miles Gutierrez-Riley"
+   ],
+   "titles": [
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "eddiebrock",
+   "name": "Eddie Brock",
+   "aliases": [
+    "Edward \"Eddie\" Brock Jr",
+    "Edward Brock Jr"
+   ],
+   "actors": [
+    "Topher Grace",
+    "Josh Keaton"
+   ],
+   "titles": [
+    "spider-man-3",
+    "friendly-neighborhood"
+   ],
+   "credits": [
+    "no-way-home"
+   ]
+  },
+  {
+   "id": "edithbanner",
+   "name": "Edith Banner",
+   "aliases": [],
+   "actors": [
+    "Cara Buono"
+   ],
+   "titles": [
+    "hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "edwinjarvis",
+   "name": "Edwin Jarvis",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ego",
+   "name": "Ego",
+   "aliases": [],
+   "actors": [
+    "Kurt Russell"
+   ],
+   "titles": [
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "eitri",
+   "name": "Eitri",
+   "aliases": [],
+   "actors": [
+    "Peter Dinklage"
+   ],
+   "titles": [
+    "infinity-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "elaguila",
+   "name": "El Águila",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "elainewalters",
+   "name": "Elaine Walters",
+   "aliases": [],
+   "actors": [
+    "Tess Malis Kincaid"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "eleanorbishop",
+   "name": "Eleanor Bishop",
+   "aliases": [],
+   "actors": [
+    "Vera Farmiga"
+   ],
+   "titles": [
+    "hawkeye"
+   ],
+   "credits": []
+  },
+  {
+   "id": "elektranatchios",
+   "name": "Elektra Natchios",
+   "aliases": [],
+   "actors": [
+    "Jennifer Garner"
+   ],
+   "titles": [
+    "daredevil",
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "eliasspector",
+   "name": "Elias Spector",
+   "aliases": [],
+   "actors": [
+    "Rey Lucas"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ellenbrandt",
+   "name": "Ellen Brandt",
+   "aliases": [],
+   "actors": [
+    "Stéphanie Szostak"
+   ],
+   "titles": [
+    "iron-man-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "elsabloodstone",
+   "name": "Elsa Bloodstone",
+   "aliases": [],
+   "actors": [
+    "Laura Donnelly"
+   ],
+   "titles": [
+    "werewolf-by-night"
+   ],
+   "credits": []
+  },
+  {
+   "id": "emilblonsky",
+   "name": "Emil Blonsky",
+   "aliases": [
+    "Abomination"
+   ],
+   "actors": [
+    "Tim Roth"
+   ],
+   "titles": [
+    "incredible-hulk",
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "emperor",
+   "name": "Emperor",
+   "aliases": [],
+   "actors": [
+    "Gary Lewis"
+   ],
+   "titles": [
+    "marvels"
+   ],
+   "credits": []
+  },
+  {
+   "id": "enrique",
+   "name": "Enrique",
+   "aliases": [],
+   "actors": [
+    "Carlos Navarro"
+   ],
+   "titles": [
+    "hawkeye"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ericsavin",
+   "name": "Eric Savin",
+   "aliases": [],
+   "actors": [
+    "James Badge Dale"
+   ],
+   "titles": [
+    "iron-man-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ericwilliams",
+   "name": "Eric Williams",
+   "aliases": [],
+   "actors": [
+    "Demetrius Grosse"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "erikselvig",
+   "name": "Erik Selvig",
+   "aliases": [],
+   "actors": [
+    "Stellan Skarsgård"
+   ],
+   "titles": [
+    "thor",
+    "avengers",
+    "dark-world",
+    "age-of-ultron"
+   ],
+   "credits": []
+  },
+  {
+   "id": "eros",
+   "name": "Eros",
+   "aliases": [
+    "Starfox"
+   ],
+   "actors": [],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "esteban",
+   "name": "Esteban",
+   "aliases": [],
+   "actors": [
+    "Carlito Olivero"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "eugenepatilio",
+   "name": "Eugene Patilio",
+   "aliases": [
+    "Leap-Frog"
+   ],
+   "actors": [
+    "Brandon Stanley"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "everettkross",
+   "name": "Everett K. Ross",
+   "aliases": [],
+   "actors": [
+    "Martin Freeman"
+   ],
+   "titles": [
+    "civil-war",
+    "black-panther",
+    "wakanda-forever",
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ezekielstane",
+   "name": "Ezekiel Stane",
+   "aliases": [
+    "Ezekiel \"Zeke\" Stane"
+   ],
+   "actors": [
+    "Alden Ehrenreich"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "friday",
+   "name": "F.R.I.D.A.Y",
+   "aliases": [],
+   "actors": [
+    "Kerry Condon",
+    "Orla Brady"
+   ],
+   "titles": [
+    "marvel-zombies",
+    "visionquest",
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "fandral",
+   "name": "Fandral",
+   "aliases": [],
+   "actors": [
+    "Zachary Levi"
+   ],
+   "titles": [
+    "dark-world",
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "fariha",
+   "name": "Fariha",
+   "aliases": [],
+   "actors": [
+    "Adaku Ononogbo"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "fathereverett",
+   "name": "Father Everett",
+   "aliases": [],
+   "actors": [
+    "Derrick O'Connor"
+   ],
+   "titles": [
+    "daredevil"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ferro",
+   "name": "Ferro",
+   "aliases": [],
+   "actors": [
+    "Jason Konopisos"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "fionaguthrie",
+   "name": "Fiona Guthrie",
+   "aliases": [],
+   "actors": [
+    "Polly Frame"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "fitzgeraldcooper",
+   "name": "Fitzgerald Cooper",
+   "aliases": [
+    "Fitzgerald \"Jerry\" Cooper"
+   ],
+   "actors": [
+    "Andrew Polk"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "flashthompson",
+   "name": "Flash Thompson",
+   "aliases": [
+    "Flash",
+    "Eugene \"Flash\" Thompson",
+    "Eugene Thompson"
+   ],
+   "actors": [
+    "Chris Zylka",
+    "Tony Revolori"
+   ],
+   "titles": [
+    "amazing-spider-man",
+    "homecoming",
+    "far-from-home",
+    "no-way-home"
+   ],
+   "credits": []
+  },
+  {
+   "id": "flintmarko",
+   "name": "Flint Marko",
+   "aliases": [
+    "Sandman"
+   ],
+   "actors": [
+    "Thomas Haden Church"
+   ],
+   "titles": [
+    "spider-man-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "foster",
+   "name": "Foster",
+   "aliases": [],
+   "actors": [
+    "Stellan Skarsgård"
+   ],
+   "titles": [
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "francisfreeman",
+   "name": "Francis Freeman",
+   "aliases": [
+    "Ajax"
+   ],
+   "actors": [
+    "Ed Skrein"
+   ],
+   "titles": [
+    "deadpool"
+   ],
+   "credits": []
+  },
+  {
+   "id": "frankcastle",
+   "name": "Frank Castle",
+   "aliases": [
+    "Punisher"
+   ],
+   "actors": [
+    "Jon Bernthal"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "punisher-last-kill",
+    "brand-new-day"
+   ],
+   "credits": []
+  },
+  {
+   "id": "frankpreminger",
+   "name": "Frank Preminger",
+   "aliases": [],
+   "actors": [
+    "Jon A. Abrahams"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "franklinnelson",
+   "name": "Franklin Nelson",
+   "aliases": [
+    "Franklin \"Foggy\" Nelson"
+   ],
+   "actors": [
+    "Jon Favreau",
+    "Elden Henson"
+   ],
+   "titles": [
+    "daredevil",
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "franklinrichards",
+   "name": "Franklin Richards",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "fantastic-four"
+   ]
+  },
+  {
+   "id": "freddukes",
+   "name": "Fred Dukes",
+   "aliases": [
+    "Blob"
+   ],
+   "actors": [
+    "Mike Waters"
+   ],
+   "titles": [
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "frigga",
+   "name": "Frigga",
+   "aliases": [],
+   "actors": [
+    "Rene Russo"
+   ],
+   "titles": [
+    "thor",
+    "dark-world",
+    "endgame",
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "giah",
+   "name": "G'iah",
+   "aliases": [],
+   "actors": [
+    "Emilia Clarke"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gabejones",
+   "name": "Gabe Jones",
+   "aliases": [],
+   "actors": [
+    "Derek Luke"
+   ],
+   "titles": [
+    "captain-america"
+   ],
+   "credits": []
+  },
+  {
+   "id": "galactus",
+   "name": "Galactus",
+   "aliases": [],
+   "actors": [
+    "Ralph Ineson"
+   ],
+   "titles": [
+    "fantastic-four"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gale",
+   "name": "Gale",
+   "aliases": [],
+   "actors": [
+    "Wood Harris"
+   ],
+   "titles": [
+    "ant-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gallo",
+   "name": "Gallo",
+   "aliases": [],
+   "actors": [
+    "Michael Gaston"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gamora",
+   "name": "Gamora",
+   "aliases": [],
+   "actors": [
+    "Zoe Saldaña"
+   ],
+   "titles": [
+    "guardians",
+    "guardians-2",
+    "infinity-war",
+    "endgame",
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gary",
+   "name": "Gary",
+   "aliases": [],
+   "actors": [
+    "Wendell Pierce"
+   ],
+   "titles": [
+    "thunderbolts"
+   ],
+   "credits": []
+  },
+  {
+   "id": "garywilliams",
+   "name": "Gary Williams",
+   "aliases": [],
+   "actors": [
+    "LaRoyce Hawkins"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gef",
+   "name": "Gef",
+   "aliases": [],
+   "actors": [
+    "Steve Agee"
+   ],
+   "titles": [
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "generaldox",
+   "name": "General Dox",
+   "aliases": [],
+   "actors": [
+    "Kate Dickie"
+   ],
+   "titles": [
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "generaljoegreller",
+   "name": "General Joe Greller",
+   "aliases": [],
+   "actors": [
+    "Peter Mensah"
+   ],
+   "titles": [
+    "incredible-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "georgestacy",
+   "name": "George Stacy",
+   "aliases": [],
+   "actors": [
+    "Denis Leary"
+   ],
+   "titles": [
+    "amazing-spider-man",
+    "amazing-spider-man-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "georgesbatroc",
+   "name": "Georges Batroc",
+   "aliases": [],
+   "actors": [
+    "Georges St-Pierre"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gilgamesh",
+   "name": "Gilgamesh",
+   "aliases": [],
+   "actors": [
+    "Don Lee"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gitanodragonetti",
+   "name": "Gitano Dragonetti",
+   "aliases": [],
+   "actors": [
+    "Udo Kier"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "glenntalbot",
+   "name": "Glenn Talbot",
+   "aliases": [],
+   "actors": [
+    "Josh Lucas"
+   ],
+   "titles": [
+    "hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gloriablake",
+   "name": "Gloria Blake",
+   "aliases": [],
+   "actors": [
+    "Amy Carlson"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "goose",
+   "name": "Goose",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "captain-marvel"
+   ]
+  },
+  {
+   "id": "gorrthegodbutcher",
+   "name": "Gorr the God Butcher",
+   "aliases": [],
+   "actors": [
+    "Christian Bale"
+   ],
+   "titles": [
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "grandmaster",
+   "name": "Grandmaster",
+   "aliases": [],
+   "actors": [
+    "Jeff Goldblum"
+   ],
+   "titles": [
+    "ragnarok",
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gravik",
+   "name": "Gravik",
+   "aliases": [],
+   "actors": [
+    "Kingsley Ben-Adir"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gridlemop",
+   "name": "Gridlemop",
+   "aliases": [],
+   "actors": [
+    "Lloyd Kaufman"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "grift",
+   "name": "Grift",
+   "aliases": [],
+   "actors": [
+    "Alex Désert"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "grimes",
+   "name": "Grimes",
+   "aliases": [],
+   "actors": [
+    "Dustin Tucker"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "griot",
+   "name": "Griot",
+   "aliases": [],
+   "actors": [
+    "Trevor Noah"
+   ],
+   "titles": [
+    "black-panther"
+   ],
+   "credits": []
+  },
+  {
+   "id": "groot",
+   "name": "Groot",
+   "aliases": [],
+   "actors": [
+    "Vin Diesel"
+   ],
+   "titles": [
+    "guardians",
+    "infinity-war",
+    "endgame",
+    "holiday-special",
+    "guardians-3"
+   ],
+   "credits": [
+    "guardians-2"
+   ]
+  },
+  {
+   "id": "guangbo",
+   "name": "Guang Bo",
+   "aliases": [],
+   "actors": [
+    "Yuen Wah"
+   ],
+   "titles": [
+    "shang-chi"
+   ],
+   "credits": []
+  },
+  {
+   "id": "gwenstacy",
+   "name": "Gwen Stacy",
+   "aliases": [
+    "Ghost-Spider"
+   ],
+   "actors": [
+    "Bryce Dallas Howard",
+    "Emma Stone",
+    "Dalila Bela"
+   ],
+   "titles": [
+    "spider-man-3",
+    "amazing-spider-man",
+    "amazing-spider-man-2",
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "halfnut",
+   "name": "Half-Nut",
+   "aliases": [],
+   "actors": [
+    "Jimmy Urine"
+   ],
+   "titles": [
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hamir",
+   "name": "Hamir",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "multiverse-of-madness"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hankmccoy",
+   "name": "Hank McCoy",
+   "aliases": [
+    "Henry \"Hank\" McCoy",
+    "Beast",
+    "Henry McCoy"
+   ],
+   "actors": [
+    "Steve Bacic",
+    "Kelsey Grammer",
+    "Nicholas Hoult"
+   ],
+   "titles": [
+    "x2",
+    "x-men-3",
+    "deadpool-2",
+    "marvels",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hankpym",
+   "name": "Hank Pym",
+   "aliases": [
+    "Ant-Man"
+   ],
+   "actors": [
+    "Michael Douglas"
+   ],
+   "titles": [
+    "ant-man",
+    "ant-man-wasp",
+    "endgame",
+    "quantumania"
+   ],
+   "credits": []
+  },
+  {
+   "id": "happyhogan",
+   "name": "Happy Hogan",
+   "aliases": [],
+   "actors": [
+    "Jon Favreau"
+   ],
+   "titles": [
+    "iron-man-3",
+    "homecoming",
+    "endgame",
+    "far-from-home",
+    "no-way-home",
+    "iron-man-2",
+    "infinity-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "harleykeener",
+   "name": "Harley Keener",
+   "aliases": [],
+   "actors": [
+    "Ty Simpkins"
+   ],
+   "titles": [
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "harper",
+   "name": "Harper",
+   "aliases": [],
+   "actors": [
+    "Kevin Rankin"
+   ],
+   "titles": [
+    "hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "harryosborn",
+   "name": "Harry Osborn",
+   "aliases": [
+    "New Goblin",
+    "Green Goblin"
+   ],
+   "actors": [
+    "James Franco",
+    "Dane DeHaan",
+    "Zeno Robinson"
+   ],
+   "titles": [
+    "spider-man",
+    "spider-man-2",
+    "spider-man-3",
+    "amazing-spider-man-2",
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "harveyelder",
+   "name": "Harvey Elder",
+   "aliases": [
+    "Mole Man"
+   ],
+   "actors": [
+    "Paul Walter Hauser"
+   ],
+   "titles": [
+    "fantastic-four"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hasan",
+   "name": "Hasan",
+   "aliases": [],
+   "actors": [
+    "Fawad Khan"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hawley",
+   "name": "Hawley",
+   "aliases": [],
+   "actors": [
+    "Jenny Agutter"
+   ],
+   "titles": [
+    "winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hewhoremains",
+   "name": "He Who Remains",
+   "aliases": [],
+   "actors": [
+    "Jonathan Majors"
+   ],
+   "titles": [
+    "loki"
+   ],
+   "credits": []
+  },
+  {
+   "id": "heatherglenn",
+   "name": "Heather Glenn",
+   "aliases": [],
+   "actors": [
+    "Margarita Levieva"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hectorayala",
+   "name": "Hector Ayala",
+   "aliases": [
+    "White Tiger"
+   ],
+   "actors": [
+    "Kamar de los Reyes"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "heimdall",
+   "name": "Heimdall",
+   "aliases": [],
+   "actors": [
+    "Idris Elba"
+   ],
+   "titles": [
+    "thor",
+    "dark-world",
+    "age-of-ultron",
+    "ragnarok",
+    "infinity-war",
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hela",
+   "name": "Hela",
+   "aliases": [],
+   "actors": [
+    "Cate Blanchett"
+   ],
+   "titles": [
+    "ragnarok"
+   ],
+   "credits": []
+  },
+  {
+   "id": "helenoftroy",
+   "name": "Helen of Troy",
+   "aliases": [],
+   "actors": [
+    "Joanna Kalafatis"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "helenstacy",
+   "name": "Helen Stacy",
+   "aliases": [],
+   "actors": [
+    "The Amazing Spider-Man"
+   ],
+   "titles": [
+    "amazing-spider-man-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "helmutzemo",
+   "name": "Helmut Zemo",
+   "aliases": [],
+   "actors": [
+    "Daniel Brühl",
+    "Rama Vallury"
+   ],
+   "titles": [
+    "civil-war",
+    "falcon-winter-soldier",
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "henrylopez",
+   "name": "Henry Lopez",
+   "aliases": [
+    "Henry \"Black Crow\" Lopez"
+   ],
+   "actors": [
+    "Chaske Spencer"
+   ],
+   "titles": [
+    "echo"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hercules",
+   "name": "Hercules",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "love-and-thunder"
+   ]
+  },
+  {
+   "id": "hermanschultz",
+   "name": "Herman Schultz",
+   "aliases": [
+    "Shocker"
+   ],
+   "actors": [
+    "Bokeem Woodbine"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "highevolutionary",
+   "name": "High Evolutionary",
+   "aliases": [],
+   "actors": [
+    "Chukwudi Iwuji"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hoyinsen",
+   "name": "Ho Yinsen",
+   "aliases": [],
+   "actors": [
+    "Shaun Toub"
+   ],
+   "titles": [
+    "iron-man",
+    "iron-man-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hogun",
+   "name": "Hogun",
+   "aliases": [],
+   "actors": [
+    "Tadanobu Asano"
+   ],
+   "titles": [
+    "dark-world",
+    "love-and-thunder",
+    "ragnarok"
+   ],
+   "credits": []
+  },
+  {
+   "id": "holt",
+   "name": "Holt",
+   "aliases": [],
+   "actors": [
+    "Chris Bauer"
+   ],
+   "titles": [
+    "thunderbolts"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hopevandyne",
+   "name": "Hope van Dyne",
+   "aliases": [
+    "Wasp"
+   ],
+   "actors": [
+    "Evangeline Lilly"
+   ],
+   "titles": [
+    "ant-man",
+    "ant-man-wasp",
+    "endgame",
+    "quantumania"
+   ],
+   "credits": []
+  },
+  {
+   "id": "howardstark",
+   "name": "Howard Stark",
+   "aliases": [],
+   "actors": [
+    "Dominic Cooper",
+    "John Slattery"
+   ],
+   "titles": [
+    "captain-america",
+    "endgame",
+    "ant-man",
+    "civil-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "howardtheduck",
+   "name": "Howard the Duck",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "guardians"
+   ]
+  },
+  {
+   "id": "hunterb15",
+   "name": "Hunter B-15",
+   "aliases": [],
+   "actors": [
+    "Wunmi Mosaku"
+   ],
+   "titles": [
+    "loki",
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hunterc20",
+   "name": "Hunter C-20",
+   "aliases": [],
+   "actors": [
+    "Sasha Lane"
+   ],
+   "titles": [
+    "loki"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hunterd90",
+   "name": "Hunter D-90",
+   "aliases": [],
+   "actors": [
+    "Neil Ellice"
+   ],
+   "titles": [
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "hunterx5",
+   "name": "Hunter X-5",
+   "aliases": [],
+   "actors": [
+    "Rafael Casal"
+   ],
+   "titles": [
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ikaris",
+   "name": "Ikaris",
+   "aliases": [],
+   "actors": [
+    "Richard Madden"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "iranirael",
+   "name": "Irani Rael",
+   "aliases": [],
+   "actors": [
+    "Glenn Close"
+   ],
+   "titles": [
+    "guardians"
+   ],
+   "credits": []
+  },
+  {
+   "id": "isabelmatsueda",
+   "name": "Isabel Matsueda",
+   "aliases": [],
+   "actors": [
+    "Jolene Purdy"
+   ],
+   "titles": [
+    "wandavision"
+   ],
+   "credits": []
+  },
+  {
+   "id": "isaiahbradley",
+   "name": "Isaiah Bradley",
+   "aliases": [],
+   "actors": [
+    "Carl Lumbly"
+   ],
+   "titles": [
+    "falcon-winter-soldier",
+    "brave-new-world"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ivanbanionis",
+   "name": "Ivan Banionis",
+   "aliases": [],
+   "actors": [
+    "Aleks Paunovic"
+   ],
+   "titles": [
+    "hawkeye"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ivanvanko",
+   "name": "Ivan Vanko",
+   "aliases": [
+    "Whiplash"
+   ],
+   "actors": [
+    "Mickey Rourke"
+   ],
+   "titles": [
+    "iron-man-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jjonahjameson",
+   "name": "J. Jonah Jameson",
+   "aliases": [],
+   "actors": [
+    "J. K. Simmons"
+   ],
+   "titles": [
+    "spider-man",
+    "spider-man-3",
+    "no-way-home",
+    "far-from-home"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jarvis",
+   "name": "J.A.R.V.I.S",
+   "aliases": [],
+   "actors": [
+    "Paul Bettany",
+    "James D'Arcy"
+   ],
+   "titles": [
+    "iron-man",
+    "age-of-ultron",
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jackduquesne",
+   "name": "Jack Duquesne",
+   "aliases": [
+    "Swordsman"
+   ],
+   "actors": [
+    "Tony Dalton"
+   ],
+   "titles": [
+    "hawkeye",
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jackmurdock",
+   "name": "Jack Murdock",
+   "aliases": [],
+   "actors": [
+    "David Keith"
+   ],
+   "titles": [
+    "daredevil"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jackrollins",
+   "name": "Jack Rollins",
+   "aliases": [],
+   "actors": [
+    "Callan Mulvey"
+   ],
+   "titles": [
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jackrussell",
+   "name": "Jack Russell",
+   "aliases": [
+    "Werewolf by Night"
+   ],
+   "actors": [
+    "Gael García Bernal"
+   ],
+   "titles": [
+    "werewolf-by-night"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jakelockley",
+   "name": "Jake Lockley",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "moon-knight"
+   ]
+  },
+  {
+   "id": "jamesmontgomeryfalsworth",
+   "name": "James Montgomery Falsworth",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "captain-america"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jamesrhodes",
+   "name": "James Rhodes",
+   "aliases": [
+    "James \"Rhodey\" Rhodes",
+    "War Machine",
+    "Iron Patriot"
+   ],
+   "actors": [
+    "Terrence Howard",
+    "Don Cheadle"
+   ],
+   "titles": [
+    "iron-man",
+    "iron-man-2",
+    "iron-man-3",
+    "age-of-ultron",
+    "civil-war",
+    "infinity-war",
+    "captain-marvel",
+    "endgame",
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jameswesley",
+   "name": "James Wesley",
+   "aliases": [],
+   "actors": [
+    "Toby Leonard Moore"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "janefoster",
+   "name": "Jane Foster",
+   "aliases": [
+    "Mighty Thor"
+   ],
+   "actors": [
+    "Natalie Portman"
+   ],
+   "titles": [
+    "thor",
+    "dark-world",
+    "love-and-thunder",
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "janellejackson",
+   "name": "Janelle Jackson",
+   "aliases": [],
+   "actors": [
+    "X Mayo"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "janetvandyne",
+   "name": "Janet van Dyne",
+   "aliases": [
+    "Wasp"
+   ],
+   "actors": [
+    "Michelle Pfeiffer"
+   ],
+   "titles": [
+    "ant-man-wasp",
+    "endgame",
+    "quantumania"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jasonionello",
+   "name": "Jason Ionello",
+   "aliases": [],
+   "actors": [
+    "Jorge Lendeborg Jr."
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jaspersitwell",
+   "name": "Jasper Sitwell",
+   "aliases": [],
+   "actors": [
+    "Maximiliano Hernández"
+   ],
+   "titles": [
+    "endgame",
+    "winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "javiespinosa",
+   "name": "Javi Espinosa",
+   "aliases": [],
+   "actors": [
+    "Alexis Frias"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jayden",
+   "name": "Jayden",
+   "aliases": [],
+   "actors": [
+    "Brandon Wardell"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jeangrey",
+   "name": "Jean Grey",
+   "aliases": [
+    "Phoenix"
+   ],
+   "actors": [
+    "Famke Janssen",
+    "Sadie Sink"
+   ],
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-3",
+    "brand-new-day",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jeannefoucault",
+   "name": "Jeanne Foucault",
+   "aliases": [
+    "Finesse"
+   ],
+   "actors": [
+    "Anjali Kunapaneni"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jeffkaplan",
+   "name": "Jeff Kaplan",
+   "aliases": [],
+   "actors": [
+    "Paul Adelstein"
+   ],
+   "titles": [
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jenniferkale",
+   "name": "Jennifer Kale",
+   "aliases": [
+    "Jennifer \"Jen\" Kale"
+   ],
+   "actors": [
+    "Sasheer Zamata"
+   ],
+   "titles": [
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jenniferwalters",
+   "name": "Jennifer Walters",
+   "aliases": [
+    "She-Hulk"
+   ],
+   "actors": [
+    "Tatiana Maslany"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jentorra",
+   "name": "Jentorra",
+   "aliases": [],
+   "actors": [
+    "Katy O'Brian"
+   ],
+   "titles": [
+    "quantumania"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jeriblood",
+   "name": "Jeri Blood",
+   "aliases": [],
+   "actors": [
+    "Zoe Terakes"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jessicajones",
+   "name": "Jessica Jones",
+   "aliases": [],
+   "actors": [
+    "Krysten Ritter"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jimmorita",
+   "name": "Jim Morita",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "captain-america"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jimpaxton",
+   "name": "Jim Paxton",
+   "aliases": [],
+   "actors": [
+    "Bobby Cannavale"
+   ],
+   "titles": [
+    "ant-man",
+    "ant-man-wasp"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jimmy",
+   "name": "Jimmy",
+   "aliases": [
+    "Leech"
+   ],
+   "actors": [
+    "Cameron Bright"
+   ],
+   "titles": [
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jimmywoo",
+   "name": "Jimmy Woo",
+   "aliases": [],
+   "actors": [
+    "Randall Park"
+   ],
+   "titles": [
+    "ant-man-wasp",
+    "wandavision",
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "joaquintorres",
+   "name": "Joaquin Torres",
+   "aliases": [
+    "Falcon"
+   ],
+   "actors": [
+    "Danny Ramirez"
+   ],
+   "titles": [
+    "falcon-winter-soldier",
+    "brave-new-world",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "johannschmidt",
+   "name": "Johann Schmidt",
+   "aliases": [
+    "Red Skull"
+   ],
+   "actors": [
+    "Hugo Weaving",
+    "Ross Marquand"
+   ],
+   "titles": [
+    "captain-america",
+    "infinity-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "john",
+   "name": "John",
+   "aliases": [],
+   "actors": [
+    "Manny Montana"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "johnallerdyce",
+   "name": "John Allerdyce",
+   "aliases": [
+    "Pyro"
+   ],
+   "actors": [
+    "Aaron Stanford"
+   ],
+   "titles": [
+    "x2",
+    "x-men-3",
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "johnwalker",
+   "name": "John Walker",
+   "aliases": [
+    "Captain America",
+    "U.S. Agent"
+   ],
+   "actors": [
+    "Wyatt Russell"
+   ],
+   "titles": [
+    "falcon-winter-soldier",
+    "thunderbolts",
+    "marvel-zombies",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "johnnyblaze",
+   "name": "Johnny Blaze",
+   "aliases": [
+    "Ghost Rider"
+   ],
+   "actors": [],
+   "titles": [
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "johnnysantini",
+   "name": "Johnny Santini",
+   "aliases": [],
+   "actors": [
+    "Jimmy Palumbo"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "johnnystorm",
+   "name": "Johnny Storm",
+   "aliases": [
+    "Human Torch"
+   ],
+   "actors": [
+    "Chris Evans",
+    "Joseph Quinn"
+   ],
+   "titles": [
+    "deadpool-wolverine",
+    "fantastic-four",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jonjon",
+   "name": "Jon Jon",
+   "aliases": [],
+   "actors": [
+    "Ronny Chieng"
+   ],
+   "titles": [
+    "shang-chi"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jonathanpangborn",
+   "name": "Jonathan Pangborn",
+   "aliases": [],
+   "actors": [
+    "Benjamin Bratt"
+   ],
+   "titles": [
+    "doctor-strange"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jorani",
+   "name": "Jorani",
+   "aliases": [
+    "Iron Fist"
+   ],
+   "actors": [
+    "Jona Xiao"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "josephinecarrington",
+   "name": "Josephine Carrington",
+   "aliases": [
+    "Josephine \"Jo\" Carrington",
+    "Jocasta"
+   ],
+   "actors": [
+    "T'Nia Miller"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "josie",
+   "name": "Josie",
+   "aliases": [],
+   "actors": [
+    "Susan Varon"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "jovan",
+   "name": "Jovan",
+   "aliases": [],
+   "actors": [
+    "Kirk R. Thatcher"
+   ],
+   "titles": [
+    "werewolf-by-night"
+   ],
+   "credits": []
+  },
+  {
+   "id": "juangomez",
+   "name": "Juan Gomez",
+   "aliases": [],
+   "actors": [
+    "Lenny Platt"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "judgegamble",
+   "name": "Judge Gamble",
+   "aliases": [],
+   "actors": [
+    "Liz Carr"
+   ],
+   "titles": [
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "judyburch",
+   "name": "Judy Burch",
+   "aliases": [],
+   "actors": [
+    "Elizabeth Ward Land"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "juliusdell",
+   "name": "Julius Dell",
+   "aliases": [],
+   "actors": [
+    "J. B. Smoove"
+   ],
+   "titles": [
+    "far-from-home",
+    "no-way-home"
+   ],
+   "credits": []
+  },
+  {
+   "id": "justinhammer",
+   "name": "Justin Hammer",
+   "aliases": [],
+   "actors": [
+    "Sam Rockwell"
+   ],
+   "titles": [
+    "iron-man-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kaecilius",
+   "name": "Kaecilius",
+   "aliases": [],
+   "actors": [
+    "Mads Mikkelsen"
+   ],
+   "titles": [
+    "doctor-strange"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kamalakhan",
+   "name": "Kamala Khan",
+   "aliases": [
+    "Ms. Marvel"
+   ],
+   "actors": [
+    "Iman Vellani"
+   ],
+   "titles": [
+    "ms-marvel",
+    "marvels",
+    "marvel-zombies",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kamran",
+   "name": "Kamran",
+   "aliases": [],
+   "actors": [
+    "Rish Shah"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kang",
+   "name": "Kang",
+   "aliases": [
+    "Kang the Conqueror"
+   ],
+   "actors": [
+    "Jonathan Majors"
+   ],
+   "titles": [
+    "quantumania"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kareem",
+   "name": "Kareem",
+   "aliases": [
+    "Red Dagger"
+   ],
+   "actors": [
+    "Aramis Knight"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "karenjenson",
+   "name": "Karen Jenson",
+   "aliases": [],
+   "actors": [
+    "N'Bushe Wright"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "karenpage",
+   "name": "Karen Page",
+   "aliases": [],
+   "actors": [
+    "Ellen Pompeo",
+    "Deborah Ann Woll"
+   ],
+   "titles": [
+    "daredevil",
+    "daredevil-born-again",
+    "daredevil-born-again-2",
+    "punisher-last-kill"
+   ],
+   "credits": []
+  },
+  {
+   "id": "karlmordo",
+   "name": "Karl Mordo",
+   "aliases": [],
+   "actors": [
+    "Chiwetel Ejiofor"
+   ],
+   "titles": [
+    "doctor-strange",
+    "multiverse-of-madness"
+   ],
+   "credits": []
+  },
+  {
+   "id": "karlimorgenthau",
+   "name": "Karli Morgenthau",
+   "aliases": [],
+   "actors": [
+    "Erin Kellyman"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "katebishop",
+   "name": "Kate Bishop",
+   "aliases": [],
+   "actors": [
+    "Hailee Steinfeld"
+   ],
+   "titles": [
+    "hawkeye",
+    "marvel-zombies",
+    "doomsday",
+    "marvels"
+   ],
+   "credits": []
+  },
+  {
+   "id": "katerinawells",
+   "name": "Katerina Wells",
+   "aliases": [],
+   "actors": [
+    "Mary McDonnell"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kathleensparr",
+   "name": "Kathleen Sparr",
+   "aliases": [],
+   "actors": [
+    "Christina Cabot"
+   ],
+   "titles": [
+    "incredible-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "katy",
+   "name": "Katy",
+   "aliases": [
+    "Katy Chen"
+   ],
+   "actors": [
+    "Awkwafina",
+    "Tsai Chin"
+   ],
+   "titles": [
+    "shang-chi",
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kavitarao",
+   "name": "Kavita Rao",
+   "aliases": [],
+   "actors": [
+    "Shohreh Aghdashloo"
+   ],
+   "titles": [
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kazimierzkazimierczak",
+   "name": "Kazimierz Kazimierczak",
+   "aliases": [
+    "Kazimierz \"Kazi\" Kazimierczak"
+   ],
+   "actors": [
+    "Fra Fee"
+   ],
+   "titles": [
+    "hawkeye"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kelshanahan",
+   "name": "Kel Shanahan",
+   "aliases": [],
+   "actors": [
+    "Jefferson Cox"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kelly",
+   "name": "Kelly",
+   "aliases": [],
+   "actors": [
+    "Bruce Davison"
+   ],
+   "titles": [
+    "x-men"
+   ],
+   "credits": []
+  },
+  {
+   "id": "khonshu",
+   "name": "Khonshu",
+   "aliases": [],
+   "actors": [
+    "F. Murray Abraham",
+    "Piotr Michael"
+   ],
+   "titles": [
+    "moon-knight",
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kidloki",
+   "name": "Kid Loki",
+   "aliases": [],
+   "actors": [
+    "Jack Veal"
+   ],
+   "titles": [
+    "loki"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kidomega",
+   "name": "Kid Omega",
+   "aliases": [],
+   "actors": [
+    "Ken Leung"
+   ],
+   "titles": [
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "killmonger",
+   "name": "Killmonger",
+   "aliases": [
+    "N'Jadaka",
+    "Erik \"Killmonger\" Stevens"
+   ],
+   "actors": [
+    "Michael B. Jordan"
+   ],
+   "titles": [
+    "black-panther",
+    "what-if",
+    "wakanda-forever"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kingo",
+   "name": "Kingo",
+   "aliases": [],
+   "actors": [
+    "Kumail Nanjiani"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kirstenmcduffie",
+   "name": "Kirsten McDuffie",
+   "aliases": [],
+   "actors": [
+    "Nikki M. James"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kittypryde",
+   "name": "Kitty Pryde",
+   "aliases": [],
+   "actors": [
+    "Katie Stuart",
+    "Elliot Page"
+   ],
+   "titles": [
+    "x2",
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "klev",
+   "name": "Klev",
+   "aliases": [],
+   "actors": [
+    "Zach Cherry"
+   ],
+   "titles": [
+    "shang-chi",
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "knox",
+   "name": "Knox",
+   "aliases": [],
+   "actors": [
+    "Rob Archer"
+   ],
+   "titles": [
+    "ant-man-wasp"
+   ],
+   "credits": []
+  },
+  {
+   "id": "korath",
+   "name": "Korath",
+   "aliases": [],
+   "actors": [
+    "Djimon Hounsou"
+   ],
+   "titles": [
+    "guardians",
+    "captain-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "korg",
+   "name": "Korg",
+   "aliases": [],
+   "actors": [
+    "Taika Waititi"
+   ],
+   "titles": [
+    "endgame",
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kraglin",
+   "name": "Kraglin",
+   "aliases": [
+    "Kraglin Obfonteri"
+   ],
+   "actors": [
+    "Sean Gunn"
+   ],
+   "titles": [
+    "holiday-special",
+    "guardians-3",
+    "endgame"
+   ],
+   "credits": [
+    "guardians-2"
+   ]
+  },
+  {
+   "id": "kro",
+   "name": "Kro",
+   "aliases": [],
+   "actors": [
+    "Bill Skarsgård"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kuda",
+   "name": "Kuda",
+   "aliases": [],
+   "actors": [
+    "Steve Toussaint"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kurt",
+   "name": "Kurt",
+   "aliases": [],
+   "actors": [
+    "David Dastmalchian"
+   ],
+   "titles": [
+    "ant-man",
+    "ant-man-wasp"
+   ],
+   "credits": []
+  },
+  {
+   "id": "kurtwagner",
+   "name": "Kurt Wagner",
+   "aliases": [
+    "Nightcrawler"
+   ],
+   "actors": [
+    "Alan Cumming",
+    "Kodi Smit-McPhee"
+   ],
+   "titles": [
+    "x2",
+    "deadpool-2",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "laufey",
+   "name": "Laufey",
+   "aliases": [],
+   "actors": [
+    "Colm Feore"
+   ],
+   "titles": [
+    "thor"
+   ],
+   "credits": []
+  },
+  {
+   "id": "laura",
+   "name": "Laura",
+   "aliases": [
+    "X-23"
+   ],
+   "actors": [
+    "Dafne Keen"
+   ],
+   "titles": [
+    "logan",
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "laurabarton",
+   "name": "Laura Barton",
+   "aliases": [],
+   "actors": [
+    "Linda Cardellini"
+   ],
+   "titles": [
+    "age-of-ultron",
+    "endgame",
+    "hawkeye"
+   ],
+   "credits": []
+  },
+  {
+   "id": "laylaelfaouly",
+   "name": "Layla El-Faouly",
+   "aliases": [
+    "Scarlet Scarab"
+   ],
+   "actors": [
+    "May Calamawy"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "leah",
+   "name": "Leah",
+   "aliases": [],
+   "actors": [
+    "Miki Ishikawa"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "leilataylor",
+   "name": "Leila Taylor",
+   "aliases": [],
+   "actors": [
+    "Xosha Roquemore"
+   ],
+   "titles": [
+    "brave-new-world"
+   ],
+   "credits": []
+  },
+  {
+   "id": "lemarhoskins",
+   "name": "Lemar Hoskins",
+   "aliases": [
+    "Battlestar"
+   ],
+   "actors": [
+    "Clé Bennett"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "leonardsamson",
+   "name": "Leonard Samson",
+   "aliases": [],
+   "actors": [
+    "Ty Burrell"
+   ],
+   "titles": [
+    "incredible-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "leroybradford",
+   "name": "Leroy Bradford",
+   "aliases": [],
+   "actors": [
+    "Charlie Hudson III"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "liliacalderu",
+   "name": "Lilia Calderu",
+   "aliases": [],
+   "actors": [
+    "Patti LuPone"
+   ],
+   "titles": [
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "lionelmccoy",
+   "name": "Lionel McCoy",
+   "aliases": [
+    "Lionel \"Ray\" McCoy"
+   ],
+   "actors": [
+    "Nathan Wallace"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "liorn",
+   "name": "Liorn",
+   "aliases": [],
+   "actors": [
+    "Leonardo Nam"
+   ],
+   "titles": [
+    "werewolf-by-night"
+   ],
+   "credits": []
+  },
+  {
+   "id": "lisamolinari",
+   "name": "Lisa Molinari",
+   "aliases": [],
+   "actors": [
+    "Lauren Morais"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "liz",
+   "name": "Liz",
+   "aliases": [],
+   "actors": [
+    "Laura Harrier"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "logan",
+   "name": "Logan",
+   "aliases": [
+    "Wolverine",
+    "X-24"
+   ],
+   "actors": [
+    "Hugh Jackman"
+   ],
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-3",
+    "logan",
+    "deadpool-2",
+    "deadpool-wolverine",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "loki",
+   "name": "Loki",
+   "aliases": [],
+   "actors": [
+    "Tom Hiddleston",
+    "cameo appearance"
+   ],
+   "titles": [
+    "thor",
+    "avengers",
+    "dark-world",
+    "ragnarok",
+    "infinity-war",
+    "endgame",
+    "loki",
+    "love-and-thunder",
+    "loki-2",
+    "doomsday"
+   ],
+   "credits": [
+    "quantumania"
+   ]
+  },
+  {
+   "id": "lonnielincoln",
+   "name": "Lonnie Lincoln",
+   "aliases": [
+    "Tombstone"
+   ],
+   "actors": [
+    "Eugene Byrd",
+    "Marvin Jones III"
+   ],
+   "titles": [
+    "friendly-neighborhood",
+    "brand-new-day"
+   ],
+   "credits": []
+  },
+  {
+   "id": "lordkrylar",
+   "name": "Lord Krylar",
+   "aliases": [],
+   "actors": [
+    "Bill Murray"
+   ],
+   "titles": [
+    "quantumania"
+   ],
+   "credits": []
+  },
+  {
+   "id": "love",
+   "name": "Love",
+   "aliases": [],
+   "actors": [
+    "India Rose Hemsworth"
+   ],
+   "titles": [
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "luca",
+   "name": "Luca",
+   "aliases": [],
+   "actors": [
+    "Patrick Murney"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "lucian",
+   "name": "Lucian",
+   "aliases": [],
+   "actors": [
+    "Scott Adkins"
+   ],
+   "titles": [
+    "doctor-strange"
+   ],
+   "credits": []
+  },
+  {
+   "id": "luis",
+   "name": "Luis",
+   "aliases": [],
+   "actors": [
+    "Michael Peña"
+   ],
+   "titles": [
+    "ant-man",
+    "ant-man-wasp"
+   ],
+   "credits": []
+  },
+  {
+   "id": "lukecage",
+   "name": "Luke Cage",
+   "aliases": [],
+   "actors": [
+    "Mike Colter"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "lukejacobson",
+   "name": "Luke Jacobson",
+   "aliases": [],
+   "actors": [
+    "Griffin Matthews"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "luna",
+   "name": "Luna",
+   "aliases": [],
+   "actors": [
+    "John Hedges"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "lylla",
+   "name": "Lylla",
+   "aliases": [],
+   "actors": [
+    "Linda Cardellini"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "lynnenichols",
+   "name": "Lynne Nichols",
+   "aliases": [],
+   "actors": [
+    "Sarah Niles"
+   ],
+   "titles": [
+    "fantastic-four"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mbaku",
+   "name": "M'Baku",
+   "aliases": [],
+   "actors": [
+    "Winston Duke"
+   ],
+   "titles": [
+    "black-panther",
+    "infinity-war",
+    "endgame",
+    "wakanda-forever",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "magnucci",
+   "name": "Ma Gnucci",
+   "aliases": [],
+   "actors": [
+    "Judith Light"
+   ],
+   "titles": [
+    "punisher-last-kill"
+   ],
+   "credits": []
+  },
+  {
+   "id": "macgargan",
+   "name": "Mac Gargan",
+   "aliases": [
+    "Scorpion"
+   ],
+   "actors": [
+    "Michael Mando",
+    "Jonathan Medina"
+   ],
+   "titles": [
+    "homecoming",
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "madelinestanton",
+   "name": "Madeline Stanton",
+   "aliases": [],
+   "actors": [
+    "Cree Summer"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "madisynnking",
+   "name": "Madisynn King",
+   "aliases": [],
+   "actors": [
+    "Patty Guggenheim"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "maggie",
+   "name": "Maggie",
+   "aliases": [],
+   "actors": [
+    "Judy Greer"
+   ],
+   "titles": [
+    "ant-man",
+    "ant-man-wasp"
+   ],
+   "credits": []
+  },
+  {
+   "id": "magneto",
+   "name": "Magneto",
+   "aliases": [
+    "Erik Lehnsherr"
+   ],
+   "actors": [
+    "Ian McKellen"
+   ],
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-3",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "makkari",
+   "name": "Makkari",
+   "aliases": [],
+   "actors": [
+    "Lauren Ridloff"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "malekith",
+   "name": "Malekith",
+   "aliases": [],
+   "actors": [
+    "Christopher Eccleston"
+   ],
+   "titles": [
+    "dark-world"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mallorybook",
+   "name": "Mallory Book",
+   "aliases": [],
+   "actors": [
+    "Renée Elise Goldsberry"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mantis",
+   "name": "Mantis",
+   "aliases": [],
+   "actors": [
+    "Pom Klementieff"
+   ],
+   "titles": [
+    "guardians-2",
+    "infinity-war",
+    "endgame",
+    "holiday-special",
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "marcspector",
+   "name": "Marc Spector",
+   "aliases": [
+    "Moon Knight"
+   ],
+   "actors": [
+    "Oscar Isaac"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "margemccaffrey",
+   "name": "Marge McCaffrey",
+   "aliases": [],
+   "actors": [
+    "Lili Taylor"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mariahill",
+   "name": "Maria Hill",
+   "aliases": [],
+   "actors": [
+    "Cobie Smulders",
+    "Juliet Stevenson"
+   ],
+   "titles": [
+    "winter-soldier",
+    "age-of-ultron",
+    "endgame",
+    "far-from-home",
+    "secret-invasion",
+    "avengers"
+   ],
+   "credits": [
+    "infinity-war"
+   ]
+  },
+  {
+   "id": "mariarambeau",
+   "name": "Maria Rambeau",
+   "aliases": [
+    "Captain Marvel"
+   ],
+   "actors": [
+    "Lashana Lynch"
+   ],
+   "titles": [
+    "captain-marvel",
+    "multiverse-of-madness"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mariastark",
+   "name": "Maria Stark",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "civil-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "marie",
+   "name": "Marie",
+   "aliases": [
+    "Rogue"
+   ],
+   "actors": [
+    "Anna Paquin"
+   ],
+   "titles": [
+    "x2",
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "marthawilliams",
+   "name": "Martha Williams",
+   "aliases": [],
+   "actors": [
+    "Shola Adewusi"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "martina",
+   "name": "Martina",
+   "aliases": [],
+   "actors": [
+    "Débora Nascimento"
+   ],
+   "titles": [
+    "incredible-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "martinex",
+   "name": "Martinex",
+   "aliases": [],
+   "actors": [
+    "Michael Rosenbaum"
+   ],
+   "titles": [
+    "guardians-2",
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "maryjanewatson",
+   "name": "Mary Jane Watson",
+   "aliases": [],
+   "actors": [
+    "Kirsten Dunst"
+   ],
+   "titles": [
+    "spider-man",
+    "spider-man-2",
+    "spider-man-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "marymacpherran",
+   "name": "Mary MacPherran",
+   "aliases": [
+    "Titania"
+   ],
+   "actors": [
+    "Jameela Jamil"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "maryparker",
+   "name": "Mary Parker",
+   "aliases": [],
+   "actors": [
+    "Embeth Davidtz"
+   ],
+   "titles": [
+    "amazing-spider-man",
+    "amazing-spider-man-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "marypuppins",
+   "name": "Mary Puppins",
+   "aliases": [
+    "Dogpool"
+   ],
+   "actors": [
+    "dog actor"
+   ],
+   "titles": [
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "masterkarja",
+   "name": "Master Karja",
+   "aliases": [],
+   "actors": [
+    "Nathan Fillion"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mattmurdock",
+   "name": "Matt Murdock",
+   "aliases": [
+    "Daredevil"
+   ],
+   "actors": [
+    "Ben Affleck",
+    "Charlie Cox"
+   ],
+   "titles": [
+    "daredevil",
+    "she-hulk",
+    "echo",
+    "friendly-neighborhood",
+    "daredevil-born-again",
+    "daredevil-born-again-2",
+    "no-way-home"
+   ],
+   "credits": []
+  },
+  {
+   "id": "matthewellis",
+   "name": "Matthew Ellis",
+   "aliases": [],
+   "actors": [
+    "William Sadler"
+   ],
+   "titles": [
+    "iron-man-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "maxdillon",
+   "name": "Max Dillon",
+   "aliases": [
+    "Electro"
+   ],
+   "actors": [
+    "Jamie Foxx"
+   ],
+   "titles": [
+    "amazing-spider-man-2",
+    "no-way-home"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mayparker",
+   "name": "May Parker",
+   "aliases": [],
+   "actors": [
+    "Rosemary Harris",
+    "Sally Field",
+    "Marisa Tomei",
+    "Kari Wahlgren"
+   ],
+   "titles": [
+    "spider-man",
+    "spider-man-2",
+    "spider-man-3",
+    "amazing-spider-man",
+    "amazing-spider-man-2",
+    "civil-war",
+    "homecoming",
+    "endgame",
+    "far-from-home",
+    "no-way-home",
+    "friendly-neighborhood",
+    "brand-new-day"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mayahansen",
+   "name": "Maya Hansen",
+   "aliases": [],
+   "actors": [
+    "Rebecca Hall"
+   ],
+   "titles": [
+    "iron-man-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mayalopez",
+   "name": "Maya Lopez",
+   "aliases": [
+    "Echo"
+   ],
+   "actors": [
+    "Alaqua Cox"
+   ],
+   "titles": [
+    "hawkeye",
+    "echo"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mel",
+   "name": "Mel",
+   "aliases": [],
+   "actors": [
+    "Geraldine Viswanathan"
+   ],
+   "titles": [
+    "thunderbolts"
+   ],
+   "credits": []
+  },
+  {
+   "id": "melinavostokoff",
+   "name": "Melina Vostokoff",
+   "aliases": [],
+   "actors": [
+    "Rachel Weisz",
+    "Kari Wahlgren"
+   ],
+   "titles": [
+    "black-widow",
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mephisto",
+   "name": "Mephisto",
+   "aliases": [],
+   "actors": [
+    "Sacha Baron Cohen"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "meredithquill",
+   "name": "Meredith Quill",
+   "aliases": [],
+   "actors": [
+    "Laura Haddock"
+   ],
+   "titles": [
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "michellejoneswatson",
+   "name": "Michelle Jones-Watson",
+   "aliases": [
+    "Michelle",
+    "MJ",
+    "Michelle \"MJ\" Jones-Watson"
+   ],
+   "actors": [
+    "Zendaya"
+   ],
+   "titles": [
+    "homecoming",
+    "far-from-home",
+    "no-way-home",
+    "brand-new-day"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mickey",
+   "name": "Mickey",
+   "aliases": [],
+   "actors": [
+    "Dónall Ó Héalai"
+   ],
+   "titles": [
+    "punisher-last-kill"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mikemelendez",
+   "name": "Mike Melendez",
+   "aliases": [
+    "Mike \"Matterhorn\" Melendez"
+   ],
+   "actors": [
+    "Bobby Hernandez"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "milamasaryk",
+   "name": "Mila Masaryk",
+   "aliases": [
+    "Unicorn"
+   ],
+   "actors": [
+    "Sarah Natochenny"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "minnerva",
+   "name": "Minn-Erva",
+   "aliases": [],
+   "actors": [
+    "Gemma Chan"
+   ],
+   "titles": [
+    "captain-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "miriamsharpe",
+   "name": "Miriam Sharpe",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "civil-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "missminutes",
+   "name": "Miss Minutes",
+   "aliases": [],
+   "actors": [
+    "Tara Strong"
+   ],
+   "titles": [
+    "loki",
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mitchellellison",
+   "name": "Mitchell Ellison",
+   "aliases": [],
+   "actors": [
+    "Geoffrey Cantor"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mobius",
+   "name": "Mobius",
+   "aliases": [
+    "Mobius M. Mobius"
+   ],
+   "actors": [
+    "Owen Wilson"
+   ],
+   "titles": [
+    "loki",
+    "loki-2",
+    "doomsday"
+   ],
+   "credits": [
+    "quantumania"
+   ]
+  },
+  {
+   "id": "mogart",
+   "name": "Mogart",
+   "aliases": [],
+   "actors": [
+    "Loic Mabanza"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "moiramactaggert",
+   "name": "Moira MacTaggert",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "x-men-3"
+   ]
+  },
+  {
+   "id": "monicarambeau",
+   "name": "Monica Rambeau",
+   "aliases": [],
+   "actors": [
+    "Teyonah Parris"
+   ],
+   "titles": [
+    "wandavision",
+    "marvels"
+   ],
+   "credits": []
+  },
+  {
+   "id": "morriswalters",
+   "name": "Morris Walters",
+   "aliases": [],
+   "actors": [
+    "Mark Linn-Baker"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mrcharles",
+   "name": "Mr. Charles",
+   "aliases": [],
+   "actors": [
+    "Matthew Lillard"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mrcobbwell",
+   "name": "Mr. Cobbwell",
+   "aliases": [],
+   "actors": [
+    "Tunde Adebimpe"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mrparadox",
+   "name": "Mr. Paradox",
+   "aliases": [],
+   "actors": [
+    "Matthew Macfadyen"
+   ],
+   "titles": [
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mrs",
+   "name": "Mrs",
+   "aliases": [],
+   "actors": [
+    "Celia Weston",
+    "Jodi Long"
+   ],
+   "titles": [
+    "hulk",
+    "shang-chi"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mswarren",
+   "name": "Ms. Warren",
+   "aliases": [],
+   "actors": [
+    "Selenis Leyva"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "muneebakhan",
+   "name": "Muneeba Khan",
+   "aliases": [],
+   "actors": [
+    "Zenobia Shroff"
+   ],
+   "titles": [
+    "ms-marvel",
+    "marvels",
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "mystique",
+   "name": "Mystique",
+   "aliases": [
+    "Raven Darkholme",
+    "Raven Darkhölme"
+   ],
+   "actors": [
+    "Rebecca Romijn-Stamos",
+    "Rebecca Romijn"
+   ],
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-3",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "njobu",
+   "name": "N'Jobu",
+   "aliases": [],
+   "actors": [
+    "Sterling K. Brown"
+   ],
+   "titles": [
+    "black-panther"
+   ],
+   "credits": []
+  },
+  {
+   "id": "najaf",
+   "name": "Najaf",
+   "aliases": [],
+   "actors": [
+    "Azhar Usman"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "najma",
+   "name": "Najma",
+   "aliases": [],
+   "actors": [
+    "Nimra Bucha"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nakia",
+   "name": "Nakia",
+   "aliases": [],
+   "actors": [
+    "Lupita Nyong'o"
+   ],
+   "titles": [
+    "black-panther",
+    "wakanda-forever"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nakiabahadir",
+   "name": "Nakia Bahadir",
+   "aliases": [],
+   "actors": [
+    "Yasmeen Fletcher"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "namor",
+   "name": "Namor",
+   "aliases": [],
+   "actors": [
+    "Tenoch Huerta Mejía"
+   ],
+   "titles": [
+    "wakanda-forever",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "namora",
+   "name": "Namora",
+   "aliases": [],
+   "actors": [
+    "Mabel Cadena"
+   ],
+   "titles": [
+    "wakanda-forever",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nataliewashington",
+   "name": "Natalie Washington",
+   "aliases": [],
+   "actors": [
+    "Lyric Ross"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "natasharomanoff",
+   "name": "Natasha Romanoff",
+   "aliases": [
+    "Black Widow"
+   ],
+   "actors": [
+    "Scarlett Johansson",
+    "Lake Bell"
+   ],
+   "titles": [
+    "iron-man-2",
+    "avengers",
+    "winter-soldier",
+    "age-of-ultron",
+    "civil-war",
+    "infinity-war",
+    "captain-marvel",
+    "endgame",
+    "black-widow",
+    "what-if",
+    "ragnarok"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nebula",
+   "name": "Nebula",
+   "aliases": [],
+   "actors": [
+    "Karen Gillan"
+   ],
+   "titles": [
+    "guardians",
+    "guardians-2",
+    "infinity-war",
+    "endgame",
+    "holiday-special",
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nedleeds",
+   "name": "Ned Leeds",
+   "aliases": [
+    "Ned"
+   ],
+   "actors": [
+    "Jacob Batalon"
+   ],
+   "titles": [
+    "homecoming",
+    "endgame",
+    "far-from-home",
+    "no-way-home",
+    "brand-new-day"
+   ],
+   "credits": []
+  },
+  {
+   "id": "negasonicteenagewarhead",
+   "name": "Negasonic Teenage Warhead",
+   "aliases": [],
+   "actors": [
+    "Brianna Hildebrand"
+   ],
+   "titles": [
+    "deadpool",
+    "deadpool-2",
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nickfury",
+   "name": "Nick Fury",
+   "aliases": [],
+   "actors": [
+    "cameo appearance",
+    "Samuel L. Jackson"
+   ],
+   "titles": [
+    "iron-man",
+    "iron-man-2",
+    "avengers",
+    "winter-soldier",
+    "age-of-ultron",
+    "captain-marvel",
+    "endgame",
+    "far-from-home",
+    "secret-invasion",
+    "marvels",
+    "secret-wars",
+    "thor",
+    "captain-america",
+    "infinity-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nickytorres",
+   "name": "Nicky Torres",
+   "aliases": [],
+   "actors": [
+    "Nick Jordan"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nico",
+   "name": "Nico",
+   "aliases": [],
+   "actors": [
+    "Noah Mills"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nicominoru",
+   "name": "Nico Minoru",
+   "aliases": [],
+   "actors": [
+    "Grace Song"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nicodemuswest",
+   "name": "Nicodemus West",
+   "aliases": [],
+   "actors": [
+    "Michael Stuhlbarg"
+   ],
+   "titles": [
+    "doctor-strange",
+    "multiverse-of-madness"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nikkiramos",
+   "name": "Nikki Ramos",
+   "aliases": [],
+   "actors": [
+    "Ginger Gonzaga"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nikolasnatchios",
+   "name": "Nikolas Natchios",
+   "aliases": [],
+   "actors": [
+    "Erick Avari"
+   ],
+   "titles": [
+    "daredevil"
+   ],
+   "credits": []
+  },
+  {
+   "id": "nkati",
+   "name": "Nkati",
+   "aliases": [
+    "The Lion"
+   ],
+   "actors": [
+    "Cress Williams"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "noni",
+   "name": "Noni",
+   "aliases": [],
+   "actors": [
+    "Winnie Harlow"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "normanosborn",
+   "name": "Norman Osborn",
+   "aliases": [
+    "Green Goblin"
+   ],
+   "actors": [
+    "Willem Dafoe",
+    "Chris Cooper",
+    "Colman Domingo"
+   ],
+   "titles": [
+    "spider-man",
+    "amazing-spider-man-2",
+    "no-way-home",
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "obadiahstane",
+   "name": "Obadiah Stane",
+   "aliases": [],
+   "actors": [
+    "Jeff Bridges"
+   ],
+   "titles": [
+    "iron-man",
+    "far-from-home"
+   ],
+   "credits": []
+  },
+  {
+   "id": "odin",
+   "name": "Odin",
+   "aliases": [],
+   "actors": [
+    "Anthony Hopkins"
+   ],
+   "titles": [
+    "thor",
+    "dark-world",
+    "ragnarok",
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "odysseus",
+   "name": "Odysseus",
+   "aliases": [],
+   "actors": [
+    "Kiff VandenHeuvel"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "oeznik",
+   "name": "Oeznik",
+   "aliases": [],
+   "actors": [
+    "Nicholas Pryor"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "officerkrieger",
+   "name": "Officer Krieger",
+   "aliases": [],
+   "actors": [
+    "Kevin Patrick Walls"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "okoye",
+   "name": "Okoye",
+   "aliases": [],
+   "actors": [
+    "Danai Gurira",
+    "Kenna Ramsey"
+   ],
+   "titles": [
+    "black-panther",
+    "infinity-war",
+    "endgame",
+    "wakanda-forever",
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ororomunroe",
+   "name": "Ororo Munroe",
+   "aliases": [
+    "Storm"
+   ],
+   "actors": [
+    "Halle Berry",
+    "Alexandra Shipp"
+   ],
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-3",
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ottooctavius",
+   "name": "Otto Octavius",
+   "aliases": [
+    "Doctor Octopus"
+   ],
+   "actors": [
+    "Alfred Molina",
+    "Hugh Dancy"
+   ],
+   "titles": [
+    "spider-man-2",
+    "no-way-home",
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ouroboros",
+   "name": "Ouroboros",
+   "aliases": [],
+   "actors": [
+    "Ke Huy Quan"
+   ],
+   "titles": [
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "pcleary",
+   "name": "P. Cleary",
+   "aliases": [],
+   "actors": [
+    "Arian Moayed"
+   ],
+   "titles": [
+    "ms-marvel",
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "pagon",
+   "name": "Pagon",
+   "aliases": [],
+   "actors": [
+    "Killian Scott"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "aliases": [],
+   "actors": [
+    "Yerman Gur"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "parker",
+   "name": "Parker",
+   "aliases": [],
+   "actors": [
+    "Jacob Batalon",
+    "Isabella Amara",
+    "Tiffany Espensen",
+    "Ethan Dizon"
+   ],
+   "titles": [
+    "infinity-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "parkerrobbins",
+   "name": "Parker Robbins",
+   "aliases": [
+    "The Hood"
+   ],
+   "actors": [
+    "Anthony Ramos"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "patrickconnor",
+   "name": "Patrick Connor",
+   "aliases": [],
+   "actors": [
+    "Joseph D. Reitman"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "pauldenning",
+   "name": "Paul Denning",
+   "aliases": [
+    "Paladin"
+   ],
+   "actors": [
+    "Todd Stashwick"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "pearl",
+   "name": "Pearl",
+   "aliases": [],
+   "actors": [
+    "Eric Edwards"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "pearlpangan",
+   "name": "Pearl Pangan",
+   "aliases": [],
+   "actors": [
+    "Cathy Ang"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "peggycarter",
+   "name": "Peggy Carter",
+   "aliases": [
+    "Margaret \"Peggy\" Carter",
+    "Margaret Carter",
+    "Captain Carter"
+   ],
+   "actors": [
+    "Hayley Atwell"
+   ],
+   "titles": [
+    "captain-america",
+    "winter-soldier",
+    "age-of-ultron",
+    "endgame",
+    "what-if",
+    "multiverse-of-madness",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "pepperpotts",
+   "name": "Pepper Potts",
+   "aliases": [
+    "Virginia \"Pepper\" Potts",
+    "Virginia Potts"
+   ],
+   "actors": [
+    "Gwyneth Paltrow"
+   ],
+   "titles": [
+    "iron-man",
+    "iron-man-2",
+    "iron-man-3",
+    "homecoming",
+    "infinity-war",
+    "endgame",
+    "avengers"
+   ],
+   "credits": []
+  },
+  {
+   "id": "peterparker",
+   "name": "Peter Parker",
+   "aliases": [
+    "Spider-Man"
+   ],
+   "actors": [
+    "Tobey Maguire",
+    "Andrew Garfield",
+    "Tom Holland",
+    "Hudson Thames"
+   ],
+   "titles": [
+    "spider-man",
+    "spider-man-2",
+    "spider-man-3",
+    "amazing-spider-man",
+    "amazing-spider-man-2",
+    "civil-war",
+    "homecoming",
+    "infinity-war",
+    "endgame",
+    "far-from-home",
+    "no-way-home",
+    "friendly-neighborhood",
+    "marvel-zombies",
+    "brand-new-day",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "peterquill",
+   "name": "Peter Quill",
+   "aliases": [
+    "Star-Lord"
+   ],
+   "actors": [
+    "Chris Pratt"
+   ],
+   "titles": [
+    "guardians",
+    "guardians-2",
+    "infinity-war",
+    "endgame",
+    "holiday-special",
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "peterrasputin",
+   "name": "Peter Rasputin",
+   "aliases": [
+    "Colossus"
+   ],
+   "actors": [
+    "Daniel Cudmore"
+   ],
+   "titles": [
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "peterwisdom",
+   "name": "Peter Wisdom",
+   "aliases": [],
+   "actors": [
+    "Rob Delaney"
+   ],
+   "titles": [
+    "deadpool-2",
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "phastos",
+   "name": "Phastos",
+   "aliases": [],
+   "actors": [
+    "Brian Tyree Henry"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "philcoulson",
+   "name": "Phil Coulson",
+   "aliases": [],
+   "actors": [
+    "Clark Gregg"
+   ],
+   "titles": [
+    "thor",
+    "captain-marvel"
+   ],
+   "credits": [
+    "iron-man-2"
+   ]
+  },
+  {
+   "id": "philgrayfield",
+   "name": "Phil Grayfield",
+   "aliases": [],
+   "actors": [
+    "Roger Craig Smith"
+   ],
+   "titles": [
+    "friendly-neighborhood"
+   ],
+   "credits": []
+  },
+  {
+   "id": "phineasmason",
+   "name": "Phineas Mason",
+   "aliases": [],
+   "actors": [
+    "Michael Chernus"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "phlektik",
+   "name": "Phlektik",
+   "aliases": [],
+   "actors": [
+    "Pete Davidson"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "phyla",
+   "name": "Phyla",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "pierce",
+   "name": "Pierce",
+   "aliases": [],
+   "actors": [
+    "Boyd Holbrook"
+   ],
+   "titles": [
+    "logan"
+   ],
+   "credits": []
+  },
+  {
+   "id": "pietromaximoff",
+   "name": "Pietro Maximoff",
+   "aliases": [],
+   "actors": [
+    "Aaron Taylor-Johnson"
+   ],
+   "titles": [
+    "age-of-ultron"
+   ],
+   "credits": [
+    "winter-soldier"
+   ]
+  },
+  {
+   "id": "pipthetroll",
+   "name": "Pip the Troll",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "eternals"
+   ]
+  },
+  {
+   "id": "prescod",
+   "name": "Prescod",
+   "aliases": [],
+   "actors": [
+    "Richard Dormer"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "princeyan",
+   "name": "Prince Yan",
+   "aliases": [],
+   "actors": [
+    "Park Seo-joon"
+   ],
+   "titles": [
+    "marvels"
+   ],
+   "credits": []
+  },
+  {
+   "id": "professorwilkes",
+   "name": "Professor Wilkes",
+   "aliases": [],
+   "actors": [
+    "Jim Rash"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "proximamidnight",
+   "name": "Proxima Midnight",
+   "aliases": [],
+   "actors": [
+    "Carrie Coon"
+   ],
+   "titles": [
+    "infinity-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "psylocke",
+   "name": "Psylocke",
+   "aliases": [],
+   "actors": [
+    "Meiling Melançon"
+   ],
+   "titles": [
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "quaz",
+   "name": "Quaz",
+   "aliases": [],
+   "actors": [
+    "William Jackson Harper"
+   ],
+   "titles": [
+    "quantumania"
+   ],
+   "credits": []
+  },
+  {
+   "id": "quentinbeck",
+   "name": "Quentin Beck",
+   "aliases": [
+    "Mysterio"
+   ],
+   "actors": [
+    "Jake Gyllenhaal"
+   ],
+   "titles": [
+    "far-from-home",
+    "no-way-home"
+   ],
+   "credits": []
+  },
+  {
+   "id": "quicksilver",
+   "name": "Quicksilver",
+   "aliases": [],
+   "actors": [
+    "Evan Peters"
+   ],
+   "titles": [
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "quill",
+   "name": "Quill",
+   "aliases": [],
+   "actors": [
+    "Gregg Henry"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "quinn",
+   "name": "Quinn",
+   "aliases": [],
+   "actors": [
+    "Donal Logue"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "raava",
+   "name": "Raava",
+   "aliases": [],
+   "actors": [
+    "Don Cheadle"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rachelrozman",
+   "name": "Rachel Rozman",
+   "aliases": [],
+   "actors": [
+    "Natasha Lyonne"
+   ],
+   "titles": [
+    "fantastic-four"
+   ],
+   "credits": []
+  },
+  {
+   "id": "racquel",
+   "name": "Racquel",
+   "aliases": [],
+   "actors": [
+    "Traci Lords"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rajitratha",
+   "name": "Rajit Ratha",
+   "aliases": [],
+   "actors": [
+    "Irrfan Khan"
+   ],
+   "titles": [
+    "amazing-spider-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rakim",
+   "name": "Rakim",
+   "aliases": [],
+   "actors": [
+    "Gary Anthony Williams"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ralphbohner",
+   "name": "Ralph Bohner",
+   "aliases": [],
+   "actors": [
+    "Evan Peters"
+   ],
+   "titles": [
+    "wandavision",
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ramonda",
+   "name": "Ramonda",
+   "aliases": [],
+   "actors": [
+    "Angela Bassett"
+   ],
+   "titles": [
+    "black-panther",
+    "endgame",
+    "wakanda-forever"
+   ],
+   "credits": []
+  },
+  {
+   "id": "randyvale",
+   "name": "Randy Vale",
+   "aliases": [],
+   "actors": [
+    "Christopher Berry"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ravonnarenslayer",
+   "name": "Ravonna Renslayer",
+   "aliases": [],
+   "actors": [
+    "Gugu Mbatha-Raw"
+   ],
+   "titles": [
+    "loki",
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "raza",
+   "name": "Raza",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "iron-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "razorfist",
+   "name": "Razor Fist",
+   "aliases": [],
+   "actors": [
+    "Florian Munteanu"
+   ],
+   "titles": [
+    "shang-chi"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rebeccakaplan",
+   "name": "Rebecca Kaplan",
+   "aliases": [],
+   "actors": [
+    "Maria Dizzia"
+   ],
+   "titles": [
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "redskull",
+   "name": "Red Skull",
+   "aliases": [
+    "Stonekeeper"
+   ],
+   "actors": [
+    "Ross Marquand"
+   ],
+   "titles": [
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "reedrichards",
+   "name": "Reed Richards",
+   "aliases": [
+    "Mister Fantastic"
+   ],
+   "actors": [
+    "John Krasinski",
+    "Pedro Pascal"
+   ],
+   "titles": [
+    "multiverse-of-madness",
+    "fantastic-four",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "remylebeau",
+   "name": "Remy LeBeau",
+   "aliases": [
+    "Gambit"
+   ],
+   "actors": [
+    "Channing Tatum"
+   ],
+   "titles": [
+    "doomsday",
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "retch",
+   "name": "Retch",
+   "aliases": [],
+   "actors": [
+    "Evan Jones"
+   ],
+   "titles": [
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rhomanndey",
+   "name": "Rhomann Dey",
+   "aliases": [],
+   "actors": [
+    "John C. Reilly"
+   ],
+   "titles": [
+    "guardians"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rice",
+   "name": "Rice",
+   "aliases": [],
+   "actors": [
+    "Richard E. Grant"
+   ],
+   "titles": [
+    "logan"
+   ],
+   "credits": []
+  },
+  {
+   "id": "richardparker",
+   "name": "Richard Parker",
+   "aliases": [],
+   "actors": [
+    "Campbell Scott"
+   ],
+   "titles": [
+    "amazing-spider-man",
+    "amazing-spider-man-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rickmason",
+   "name": "Rick Mason",
+   "aliases": [],
+   "actors": [
+    "O-T Fagbenle"
+   ],
+   "titles": [
+    "black-widow",
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rintrah",
+   "name": "Rintrah",
+   "aliases": [],
+   "actors": [
+    "Adam Hugill"
+   ],
+   "titles": [
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ririwilliams",
+   "name": "Riri Williams",
+   "aliases": [
+    "Ironheart"
+   ],
+   "actors": [
+    "Dominique Thorne"
+   ],
+   "titles": [
+    "wakanda-forever",
+    "ironheart",
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ritson",
+   "name": "Ritson",
+   "aliases": [],
+   "actors": [
+    "Dermot Mulroney"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "robberbaron",
+   "name": "Robber Baron",
+   "aliases": [],
+   "actors": [
+    "Richard Dixon"
+   ],
+   "titles": [
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rocket",
+   "name": "Rocket",
+   "aliases": [],
+   "actors": [
+    "Bradley Cooper"
+   ],
+   "titles": [
+    "guardians",
+    "guardians-2",
+    "infinity-war",
+    "endgame",
+    "holiday-special",
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rodriguez",
+   "name": "Rodriguez",
+   "aliases": [],
+   "actors": [
+    "Miguel Ferrer"
+   ],
+   "titles": [
+    "iron-man-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rogerharrington",
+   "name": "Roger Harrington",
+   "aliases": [],
+   "actors": [
+    "Martin Starr"
+   ],
+   "titles": [
+    "far-from-home",
+    "no-way-home"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rogue",
+   "name": "Rogue",
+   "aliases": [],
+   "actors": [
+    "Anna Paquin"
+   ],
+   "titles": [
+    "x-men"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ronantheaccuser",
+   "name": "Ronan the Accuser",
+   "aliases": [],
+   "actors": [
+    "Lee Pace"
+   ],
+   "titles": [
+    "guardians",
+    "captain-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ronniewilliams",
+   "name": "Ronnie Williams",
+   "aliases": [],
+   "actors": [
+    "Anji White"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rosadalton",
+   "name": "Rosa Dalton",
+   "aliases": [],
+   "actors": [
+    "Katie Finneran"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rosalieoctavius",
+   "name": "Rosalie Octavius",
+   "aliases": [],
+   "actors": [
+    "Donna Murphy"
+   ],
+   "titles": [
+    "spider-man-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rozblood",
+   "name": "Roz Blood",
+   "aliases": [],
+   "actors": [
+    "Shakira Barrera"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ruihua",
+   "name": "Ruihua",
+   "aliases": [],
+   "actors": [
+    "Dallas Liu"
+   ],
+   "titles": [
+    "shang-chi"
+   ],
+   "credits": []
+  },
+  {
+   "id": "russellcollins",
+   "name": "Russell Collins",
+   "aliases": [
+    "Firefist"
+   ],
+   "actors": [
+    "Julian Dennison"
+   ],
+   "titles": [
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "rusty",
+   "name": "Rusty",
+   "aliases": [
+    "Shatterstar"
+   ],
+   "actors": [
+    "Lewis Tan"
+   ],
+   "titles": [
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ruthbatseraph",
+   "name": "Ruth Bat-Seraph",
+   "aliases": [],
+   "actors": [
+    "Shira Haas"
+   ],
+   "titles": [
+    "brave-new-world"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sabretooth",
+   "name": "Sabretooth",
+   "aliases": [],
+   "actors": [
+    "Tyler Mane"
+   ],
+   "titles": [
+    "x-men"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sadiedeever",
+   "name": "Sadie Deever",
+   "aliases": [],
+   "actors": [
+    "Alysia Reiner"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sally",
+   "name": "Sally",
+   "aliases": [],
+   "actors": [
+    "Isabella Amara"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "samwilson",
+   "name": "Sam Wilson",
+   "aliases": [
+    "Falcon",
+    "Captain America"
+   ],
+   "actors": [
+    "Anthony Mackie"
+   ],
+   "titles": [
+    "winter-soldier",
+    "age-of-ultron",
+    "ant-man",
+    "civil-war",
+    "infinity-war",
+    "endgame",
+    "falcon-winter-soldier",
+    "brave-new-world",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "samuelsterns",
+   "name": "Samuel Sterns",
+   "aliases": [],
+   "actors": [
+    "Tim Blake Nelson"
+   ],
+   "titles": [
+    "incredible-hulk",
+    "brave-new-world"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sana",
+   "name": "Sana",
+   "aliases": [],
+   "actors": [
+    "Samina Ahmad"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sara",
+   "name": "Sara",
+   "aliases": [],
+   "actors": [
+    "Sheila Atim"
+   ],
+   "titles": [
+    "multiverse-of-madness",
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sarahconnor",
+   "name": "Sarah Connor",
+   "aliases": [],
+   "actors": [
+    "Linda Hamilton"
+   ],
+   "titles": [
+    "ragnarok"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sarahproctor",
+   "name": "Sarah Proctor",
+   "aliases": [
+    "\"Dottie Jones\""
+   ],
+   "actors": [
+    "Emma Caulfield Ford",
+    "Emma Caulfield"
+   ],
+   "titles": [
+    "wandavision",
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sarahwilson",
+   "name": "Sarah Wilson",
+   "aliases": [],
+   "actors": [
+    "Adepero Oduye"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "scottlang",
+   "name": "Scott Lang",
+   "aliases": [
+    "Ant-Man"
+   ],
+   "actors": [
+    "Paul Rudd"
+   ],
+   "titles": [
+    "ant-man",
+    "civil-war",
+    "ant-man-wasp",
+    "endgame",
+    "quantumania",
+    "marvel-zombies",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "scottsummers",
+   "name": "Scott Summers",
+   "aliases": [
+    "Cyclops"
+   ],
+   "actors": [
+    "James Marsden",
+    "Tye Sheridan"
+   ],
+   "titles": [
+    "x-men",
+    "x2",
+    "x-men-3",
+    "deadpool-2",
+    "doomsday"
+   ],
+   "credits": []
+  },
+  {
+   "id": "senatorkelly",
+   "name": "Senator Kelly",
+   "aliases": [],
+   "actors": [
+    "Bruce Davison"
+   ],
+   "titles": [
+    "x2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sersi",
+   "name": "Sersi",
+   "aliases": [],
+   "actors": [
+    "Gemma Chan"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sethvoelker",
+   "name": "Seth Voelker",
+   "aliases": [
+    "Sidewinder"
+   ],
+   "actors": [
+    "Giancarlo Esposito"
+   ],
+   "titles": [
+    "brave-new-world"
+   ],
+   "credits": []
+  },
+  {
+   "id": "seymour",
+   "name": "Seymour",
+   "aliases": [],
+   "actors": [
+    "Josie Totah"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "shallabal",
+   "name": "Shalla-Bal",
+   "aliases": [
+    "Silver Surfer"
+   ],
+   "actors": [
+    "Julia Garner"
+   ],
+   "titles": [
+    "fantastic-four"
+   ],
+   "credits": []
+  },
+  {
+   "id": "shangchi",
+   "name": "Shang-Chi",
+   "aliases": [
+    "Xu Shang-Chi",
+    "Shaun"
+   ],
+   "actors": [
+    "Simu Liu"
+   ],
+   "titles": [
+    "shang-chi",
+    "marvel-zombies",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sharoncarter",
+   "name": "Sharon Carter",
+   "aliases": [
+    "Agent 13",
+    "Power Broker"
+   ],
+   "actors": [
+    "Emily VanCamp"
+   ],
+   "titles": [
+    "winter-soldier",
+    "civil-war",
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sharondavis",
+   "name": "Sharon Davis",
+   "aliases": [],
+   "actors": [
+    "Debra Jo Rupp"
+   ],
+   "titles": [
+    "wandavision",
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "shatterstar",
+   "name": "Shatterstar",
+   "aliases": [],
+   "actors": [
+    "Lewis Tan"
+   ],
+   "titles": [
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sheikhabdullah",
+   "name": "Sheikh Abdullah",
+   "aliases": [],
+   "actors": [
+    "Laith Nakli"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sheilarivera",
+   "name": "Sheila Rivera",
+   "aliases": [],
+   "actors": [
+    "Zabryna Guevara"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "shirleysagar",
+   "name": "Shirley Sagar",
+   "aliases": [],
+   "actors": [
+    "Seeta Indrani"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "shuri",
+   "name": "Shuri",
+   "aliases": [
+    "Black Panther"
+   ],
+   "actors": [
+    "Letitia Wright"
+   ],
+   "titles": [
+    "black-panther",
+    "endgame",
+    "wakanda-forever",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sif",
+   "name": "Sif",
+   "aliases": [],
+   "actors": [
+    "Jaimie Alexander"
+   ],
+   "titles": [
+    "thor",
+    "dark-world",
+    "love-and-thunder",
+    "loki"
+   ],
+   "credits": []
+  },
+  {
+   "id": "simonmoorhouse",
+   "name": "Simon Moorhouse",
+   "aliases": [],
+   "actors": [
+    "Art Malik"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "simonwilliams",
+   "name": "Simon Williams",
+   "aliases": [],
+   "actors": [
+    "Yahya Abdul-Mateen II"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "skully",
+   "name": "Skully",
+   "aliases": [],
+   "actors": [
+    "Graham Greene"
+   ],
+   "titles": [
+    "echo"
+   ],
+   "credits": []
+  },
+  {
+   "id": "skurge",
+   "name": "Skurge",
+   "aliases": [],
+   "actors": [
+    "Karl Urban"
+   ],
+   "titles": [
+    "ragnarok"
+   ],
+   "credits": []
+  },
+  {
+   "id": "slug",
+   "name": "Slug",
+   "aliases": [],
+   "actors": [
+    "Shea Couleé"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sofijaozola",
+   "name": "Sofija Ozola",
+   "aliases": [],
+   "actors": [
+    "Elizabeth A. Davis"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "soledadayala",
+   "name": "Soledad Ayala",
+   "aliases": [],
+   "actors": [
+    "Ashley Marie Ortiz"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sonnyburch",
+   "name": "Sonny Burch",
+   "aliases": [],
+   "actors": [
+    "Walton Goggins"
+   ],
+   "titles": [
+    "ant-man-wasp"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sonyafalsworth",
+   "name": "Sonya Falsworth",
+   "aliases": [],
+   "actors": [
+    "Olivia Colman"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "soren",
+   "name": "Soren",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "far-from-home"
+   ]
+  },
+  {
+   "id": "sprite",
+   "name": "Sprite",
+   "aliases": [],
+   "actors": [
+    "Lia McHugh"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "stakarogord",
+   "name": "Stakar Ogord",
+   "aliases": [],
+   "actors": [
+    "Sylvester Stallone"
+   ],
+   "titles": [
+    "guardians-2",
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "starlordtchalla",
+   "name": "Star-Lord T'Challa",
+   "aliases": [],
+   "actors": [
+    "Chadwick Boseman"
+   ],
+   "titles": [
+    "what-if"
+   ],
+   "credits": []
+  },
+  {
+   "id": "steemie",
+   "name": "Steemie",
+   "aliases": [],
+   "actors": [
+    "Rhett Miller"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "stephenstrange",
+   "name": "Stephen Strange",
+   "aliases": [
+    "Doctor Strange Supreme"
+   ],
+   "actors": [
+    "Benedict Cumberbatch",
+    "Robin Atkin Downes"
+   ],
+   "titles": [
+    "doctor-strange",
+    "infinity-war",
+    "endgame",
+    "what-if",
+    "no-way-home",
+    "multiverse-of-madness",
+    "friendly-neighborhood",
+    "secret-wars",
+    "ragnarok"
+   ],
+   "credits": []
+  },
+  {
+   "id": "steverogers",
+   "name": "Steve Rogers",
+   "aliases": [
+    "Captain America",
+    "Nomad"
+   ],
+   "actors": [
+    "Chris Evans"
+   ],
+   "titles": [
+    "captain-america",
+    "avengers",
+    "winter-soldier",
+    "age-of-ultron",
+    "civil-war",
+    "infinity-war",
+    "captain-marvel",
+    "endgame",
+    "doomsday",
+    "secret-wars",
+    "ant-man"
+   ],
+   "credits": [
+    "homecoming"
+   ]
+  },
+  {
+   "id": "stevengrant",
+   "name": "Steven Grant",
+   "aliases": [],
+   "actors": [
+    "Joseph Millson"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "stuartclarke",
+   "name": "Stuart Clarke",
+   "aliases": [
+    "Rampage"
+   ],
+   "actors": [
+    "Eric André"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "suestorm",
+   "name": "Sue Storm",
+   "aliases": [
+    "Invisible Woman"
+   ],
+   "actors": [
+    "Vanessa Kirby"
+   ],
+   "titles": [
+    "fantastic-four",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "supremeintelligence",
+   "name": "Supreme Intelligence",
+   "aliases": [],
+   "actors": [
+    "Annette Bening"
+   ],
+   "titles": [
+    "captain-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "sylvie",
+   "name": "Sylvie",
+   "aliases": [],
+   "actors": [
+    "Sophia Di Martino"
+   ],
+   "titles": [
+    "loki",
+    "loki-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tchaka",
+   "name": "T'Chaka",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "civil-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tchalla",
+   "name": "T'Challa",
+   "aliases": [
+    "Black Panther"
+   ],
+   "actors": [
+    "Chadwick Boseman",
+    "Letitia Wright"
+   ],
+   "titles": [
+    "civil-war",
+    "black-panther",
+    "infinity-war",
+    "endgame"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tacticalai",
+   "name": "Tactical A.I.",
+   "aliases": [
+    "Handler"
+   ],
+   "actors": [
+    "Diane Morgan"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tafari",
+   "name": "Tafari",
+   "aliases": [],
+   "actors": [
+    "Zeke Alton"
+   ],
+   "titles": [
+    "eyes-of-wakanda"
+   ],
+   "credits": []
+  },
+  {
+   "id": "talos",
+   "name": "Talos",
+   "aliases": [],
+   "actors": [
+    "Ben Mendelsohn"
+   ],
+   "titles": [
+    "captain-marvel",
+    "secret-invasion"
+   ],
+   "credits": [
+    "far-from-home"
+   ]
+  },
+  {
+   "id": "taneleertivan",
+   "name": "Taneleer Tivan",
+   "aliases": [
+    "The Collector"
+   ],
+   "actors": [
+    "Benicio del Toro"
+   ],
+   "titles": [
+    "guardians",
+    "infinity-war"
+   ],
+   "credits": [
+    "dark-world"
+   ]
+  },
+  {
+   "id": "taweret",
+   "name": "Taweret",
+   "aliases": [],
+   "actors": [
+    "Antonia Salib"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tedgilbert",
+   "name": "Ted Gilbert",
+   "aliases": [],
+   "actors": [
+    "Mark Gatiss"
+   ],
+   "titles": [
+    "fantastic-four"
+   ],
+   "credits": []
+  },
+  {
+   "id": "teefs",
+   "name": "Teefs",
+   "aliases": [],
+   "actors": [
+    "Asim Chaudhry"
+   ],
+   "titles": [
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "thaddeusross",
+   "name": "Thaddeus Ross",
+   "aliases": [
+    "Thaddeus \"Thunderbolt\" Ross",
+    "Red Hulk"
+   ],
+   "actors": [
+    "Sam Elliott",
+    "William Hurt",
+    "Harrison Ford"
+   ],
+   "titles": [
+    "hulk",
+    "incredible-hulk",
+    "civil-war",
+    "infinity-war",
+    "endgame",
+    "black-widow",
+    "brave-new-world"
+   ],
+   "credits": []
+  },
+  {
+   "id": "thanos",
+   "name": "Thanos",
+   "aliases": [],
+   "actors": [
+    "Josh Brolin"
+   ],
+   "titles": [
+    "infinity-war",
+    "endgame",
+    "guardians",
+    "age-of-ultron",
+    "civil-war"
+   ],
+   "credits": [
+    "avengers"
+   ]
+  },
+  {
+   "id": "therecruiter",
+   "name": "The Recruiter",
+   "aliases": [],
+   "actors": [
+    "Jed Rees"
+   ],
+   "titles": [
+    "deadpool"
+   ],
+   "credits": []
+  },
+  {
+   "id": "thena",
+   "name": "Thena",
+   "aliases": [],
+   "actors": [
+    "Angelina Jolie"
+   ],
+   "titles": [
+    "eternals"
+   ],
+   "credits": []
+  },
+  {
+   "id": "thomasmadison",
+   "name": "Thomas Madison",
+   "aliases": [],
+   "actors": [
+    "Andrew Call"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "thor",
+   "name": "Thor",
+   "aliases": [],
+   "actors": [
+    "Chris Hemsworth",
+    "Greg Furman",
+    "India Rose Hemsworth"
+   ],
+   "titles": [
+    "thor",
+    "avengers",
+    "dark-world",
+    "age-of-ultron",
+    "ragnarok",
+    "infinity-war",
+    "endgame",
+    "what-if",
+    "love-and-thunder",
+    "marvel-zombies",
+    "doomsday",
+    "deadpool-wolverine"
+   ],
+   "credits": [
+    "doctor-strange"
+   ]
+  },
+  {
+   "id": "timothydugan",
+   "name": "Timothy Dugan",
+   "aliases": [
+    "Timothy \"Dum Dum\" Dugan"
+   ],
+   "actors": [
+    "Neal McDonough"
+   ],
+   "titles": [
+    "captain-america"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tinaminoru",
+   "name": "Tina Minoru",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "doctor-strange"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tiny",
+   "name": "Tiny",
+   "aliases": [],
+   "actors": [
+    "Ethan Dizon"
+   ],
+   "titles": [
+    "homecoming"
+   ],
+   "credits": []
+  },
+  {
+   "id": "titania",
+   "name": "Titania",
+   "aliases": [],
+   "actors": [
+    "Jameela Jamil"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "toad",
+   "name": "Toad",
+   "aliases": [],
+   "actors": [
+    "Ray Park"
+   ],
+   "titles": [
+    "x-men"
+   ],
+   "credits": []
+  },
+  {
+   "id": "todddavis",
+   "name": "Todd Davis",
+   "aliases": [],
+   "actors": [
+    "Fred Melamed"
+   ],
+   "titles": [
+    "wandavision"
+   ],
+   "credits": []
+  },
+  {
+   "id": "toddphelps",
+   "name": "Todd Phelps",
+   "aliases": [
+    "HulkKing"
+   ],
+   "actors": [
+    "Jon Bass"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tomasdelgado",
+   "name": "Tomas Delgado",
+   "aliases": [],
+   "actors": [
+    "Piotr Adamczyk"
+   ],
+   "titles": [
+    "hawkeye"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tommymaximoff",
+   "name": "Tommy Maximoff",
+   "aliases": [],
+   "actors": [
+    "Ruaridh Mollica"
+   ],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tonystark",
+   "name": "Tony Stark",
+   "aliases": [
+    "Iron Man"
+   ],
+   "actors": [
+    "Robert Downey Jr.",
+    "Mick Wingert"
+   ],
+   "titles": [
+    "iron-man",
+    "iron-man-2",
+    "avengers",
+    "iron-man-3",
+    "age-of-ultron",
+    "civil-war",
+    "homecoming",
+    "infinity-war",
+    "endgame",
+    "friendly-neighborhood",
+    "incredible-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "toussaint",
+   "name": "Toussaint",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "wakanda-forever"
+   ]
+  },
+  {
+   "id": "trevorslattery",
+   "name": "Trevor Slattery",
+   "aliases": [],
+   "actors": [
+    "Ben Kingsley"
+   ],
+   "titles": [
+    "iron-man-3",
+    "shang-chi",
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tullk",
+   "name": "Tullk",
+   "aliases": [],
+   "actors": [
+    "Tommy Flanagan"
+   ],
+   "titles": [
+    "guardians-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "tyeshahillman",
+   "name": "Tyesha Hillman",
+   "aliases": [],
+   "actors": [
+    "Travina Springer"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "ultron",
+   "name": "Ultron",
+   "aliases": [],
+   "actors": [
+    "James Spader",
+    "Ross Marquand"
+   ],
+   "titles": [
+    "age-of-ultron",
+    "multiverse-of-madness"
+   ],
+   "credits": [
+    "visionquest"
+   ]
+  },
+  {
+   "id": "ulyssesklaue",
+   "name": "Ulysses Klaue",
+   "aliases": [],
+   "actors": [
+    "Andy Serkis"
+   ],
+   "titles": [
+    "black-panther"
+   ],
+   "credits": []
+  },
+  {
+   "id": "uzman",
+   "name": "Uzman",
+   "aliases": [],
+   "actors": [
+    "Divian Ladwa"
+   ],
+   "titles": [
+    "ant-man-wasp"
+   ],
+   "credits": []
+  },
+  {
+   "id": "valentinaallegradefontaine",
+   "name": "Valentina Allegra de Fontaine",
+   "aliases": [],
+   "actors": [
+    "Julia Louis-Dreyfus"
+   ],
+   "titles": [
+    "falcon-winter-soldier",
+    "wakanda-forever",
+    "thunderbolts"
+   ],
+   "credits": [
+    "black-widow"
+   ]
+  },
+  {
+   "id": "valkyrie",
+   "name": "Valkyrie",
+   "aliases": [],
+   "actors": [
+    "Tessa Thompson"
+   ],
+   "titles": [
+    "ragnarok",
+    "endgame",
+    "love-and-thunder",
+    "marvel-zombies",
+    "marvels"
+   ],
+   "credits": []
+  },
+  {
+   "id": "vanessa",
+   "name": "Vanessa",
+   "aliases": [],
+   "actors": [
+    "Morena Baccarin"
+   ],
+   "titles": [
+    "deadpool",
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "vanessabrooks",
+   "name": "Vanessa Brooks",
+   "aliases": [],
+   "actors": [
+    "Sanaa Lathan"
+   ],
+   "titles": [
+    "blade"
+   ],
+   "credits": []
+  },
+  {
+   "id": "vanessacarlysle",
+   "name": "Vanessa Carlysle",
+   "aliases": [],
+   "actors": [
+    "Morena Baccarin"
+   ],
+   "titles": [
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "vanessafisk",
+   "name": "Vanessa Fisk",
+   "aliases": [],
+   "actors": [
+    "Ayelet Zurer"
+   ],
+   "titles": [
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "vanisher",
+   "name": "Vanisher",
+   "aliases": [],
+   "actors": [
+    "Brad Pitt"
+   ],
+   "titles": [
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "varra",
+   "name": "Varra",
+   "aliases": [
+    "Priscilla Davis"
+   ],
+   "actors": [
+    "Charlayne Woodard"
+   ],
+   "titles": [
+    "secret-invasion"
+   ],
+   "credits": []
+  },
+  {
+   "id": "vasilykarpov",
+   "name": "Vasily Karpov",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "civil-war"
+   ],
+   "credits": []
+  },
+  {
+   "id": "veb",
+   "name": "Veb",
+   "aliases": [],
+   "actors": [
+    "David Dastmalchian"
+   ],
+   "titles": [
+    "quantumania"
+   ],
+   "credits": []
+  },
+  {
+   "id": "vertigo",
+   "name": "Vertigo",
+   "aliases": [],
+   "actors": [
+    "Okwui Okpokwasili"
+   ],
+   "titles": [
+    "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "verussabloodstone",
+   "name": "Verussa Bloodstone",
+   "aliases": [],
+   "actors": [
+    "Harriet Sansom Harris"
+   ],
+   "titles": [
+    "werewolf-by-night"
+   ],
+   "credits": []
+  },
+  {
+   "id": "victorcreed",
+   "name": "Victor Creed",
+   "aliases": [
+    "Sabretooth"
+   ],
+   "actors": [
+    "Tyler Mane"
+   ],
+   "titles": [
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "victortimely",
+   "name": "Victor Timely",
+   "aliases": [],
+   "actors": [
+    "Jonathan Majors"
+   ],
+   "titles": [
+    "loki-2"
+   ],
+   "credits": [
+    "quantumania"
+   ]
+  },
+  {
+   "id": "viktor",
+   "name": "Viktor",
+   "aliases": [],
+   "actors": [
+    "Gino Anthony Pesi"
+   ],
+   "titles": [
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "vision",
+   "name": "Vision",
+   "aliases": [],
+   "actors": [
+    "Paul Bettany"
+   ],
+   "titles": [
+    "civil-war",
+    "infinity-war",
+    "wandavision",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "vivian",
+   "name": "Vivian",
+   "aliases": [],
+   "actors": [
+    "Olivia Thirlby"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "volstagg",
+   "name": "Volstagg",
+   "aliases": [],
+   "actors": [
+    "Ray Stevenson"
+   ],
+   "titles": [
+    "thor",
+    "dark-world",
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "vonkovak",
+   "name": "Von Kovak",
+   "aliases": [],
+   "actors": [
+    "Zlatko Burić"
+   ],
+   "titles": [
+    "wonder-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "wkabi",
+   "name": "W'Kabi",
+   "aliases": [],
+   "actors": [
+    "Daniel Kaluuya"
+   ],
+   "titles": [
+    "black-panther"
+   ],
+   "credits": []
+  },
+  {
+   "id": "waleed",
+   "name": "Waleed",
+   "aliases": [],
+   "actors": [
+    "Farhan Akhtar"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "wandamaximoff",
+   "name": "Wanda Maximoff",
+   "aliases": [
+    "Scarlet Witch",
+    "Red Queen",
+    "Queen of the Dead"
+   ],
+   "actors": [
+    "Elizabeth Olsen"
+   ],
+   "titles": [
+    "age-of-ultron",
+    "civil-war",
+    "infinity-war",
+    "endgame",
+    "wandavision",
+    "multiverse-of-madness",
+    "marvel-zombies",
+    "doomsday"
+   ],
+   "credits": [
+    "winter-soldier",
+    "visionquest"
+   ]
+  },
+  {
+   "id": "warrenworthingtonii",
+   "name": "Warren Worthington II",
+   "aliases": [],
+   "actors": [
+    "Michael Murphy"
+   ],
+   "titles": [
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "warrenworthingtoniii",
+   "name": "Warren Worthington III",
+   "aliases": [
+    "Angel"
+   ],
+   "actors": [
+    "Ben Foster"
+   ],
+   "titles": [
+    "x-men-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "watcher",
+   "name": "Watcher",
+   "aliases": [],
+   "actors": [
+    "Jeffrey Wright"
+   ],
+   "titles": [
+    "what-if",
+    "what-if-2",
+    "what-if-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "waters",
+   "name": "Waters",
+   "aliases": [],
+   "actors": [
+    "Deirdre Lovejoy"
+   ],
+   "titles": [
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "weasel",
+   "name": "Weasel",
+   "aliases": [],
+   "actors": [
+    "T.J. Miller"
+   ],
+   "titles": [
+    "deadpool",
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "welshpool",
+   "name": "Welshpool",
+   "aliases": [],
+   "actors": [
+    "Paul Mullin"
+   ],
+   "titles": [
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "wendyspector",
+   "name": "Wendy Spector",
+   "aliases": [],
+   "actors": [
+    "Fernanda Andrade"
+   ],
+   "titles": [
+    "moon-knight"
+   ],
+   "credits": []
+  },
+  {
+   "id": "wesleyowenwelch",
+   "name": "Wesley Owen Welch",
+   "aliases": [],
+   "actors": [
+    "Leland Orser"
+   ],
+   "titles": [
+    "daredevil"
+   ],
+   "credits": []
+  },
+  {
+   "id": "wilfrednagel",
+   "name": "Wilfred Nagel",
+   "aliases": [],
+   "actors": [
+    "Olli Haaskivi"
+   ],
+   "titles": [
+    "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "williamginterriva",
+   "name": "William Ginter Riva",
+   "aliases": [],
+   "actors": [
+    "Peter Billingsley"
+   ],
+   "titles": [
+    "iron-man"
+   ],
+   "credits": []
+  },
+  {
+   "id": "williamlopez",
+   "name": "William Lopez",
+   "aliases": [],
+   "actors": [
+    "Zahn McClarnon"
+   ],
+   "titles": [
+    "hawkeye",
+    "echo"
+   ],
+   "credits": []
+  },
+  {
+   "id": "williamstryker",
+   "name": "William Stryker",
+   "aliases": [],
+   "actors": [
+    "Brian Cox"
+   ],
+   "titles": [
+    "x2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "wilsonfisk",
+   "name": "Wilson Fisk",
+   "aliases": [
+    "Kingpin"
+   ],
+   "actors": [
+    "Michael Clarke Duncan",
+    "Vincent D'Onofrio"
+   ],
+   "titles": [
+    "daredevil",
+    "hawkeye",
+    "echo",
+    "daredevil-born-again",
+    "daredevil-born-again-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "wolfgangvonstrucker",
+   "name": "Wolfgang von Strucker",
+   "aliases": [],
+   "actors": [],
+   "titles": [],
+   "credits": [
+    "winter-soldier"
+   ]
+  },
+  {
+   "id": "wong",
+   "name": "Wong",
+   "aliases": [],
+   "actors": [
+    "Benedict Wong"
+   ],
+   "titles": [
+    "doctor-strange",
+    "infinity-war",
+    "endgame",
+    "shang-chi",
+    "no-way-home",
+    "multiverse-of-madness",
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "wrecker",
+   "name": "Wrecker",
+   "aliases": [],
+   "actors": [
+    "Nick Gomez"
+   ],
+   "titles": [
+    "she-hulk"
+   ],
+   "credits": []
+  },
+  {
+   "id": "xavierwashington",
+   "name": "Xavier Washington",
+   "aliases": [],
+   "actors": [
+    "Matthew Elam"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "xialing",
+   "name": "Xialing",
+   "aliases": [
+    "Xu Xialing"
+   ],
+   "actors": [
+    "Meng'er Zhang"
+   ],
+   "titles": [
+    "shang-chi"
+   ],
+   "credits": []
+  },
+  {
+   "id": "xuwenwu",
+   "name": "Xu Wenwu",
+   "aliases": [],
+   "actors": [
+    "Tony Leung",
+    "Feodor Chin"
+   ],
+   "titles": [
+    "shang-chi",
+    "marvel-zombies"
+   ],
+   "credits": []
+  },
+  {
+   "id": "yakan",
+   "name": "Yakan",
+   "aliases": [],
+   "actors": [
+    "Stephen Curry"
+   ],
+   "titles": [
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "yelenabelova",
+   "name": "Yelena Belova",
+   "aliases": [
+    "Black Widow"
+   ],
+   "actors": [
+    "Florence Pugh"
+   ],
+   "titles": [
+    "black-widow",
+    "hawkeye",
+    "thunderbolts",
+    "marvel-zombies",
+    "brand-new-day",
+    "doomsday",
+    "secret-wars"
+   ],
+   "credits": []
+  },
+  {
+   "id": "yingli",
+   "name": "Ying Li",
+   "aliases": [],
+   "actors": [
+    "Fala Chen"
+   ],
+   "titles": [
+    "shang-chi"
+   ],
+   "credits": []
+  },
+  {
+   "id": "yingnan",
+   "name": "Ying Nan",
+   "aliases": [],
+   "actors": [
+    "Michelle Yeoh"
+   ],
+   "titles": [
+    "shang-chi"
+   ],
+   "credits": []
+  },
+  {
+   "id": "yonrogg",
+   "name": "Yon-Rogg",
+   "aliases": [],
+   "actors": [
+    "Jude Law"
+   ],
+   "titles": [
+    "captain-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "yonduudonta",
+   "name": "Yondu Udonta",
+   "aliases": [],
+   "actors": [
+    "Michael Rooker"
+   ],
+   "titles": [
+    "guardians",
+    "guardians-2",
+    "holiday-special",
+    "guardians-3"
+   ],
+   "credits": []
+  },
+  {
+   "id": "youngmattmurdock",
+   "name": "Young Matt Murdock",
+   "aliases": [],
+   "actors": [
+    "Scott Terra"
+   ],
+   "titles": [
+    "daredevil"
+   ],
+   "credits": []
+  },
+  {
+   "id": "yukio",
+   "name": "Yukio",
+   "aliases": [],
+   "actors": [
+    "Shioli Kutsuna"
+   ],
+   "titles": [
+    "deadpool-wolverine"
+   ],
+   "credits": []
+  },
+  {
+   "id": "yurikooyama",
+   "name": "Yuriko Oyama",
+   "aliases": [
+    "Deathstrike"
+   ],
+   "actors": [
+    "Kelly Hu"
+   ],
+   "titles": [
+    "x2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "yusufkhan",
+   "name": "Yusuf Khan",
+   "aliases": [],
+   "actors": [
+    "Mohan Kapur"
+   ],
+   "titles": [
+    "ms-marvel",
+    "marvels",
+    "daredevil-born-again"
+   ],
+   "credits": []
+  },
+  {
+   "id": "zeitgeist",
+   "name": "Zeitgeist",
+   "aliases": [],
+   "actors": [
+    "Bill Skarsgård"
+   ],
+   "titles": [
+    "deadpool-2"
+   ],
+   "credits": []
+  },
+  {
+   "id": "zelmastanton",
+   "name": "Zelma Stanton",
+   "aliases": [],
+   "actors": [
+    "Regan Aliyah"
+   ],
+   "titles": [
+    "ironheart"
+   ],
+   "credits": []
+  },
+  {
+   "id": "zeus",
+   "name": "Zeus",
+   "aliases": [],
+   "actors": [
+    "Russell Crowe",
+    "Brett Goldstein"
+   ],
+   "titles": [
+    "love-and-thunder"
+   ],
+   "credits": []
+  },
+  {
+   "id": "zoezimmer",
+   "name": "Zoe Zimmer",
+   "aliases": [],
+   "actors": [
+    "Laurel Marsden"
+   ],
+   "titles": [
+    "ms-marvel"
+   ],
+   "credits": []
+  },
+  {
+   "id": "zuri",
+   "name": "Zuri",
+   "aliases": [],
+   "actors": [
+    "Forest Whitaker"
+   ],
+   "titles": [
+    "black-panther"
+   ],
+   "credits": []
+  }
+ ],
+ "teams": [
+  {
+   "name": "Avengers",
+   "members": [
+    "tonystark",
+    "steverogers",
+    "thor",
+    "brucebanner",
+    "natasharomanoff",
+    "clintbarton"
+   ]
+  },
+  {
+   "name": "Eternals",
+   "members": [
+    "sersi",
+    "ikaris",
+    "thena",
+    "ajak",
+    "kingo",
+    "sprite",
+    "phastos",
+    "makkari",
+    "druig",
+    "gilgamesh"
+   ]
+  },
+  {
+   "name": "Guardians of the Galaxy",
+   "members": [
+    "peterquill",
+    "gamora",
+    "drax",
+    "rocket",
+    "groot",
+    "mantis",
+    "nebula"
+   ]
+  },
+  {
+   "name": "Fantastic Four",
+   "members": [
+    "reedrichards",
+    "suestorm",
+    "johnnystorm",
+    "bengrimm"
+   ]
+  },
+  {
+   "name": "Thunderbolts",
+   "members": [
+    "yelenabelova",
+    "buckybarnes",
+    "johnwalker",
+    "avastarr",
+    "alexeishostakov",
+    "bob"
+   ]
+  },
+  {
+   "name": "X-Men",
+   "members": [
+    "charlesxavier",
+    "logan",
+    "jeangrey",
+    "scottsummers",
+    "ororomunroe",
+    "rogue",
+    "hankmccoy"
+   ]
+  }
  ]
 }
