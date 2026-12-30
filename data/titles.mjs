@@ -90,6 +90,15 @@ secret-wars|Avengers: Secret Wars (upcoming)|film|mcu|2027-12-17|Avengers: Secre
 // Artwork for articles that have no lead image: title id -> Wikipedia file name.
 export const posterFiles = { 'wonder-man': 'Wonder Man (TV series) logo.png' };
 
+// Replacement posters: title id -> image address and how much of its height to keep (from the top).
+// First Steps uses the Hebrew Wikipedia's live-action poster, trimmed above its lettering.
+export const posterSwaps = {
+  'fantastic-four': {
+    url: "https://thumb.wikimedia.org/wikipedia/he/thumb/c/c0/Marvel_Studios%27_The_Fantastic_Four.jpg/250px-Marvel_Studios%27_The_Fantastic_Four.jpg",
+    keep: 0.82,
+  },
+};
+
 // In-universe order, earliest first. Source: Disney+ timeline order as reported by The Direct (2026-10-30).
 // Entries marked "*" are not on that list and are our estimate.
 export const storyOrder = `eyes-of-wakanda captain-america captain-marvel iron-man iron-man-2 incredible-hulk thor avengers dark-world
