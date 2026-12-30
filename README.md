@@ -1,0 +1,32 @@
+# Marvel Universe Map
+
+An unofficial fan project: every MCU film and Disney+ series (plus the other studios' films that feed the multiverse) as a 2D/3D web.
+
+| String | Meaning |
+| --- | --- |
+| Blue | US release order |
+| Gold | In-universe story order |
+| Red | End-credit teases (mid-credits and after the full scroll) |
+| Violet (off by default) | Multiverse crossovers |
+
+Spoiler text stays hidden until you reveal it.
+
+## Stack
+Next.js, Tailwind CSS, react-force-graph (three.js), Neon Postgres. Without `DATABASE_URL` the app uses `data/graph.json`.
+
+## Run
+    npm install
+    npm run dev
+
+## Change the data
+1. Edit `data/titles.mjs`.
+2. `npm run data` rebuilds `data/graph.json`.
+3. `vercel env pull .env.local` then `npm run seed` reloads Neon.
+
+`node scripts/export-cypher.mjs` writes `data/graph.cypher` for loading into Neo4j.
+
+## Sources
+- Titles, IMDb IDs, thumbnails and most end-credit descriptions: Wikipedia and Wikidata
+- Story order: Disney+ timeline as reported by [The Direct](https://thedirect.com/article/disney-plus-mcu-timeline-visionquest-season-1). Entries it omits are marked "estimated".
+
+Not affiliated with Marvel or Disney. Marvel names, logos and artwork belong to their owners.
