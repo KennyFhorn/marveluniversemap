@@ -200,11 +200,14 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     return () => { g.scene().remove(stars); geometry.dispose(); };
   }, [dims]);
 
-  // Frame the whole map once a new layout has had a moment to settle.
-  useEffect(() => {
-    const timer = setTimeout(() => fg.current?.zoomToFit(800, 40), layout === 'web' ? 3500 : 600);
-    return () => clearTimeout(timer);
-  }, [dims, layout, order]);
+  // Frame the whole map once a new layout has settled. Counted in simulation steps, not seconds:
+  // a background tab draws nothing, so a timer would frame the cards before they had spread out.
+  const settle = useRef({ key: '', steps: 0 });
+  const frameWhenSettled = () => {
+    const key = `${dims}-${layout}-${order}`;
+    if (settle.current.key !== key) settle.current = { key, steps: 0 };
+    if (++settle.current.steps === (layout === 'web' ? 200 : 40) && !selected) fg.current?.zoomToFit(800, 40);
+  };
 
   const litTitles = filter
     ? graph.nodes.filter((n) => filter.titles.has(n.id)).sort((a, b) =>
@@ -245,6 +248,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     onNodeDrag: onDrag,
     onNodeDragEnd: onDragEnd,
     onBackgroundClick: () => setSelected(null),
+    onEngineTick: frameWhenSettled,
     // The engine never stops, so gathered cards can be moved at any time.
     cooldownTicks: Infinity,
     cooldownTime: Infinity,

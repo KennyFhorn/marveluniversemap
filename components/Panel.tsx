@@ -47,8 +47,8 @@ export default function Panel({ title, graph, spoilers, onPick, onCharacter, onC
     <aside className="absolute bottom-3 right-3 top-auto flex max-h-[55dvh] w-[calc(100vw-1.5rem)] flex-col gap-3 overflow-y-auto rounded-xl border border-white/10 bg-slate-950/90 p-3 backdrop-blur md:top-3 md:max-h-none md:w-80">
       <div className="flex gap-3">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        {title.poster && <img src={title.poster} alt="" className="h-32 w-auto rounded" />}
-        <div className="flex-1">
+        {title.poster && <img src={title.poster} alt="" className={`w-24 shrink-0 rounded ${title.posterKeep ? 'h-28 object-cover object-top' : 'h-32 object-contain'}`} />}
+        <div className="min-w-0 flex-1">
           <h2 className="text-base font-bold leading-tight">{title.title}</h2>
           <p className="text-slate-400">{title.type} · {title.released}</p>
           <p>Release #{title.releaseOrder}</p>

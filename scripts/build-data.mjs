@@ -1,6 +1,6 @@
 // Builds data/graph.json from data/titles.mjs, adding IMDb IDs (Wikidata) and poster thumbnails (Wikipedia).
 import fs from 'node:fs';
-import { titles, storyOrder, credits, crossovers } from '../data/titles.mjs';
+import { titles, storyOrder, credits, crossovers, posterFiles, posterSwaps } from '../data/titles.mjs';
 import { buildCharacters } from './characters.mjs';
 
 const UA = { headers: { 'User-Agent': 'marveluniversemap-fan-project/0.1' } };
@@ -42,6 +42,13 @@ for (let i = 0; i < qids.length; i += 45) {
   for (const [q, e] of Object.entries(d.entities)) imdbByQid.set(q, e.claims?.P345?.[0]?.mainsnak.datavalue?.value);
 }
 
+const posterOverrides = new Map();
+for (const [id, file] of Object.entries(posterFiles)) {
+  const d = await get('https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=imageinfo&iiprop=url&iiurlwidth=250&titles=' + encodeURIComponent('File:' + file));
+  const info = d.query.pages[0].imageinfo?.[0];
+  if (info) posterOverrides.set(id, info.thumburl ?? info.url);
+}
+
 const byDate = [...titles].sort((a, b) => a.released.localeCompare(b.released));
 const story = storyOrder.map((s) => ({ id: s.replace('*', ''), estimated: s.endsWith('*') }));
 const ids = new Set(titles.map((t) => t.id));
@@ -58,7 +65,8 @@ const nodes = byDate.map((t, i) => {
     storyEstimated: at >= 0 && story[at].estimated,
     imdb: t.imdb || imdbByQid.get(page?.pageprops?.wikibase_item) || null,
     wiki: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(t.wiki.replaceAll(' ', '_')),
-    poster: page?.thumbnail?.source ?? null,
+    poster: posterSwaps[t.id]?.url ?? page?.thumbnail?.source ?? posterOverrides.get(t.id) ?? null,
+    posterKeep: posterSwaps[t.id]?.keep,
   };
 });
 

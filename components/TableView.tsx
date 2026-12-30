@@ -58,7 +58,7 @@ export default function TableView({ graph, only, onPick }: Props) {
               <td>
                 <button onClick={() => onPick(r.id)} title="Show on the map" className="flex items-center gap-2 text-left hover:text-sky-300">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  {r.poster && <img src={r.poster} alt="" loading="lazy" className="h-10 w-7 rounded object-cover" />}
+                  {r.poster && <img src={r.poster} alt="" loading="lazy" className={`h-10 w-7 rounded object-cover ${r.posterKeep ? 'object-top' : ''}`} />}
                   <span className="border-l-4 pl-2" style={{ borderColor: borderColor(r) }}>{r.title}</span>
                 </button>
               </td>
