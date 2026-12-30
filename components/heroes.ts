@@ -17,6 +17,11 @@ const HEADLINERS: Record<string, string[]> = {
   'Carol Danvers': ['captain-marvel', 'marvels'],
   'Peter Quill': ['guardians', 'guardians-2', 'guardians-3', 'holiday-special'],
   'Wanda Maximoff': ['wandavision'],
+  'Agatha Harkness': ['agatha'],
+  Vision: ['visionquest'],
+  'Kamala Khan': ['ms-marvel'],
+  'Maya Lopez': ['echo'],
+  'Matt Murdock': ['daredevil-born-again', 'daredevil-born-again-2'],
   Deadpool: ['deadpool', 'deadpool-2', 'deadpool-wolverine'],
   Logan: ['logan', 'deadpool-wolverine'],
 };
