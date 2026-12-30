@@ -43,7 +43,14 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
   const [dims, setDims] = useState<'3d' | '2d'>('3d');
   const [layout, setLayout] = useState<LayoutName>('web');
   const [order, setOrder] = useState<Order>('release');
-  const [on, setOn] = useState<Record<Kind, boolean>>({ release: true, story: true, credits: true, crossover: false });
+  const [on, setOn] = useState<Record<Kind, boolean>>({ release: false, story: true, credits: true, crossover: false });
+  // Release order and story order are alternatives: ticking one unticks the other.
+  const toggleString = (kind: Kind) => setOn((now) => {
+    const next = { ...now, [kind]: !now[kind] };
+    if (next[kind] && kind === 'release') next.story = false;
+    if (next[kind] && kind === 'story') next.release = false;
+    return next;
+  });
   const [selected, setSelected] = useState<string | null>(null);
   const [spoilers, setSpoilers] = useState(false);
   const [query, setQuery] = useState('');
@@ -341,7 +348,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
             <p className="text-xs text-slate-400">Strings</p>
             {(Object.keys(STRINGS) as Kind[]).map((kind) => (
               <label key={kind} className="flex cursor-pointer items-center gap-2">
-                <input type="checkbox" checked={on[kind]} onChange={() => setOn({ ...on, [kind]: !on[kind] })} className="accent-red-600" />
+                <input type="checkbox" checked={on[kind]} onChange={() => toggleString(kind)} className="accent-red-600" />
                 <span className="h-1 w-6 rounded" style={{ background: STRINGS[kind].color }} />
                 {STRINGS[kind].label}
               </label>
