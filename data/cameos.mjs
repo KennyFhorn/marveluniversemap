@@ -88,4 +88,8 @@ export const notCharacters = ['The New York Times', 'U', 'U.S', 'DODC', 'Departm
 
 // Appearances the cast lists phrase in a way the parser misses. title id | characters
 export const extraAppearances = {
+  // What If...? lists its cast only inside the episode summaries.
+  'what-if': ['Tony Stark', 'Steve Rogers', 'Bruce Banner', 'Thor', 'Loki', 'Peter Parker', 'Natasha Romanoff', 'Clint Barton', 'Scott Lang', 'Carol Danvers', 'Wanda Maximoff', 'Stephen Strange', "T'Challa"],
+  'what-if-2': ['Tony Stark', 'Steve Rogers', 'Bruce Banner', 'Thor', 'Loki', 'Natasha Romanoff', 'Clint Barton', 'Scott Lang', 'Wanda Maximoff', 'Stephen Strange'],
+  'what-if-3': ['Bruce Banner', 'Thor', 'Loki', 'Natasha Romanoff', 'Sam Wilson', 'Carol Danvers', 'Stephen Strange'],
   'deadpool-wolverine': ['Blade'], 'incredible-hulk': ['Tony Stark'], 'multiverse-of-madness': ['Charles Xavier'] };

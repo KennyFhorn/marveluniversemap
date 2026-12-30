@@ -13,6 +13,7 @@ import Panel from './Panel';
 import TableView from './TableView';
 import { useZoomPull } from './useZoomPull';
 import { useGather } from './useGather';
+import { headliners } from './heroes';
 import { filterFor, search, type Suggestion } from './search';
 
 export const STRINGS: Record<Kind, { label: string; color: string; curve: number }> = {
@@ -121,21 +122,34 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     };
   }, [graph, layout, order, dims]);
 
+  // Every other title featuring the character this one is about, split by release date.
+  const saga = useMemo(() => {
+    const names = selected ? headliners(selected) : [];
+    const ids = new Set(graph.characters.filter((c) => names.includes(c.name))
+      .flatMap((c) => (cameos ? [...c.titles, ...c.credits] : c.titles)));
+    const at = graph.nodes.find((n) => n.id === selected)?.releaseOrder ?? 0;
+    const others = graph.nodes.filter((n) => ids.has(n.id) && n.id !== selected).sort((a, b) => a.releaseOrder - b.releaseOrder);
+    return {
+      before: others.filter((n) => n.releaseOrder < at).map((n) => n.id),
+      after: others.filter((n) => n.releaseOrder > at).map((n) => n.id),
+    };
+  }, [selected, graph, cameos]);
+
   const near = useMemo(() => {
     if (!selected) return null;
-    const ids = new Set([selected]);
+    const ids = new Set([selected, ...saga.before, ...saga.after]);
     for (const l of graph.links) {
       if (!on[l.kind]) continue;
       if (l.source === selected) ids.add(l.target);
       if (l.target === selected) ids.add(l.source);
     }
     return ids;
-  }, [selected, graph.links, on]);
+  }, [selected, graph.links, on, saga]);
 
   const spread = useZoomPull({ fg, nodes: data.nodes, active: dims === '3d', frozen: !!selected });
 
   const { onDrag, onDragEnd } = useGather({
-    fg, nodes: data.nodes, links: graph.links, on, selected, flat: dims === '2d',
+    fg, nodes: data.nodes, links: graph.links, saga, on, selected, flat: dims === '2d',
     width: size.width, height: size.height, spread, onDragSelect: setSelected,
   });
 

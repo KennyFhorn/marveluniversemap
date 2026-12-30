@@ -14,6 +14,7 @@ type Options = {
   fg: React.RefObject<any>;
   nodes: Node[];
   links: Link[];
+  saga: { before: string[]; after: string[] }; // more titles to bring along for the chosen one
   on: Record<Kind, boolean>;
   selected: string | null;
   flat: boolean;
@@ -27,11 +28,11 @@ const at = (n: Node): Vec => ({ x: n.x ?? 0, y: n.y ?? 0, z: n.z ?? 0 });
 const add = (a: Vec, b: Vec): Vec => ({ x: a.x + b.x, y: a.y + b.y, z: a.z + b.z });
 const place = (n: Node, p: Vec) => { n.x = n.fx = p.x; n.y = n.fy = p.y; n.z = n.fz = p.z; };
 
-export function useGather({ fg, nodes, links, on, selected, flat, width, height, spread, onDragSelect }: Options) {
+export function useGather({ fg, nodes, links, saga, on, selected, flat, width, height, spread, onDragSelect }: Options) {
   const homes = useRef(new Map<Node, Home>());
   const cluster = useRef<{ id: string; strings: string; offsets: Map<Node, Vec> } | null>(null);
   const frame = useRef(0);
-  const strings = JSON.stringify(on);
+  const strings = JSON.stringify([on, saga]);
 
   // Cards glide to their targets. Targets are functions so they can follow a card being dragged.
   const glide = useCallback((targets: Map<Node, () => Vec>, done?: () => void) => {
@@ -77,9 +78,14 @@ export function useGather({ fg, nodes, links, on, selected, flat, width, height,
     const live = links.filter((l) => on[l.kind]);
     const after = [...new Set(live.filter((l) => l.source === id).map((l) => l.target))];
     const before = [...new Set(live.filter((l) => l.target === id).map((l) => l.source))].filter((x) => !after.includes(x));
+    // A dragged card only pulls its strings; the character's other titles join once it is selected.
+    if (id === selected) {
+      for (const x of saga.before) if (!after.includes(x) && !before.includes(x)) before.push(x);
+      for (const x of saga.after) if (!after.includes(x) && !before.includes(x)) after.push(x);
+    }
 
     // Lay out in screen terms (right, up), then convert to graph coordinates.
-    const perColumn = 5;
+    const perColumn = Math.max(5, Math.ceil(Math.max(before.length, after.length) / 3));
     const layOut = (ids: string[], side: number) => ids.map((other, i) => {
       const column = Math.floor(i / perColumn);
       const inColumn = Math.min(perColumn, ids.length - column * perColumn);
@@ -140,7 +146,7 @@ export function useGather({ fg, nodes, links, on, selected, flat, width, height,
     for (const [n, offset] of offsets) targets.set(n, () => add(at(center), offset));
     if (!dragged) targets.set(center, () => middle);
     glide(targets);
-  }, [fg, nodes, links, on, flat, width, height, spread, strings, glide]);
+  }, [fg, nodes, links, saga, selected, on, flat, width, height, spread, strings, glide]);
 
   // A new layout or view replaces the cards, so anything saved about the old ones is stale.
   useEffect(() => {
