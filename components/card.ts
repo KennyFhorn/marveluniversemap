@@ -27,7 +27,8 @@ export function drawCard(canvas: HTMLCanvasElement, n: Title, image: HTMLImageEl
   if (image) {
     // Posters fill the art area; wide logo art is fitted inside it so nothing is cut off.
     const fill = image.width < image.height ? Math.max : Math.min;
-    const scale = fill(CARD_W / image.width, 264 / image.height);
+    // Fitted logos stay clear of the border.
+    const scale = fill((fill === Math.min ? CARD_W - 24 : CARD_W) / image.width, 264 / image.height);
     const w = image.width * scale, h = image.height * scale;
     ctx.save();
     ctx.beginPath();
