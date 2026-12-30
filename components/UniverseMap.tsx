@@ -65,7 +65,9 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
   const [selected, setSelected] = useState<string | null>(null);
   // The X on the details panel only puts the panel away; the gathered titles stay.
   const [panelClosed, setPanelClosed] = useState(false);
-  useEffect(() => setPanelClosed(false), [selected]);
+  // The panel can describe another card in the group without the group changing.
+  const [viewing, setViewing] = useState<string | null>(null);
+  useEffect(() => { setPanelClosed(false); setViewing(null); }, [selected]);
   const [spoilers, setSpoilers] = useState(false);
   const [query, setQuery] = useState('');
   const [picked, setPicked] = useState<{ kind: Suggestion['kind']; key: string } | null>(null);
@@ -222,7 +224,7 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
   };
 
   const fingerUp = (e: React.PointerEvent) => { gesture.current.down.delete(e.pointerId); };
-  // Empty space or a right-click lets go of the gathered titles and resets the view.
+  // Gathered titles stay until Reset or a right-click (Esc too) lets them go.
   const letGo = () => { if (selected && !gesture.current.moved) reset(); };
 
   const found = useMemo(() => (picked ? null : search(graph, query, cameos)), [graph, picked, query, cameos]);
@@ -317,6 +319,7 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
         order === 'story' ? (a.storyOrder ?? 999) - (b.storyOrder ?? 999) : a.releaseOrder - b.releaseOrder)
     : [];
   const current = table ? undefined : graph.nodes.find((n) => n.id === selected);
+  const shown = current && (graph.nodes.find((n) => n.id === viewing) ?? current);
 
   // Stable between renders: a new function makes the library rebuild every card and its drag handling.
   const cardSprite = useCallback((n: GraphNode) => {
@@ -348,8 +351,8 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     backgroundColor: 'rgba(0,0,0,0)',
     // A hover tip has no place on a touch screen, where it would stick after a tap.
     nodeLabel: (n: GraphNode) => (touch ? '' : `${n.title} (${n.released.slice(0, 4)})`),
-    // With titles gathered in 3D, a drag that starts on a card moves the view like any other.
-    enableNodeDrag: !touch && !(dims === '3d' && selected),
+    // With titles gathered, a drag that starts on a card moves the view like any other.
+    enableNodeDrag: !touch && !selected,
     linkVisibility: (l: GraphLink) => on[l.kind],
     linkColor,
     linkCurvature: (l: GraphLink) => STRINGS[l.kind].curve,
@@ -357,15 +360,16 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     linkDirectionalArrowRelPos: 0.75,
     linkDirectionalParticles: (l: GraphLink) => (l.kind === 'credits' && touches(l) ? 2 : 0),
     linkDirectionalParticleWidth: 2.4,
-    // Clicking the chosen title again keeps it; only empty space, a right-click or Reset lets go.
+    // With a group up front, its cards only change what the panel describes, and dim cards do nothing.
     onNodeClick: (n: GraphNode) => {
       if (gesture.current.moved) return;
-      setSelected(n.id);
-      setPanelClosed(false); // tapping the chosen title again brings its details back
+      if (!selected) return setSelected(n.id);
+      if (!near?.has(n.id)) return;
+      setViewing(n.id);
+      setPanelClosed(false); // tapping a card again brings its details back
     },
     onNodeDrag: onDrag,
     onNodeDragEnd: onDragEnd,
-    onBackgroundClick: letGo,
     onBackgroundRightClick: letGo,
     onNodeRightClick: letGo,
     onEngineTick: frameWhenSettled,
@@ -497,11 +501,11 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
 
       {current && (
         <p className="pointer-events-none absolute left-1/2 top-3 hidden -translate-x-1/2 whitespace-nowrap rounded-full border border-white/10 bg-slate-950/80 px-3 py-1 text-xs text-slate-300 lg:block">
-          ← leads here · <span className="font-semibold text-white">{current.title}</span> · leads on → · right-click or click empty space to release
+          ← leads here · <span className="font-semibold text-white">{current.title}</span> · leads on → · right-click or Reset to release
         </p>
       )}
 
-      {current && !panelClosed && <Panel key={current.id} title={current} graph={graph} spoilers={spoilers} onPick={setSelected} onCharacter={(id) => pick('character', id)} onClose={() => setPanelClosed(true)} />}
+      {shown && !panelClosed && <Panel key={shown.id} title={shown} graph={graph} spoilers={spoilers} onPick={setViewing} onCharacter={(id) => pick('character', id)} onClose={() => setPanelClosed(true)} />}
     </main>
   );
 }

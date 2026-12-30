@@ -6,8 +6,8 @@ type Props = { touch: boolean; flat: boolean; reverse: boolean; onReverse: (v: b
 
 const COMMON: [string, string][] = [
   ['Click a title', 'Its connections come forward and everything else dims. Left side: what leads to it. Right side: where it leads.'],
-  ['Click a connected title', 'Follow the thread: that one becomes the center.'],
-  ['Release', 'Right-click, click empty space, or press Esc.'],
+  ['Click a connected title', 'Read about it. The group stays up front.'],
+  ['Release', 'Right-click, press Reset at the top right, or press Esc.'],
   ['Spin or zoom', 'The chosen titles stay up front.'],
   ['Drag a title', 'Pull it somewhere clear; its connections follow.'],
 ];
@@ -23,8 +23,8 @@ const IN_2D: [string, string][] = [
 ];
 
 const ON_TOUCH: [string, string][] = [
-  ['Tap a title', 'Its connections come forward and stay there. Tap a connected title to follow the thread.'],
-  ['Release', 'Tap empty space, or press Reset at the top right.'],
+  ['Tap a title', 'Its connections come forward and stay there. Tap a connected title to read about it.'],
+  ['Release', 'Press Reset at the top right.'],
   ['One finger', 'Turn the universe. In 2D it slides the map.'],
   ['Two fingers', 'Pinch together to zoom out, spread apart to zoom in.'],
 ];
