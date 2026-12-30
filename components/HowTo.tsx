@@ -24,7 +24,7 @@ const IN_2D: [string, string][] = [
 const ON_TOUCH: [string, string][] = [
   ['Tap a title', 'Its connections come forward and stay there. Tap a connected title to follow the thread.'],
   ['Release', 'Tap empty space, or press Reset at the top right.'],
-  ['One finger', 'Slide the map. In 3D it turns the universe.'],
+  ['One finger', 'Turn the universe. In 2D it slides the map.'],
   ['Two fingers', 'Pinch together to zoom out, spread apart to zoom in.'],
 ];
 

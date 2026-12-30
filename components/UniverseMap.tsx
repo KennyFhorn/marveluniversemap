@@ -41,19 +41,21 @@ function Toggle<T extends string>({ value, options, onChange }: { value: T; opti
 }
 
 export default function UniverseMap({ graph }: { graph: Graph }) {
-  // Phones and tablets start on the flat map: one finger slides, two fingers zoom, nothing spins.
+  // Phones and tablets open in 3D depth layers, with slower controls.
   const [touch] = useState(() => window.matchMedia('(pointer: coarse)').matches);
-  const [dims, setDims] = useState<'3d' | '2d'>(() => (touch ? '2d' : '3d'));
-  const [layout, setLayout] = useState<LayoutName>('web');
-  const [order, setOrder] = useState<Order>('release');
+  const [dims, setDims] = useState<'3d' | '2d'>('3d');
+  const [layout, setLayout] = useState<LayoutName>(() => (touch ? 'layers' : 'web'));
+  const [order, setOrder] = useState<Order>('story');
   const [on, setOn] = useState<Record<Kind, boolean>>({ release: false, story: true, credits: true, crossover: false });
-  // Release order and story order are alternatives: ticking one unticks the other.
-  const toggleString = (kind: Kind) => setOn((now) => {
-    const next = { ...now, [kind]: !now[kind] };
-    if (next[kind] && kind === 'release') next.story = false;
-    if (next[kind] && kind === 'story') next.release = false;
-    return next;
-  });
+  // The Release / Story buttons and the two order strings always move together.
+  const chooseOrder = (next: Order) => {
+    setOrder(next);
+    setOn((now) => ({ ...now, release: next === 'release', story: next === 'story' }));
+  };
+  const toggleString = (kind: Kind) => {
+    if ((kind === 'release' || kind === 'story') && !on[kind]) chooseOrder(kind);
+    else setOn({ ...on, [kind]: !on[kind] });
+  };
   const [selected, setSelected] = useState<string | null>(null);
   const [spoilers, setSpoilers] = useState(false);
   const [query, setQuery] = useState('');
@@ -73,6 +75,8 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     window.addEventListener('resize', resize);
     return () => window.removeEventListener('resize', resize);
   }, []);
+
+  const portrait = size.height > size.width;
 
   const badgeOf = useCallback((n: Title) => (order === 'story' ? n.storyOrder : n.releaseOrder), [order]);
 
@@ -107,7 +111,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
 
   // The graph libraries mutate what they are given, so hand them copies.
   const data = useMemo(() => {
-    const fixed = positions(graph.nodes, layout, order);
+    const fixed = positions(graph.nodes, layout, order, portrait ? 6 : 9);
     return {
       nodes: graph.nodes.map((n): GraphNode => {
         const p = fixed.get(n.id);
@@ -120,7 +124,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
       }),
       links: graph.links.map((l): GraphLink => ({ ...l })),
     };
-  }, [graph, layout, order, dims]);
+  }, [graph, layout, order, dims, portrait]);
 
   // Every other title featuring the character this one is about, split by release date.
   const saga = useMemo(() => {
@@ -213,6 +217,21 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     if (kind === 'title') setSelected(key);
   };
   const clear = () => { setPicked(null); setQuery(''); };
+  // Fit the whole map on screen. The library's own fit lets a 3D map spill off the sides of a tall screen.
+  const frameAll = (ms: number) => {
+    const g = fg.current;
+    if (!g) return;
+    if (dims !== '3d' || !portrait) return g.zoomToFit(ms, 40);
+    const span = (axis: 'x' | 'y' | 'z') => {
+      const values = data.nodes.map((n) => n[axis] ?? 0);
+      return [Math.min(...values), Math.max(...values)];
+    };
+    const [[left, rightmost], [bottom, top], [, front]] = [span('x'), span('y'), span('z')];
+    const tan = Math.tan((g.camera().fov * Math.PI) / 360);
+    const x = (left + rightmost) / 2, y = (bottom + top) / 2;
+    const distance = Math.max((top - bottom + 240) / 2 / tan, (rightmost - left + 80) / 2 / (tan * (size.width / size.height)));
+    g.cameraPosition({ x, y, z: front + distance }, { x, y, z: 0 }, ms);
+  };
   // Back to the opening view: nothing selected, nothing filtered, the whole map level and in frame.
   const reset = () => {
     setSelected(null);
@@ -225,7 +244,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
         g.camera().up.set(0, 1, 0);
         g.cameraPosition({ x: 0, y: 0, z: 1000 }, { x: 0, y: 0, z: 0 }, 0);
       }
-      g.zoomToFit(600, 40);
+      frameAll(600);
     }, 650);
   };
 
@@ -264,7 +283,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
   const frameWhenSettled = () => {
     const key = `${dims}-${layout}-${order}`;
     if (settle.current.key !== key) settle.current = { key, steps: 0 };
-    if (++settle.current.steps === (layout === 'web' ? 200 : 40) && !selected) fg.current?.zoomToFit(800, 40);
+    if (++settle.current.steps === (layout === 'web' ? 200 : 40) && !selected) frameAll(800);
   };
 
   const litTitles = filter
@@ -352,7 +371,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
         />
       )}
 
-      {table && <TableView graph={graph} only={filter?.titles ?? null} onPick={(id) => { setTable(false); setSelected(id); }} />}
+      {table && <TableView key={order} order={order} graph={graph} only={filter?.titles ?? null} onPick={(id) => { setTable(false); setSelected(id); }} />}
 
       <header className="absolute left-3 top-3 flex max-h-[calc(100dvh-1.5rem)] w-64 flex-col gap-2 overflow-y-auto [&>*]:shrink-0 rounded-xl border border-white/10 bg-slate-950/80 p-3 backdrop-blur">
         <div className="flex items-center justify-between gap-2">
@@ -363,6 +382,12 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
             {menu ? '−' : '+'}
           </button>
         </div>
+        {!menu && (
+          // What is on screen while the controls are folded away. Tap it to bring them back.
+          <button onClick={() => setMenu(true)} className="self-start rounded-full bg-red-600 px-2.5 py-0.5 text-xs font-semibold text-white">
+            {[table ? 'Table' : dims.toUpperCase(), { web: 'Web', spiral: 'Spiral', layers: 'Layers' }[layout], `${order === 'story' ? 'Story' : 'Release'} Order`].join(' · ')}
+          </button>
+        )}
         {menu && (
           <>
             <input value={query} onChange={(e) => { setPicked(null); setQuery(e.target.value); }}
@@ -401,7 +426,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
               options={[['3d', '3D'], ['2d', '2D'], ['table', 'Table']]} />
             <Toggle value={layout} onChange={setLayout} options={[['web', 'Web'], ['spiral', 'Spiral'], ['layers', 'Layers']]} />
             <p className="text-xs text-slate-400">Number and arrange by</p>
-            <Toggle value={order} onChange={setOrder} options={[['release', 'Release'], ['story', 'Story']]} />
+            <Toggle value={order} onChange={chooseOrder} options={[['release', 'Release'], ['story', 'Story']]} />
             <p className="text-xs text-slate-400">Strings</p>
             {(Object.keys(STRINGS) as Kind[]).map((kind) => (
               <label key={kind} className="flex cursor-pointer items-center gap-2">
@@ -418,7 +443,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
               <input type="checkbox" checked={cameos} onChange={() => setCameos(!cameos)} className="accent-red-600" />
               Count end-credit appearances
             </label>
-            <button onClick={() => { setSelected(null); clear(); fg.current?.zoomToFit(800, 40); }} className="rounded-md border border-white/15 py-1 hover:bg-white/10">
+            <button onClick={() => { setSelected(null); clear(); frameAll(800); }} className="rounded-md border border-white/15 py-1 hover:bg-white/10">
               Show whole map
             </button>
             <p className="text-xs leading-snug text-slate-500">

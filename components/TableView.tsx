@@ -12,10 +12,10 @@ const COLUMNS: [Key, string][] = [
   ['universe', 'Universe'], ['released', 'Released'], ['characters', 'Characters'], ['teases', 'Credit teases'],
 ];
 
-type Props = { graph: Graph; only: Set<string> | null; onPick: (id: string) => void };
+type Props = { order: 'release' | 'story'; graph: Graph; only: Set<string> | null; onPick: (id: string) => void };
 
-export default function TableView({ graph, only, onPick }: Props) {
-  const [sort, setSort] = useState<{ key: Key; up: boolean }>({ key: 'releaseOrder', up: true });
+export default function TableView({ order, graph, only, onPick }: Props) {
+  const [sort, setSort] = useState<{ key: Key; up: boolean }>({ key: order === 'story' ? 'storyOrder' : 'releaseOrder', up: true });
 
   // Counts only, so the table gives nothing away.
   const rows = useMemo<Row[]>(() => graph.nodes.map((n) => ({
