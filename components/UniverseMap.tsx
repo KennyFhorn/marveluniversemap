@@ -171,6 +171,17 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     return () => window.removeEventListener('keydown', escape);
   }, []);
 
+  // Pressing on a card makes the library switch the camera controls off before they see the button come
+  // up, which left the view turning with the mouse. Switch them back on first.
+  useEffect(() => {
+    const restore = () => {
+      const controls = dims === '3d' ? fg.current?.controls() : null;
+      if (controls) controls.enabled = true;
+    };
+    window.addEventListener('pointerup', restore, true);
+    return () => window.removeEventListener('pointerup', restore, true);
+  }, [dims]);
+
   // 3D only: Ctrl or Cmd turns a drag into a slide, Alt or Option into a zoom. Reverse flips directions.
   useEffect(() => {
     const controls = dims === '3d' ? fg.current?.controls() : null;
@@ -195,7 +206,6 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
   // A slide or pinch must not count as a tap, or lifting the fingers would drop the focus.
   const gesture = useRef({ down: new Map<number, { x: number; y: number }>(), moved: false });
   const fingerDown = (e: React.PointerEvent) => {
-    if (e.pointerType !== 'touch') return;
     const g = gesture.current;
     if (e.isPrimary) { g.down.clear(); g.moved = false; }
     g.down.set(e.pointerId, { x: e.clientX, y: e.clientY });
@@ -205,6 +215,10 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     const start = gesture.current.down.get(e.pointerId);
     if (start && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 12) gesture.current.moved = true;
   };
+
+  const fingerUp = (e: React.PointerEvent) => { gesture.current.down.delete(e.pointerId); };
+  // Empty space or a right-click lets go of the gathered titles and resets the view.
+  const letGo = () => { if (selected && !gesture.current.moved) reset(); };
 
   const found = useMemo(() => (picked ? null : search(graph, query, cameos)), [graph, picked, query, cameos]);
   const filter = useMemo(() => (picked ? filterFor(graph, picked.kind, picked.key, cameos) : (found?.filter ?? null)), [graph, picked, found, cameos]);
@@ -328,17 +342,15 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     linkDirectionalArrowRelPos: 0.75,
     linkDirectionalParticles: (l: GraphLink) => (l.kind === 'credits' && touches(l) ? 2 : 0),
     linkDirectionalParticleWidth: 2.4,
-    // On touch screens a second tap keeps the focus; only empty space or Reset lets go.
+    // Clicking the chosen title again keeps it; only empty space, a right-click or Reset lets go.
     onNodeClick: (n: GraphNode) => {
-      if (!gesture.current.moved) setSelected((current) => (current === n.id && !touch ? null : n.id));
+      if (!gesture.current.moved) setSelected(n.id);
     },
     onNodeDrag: onDrag,
     onNodeDragEnd: onDragEnd,
-    onBackgroundClick: () => {
-      if (gesture.current.moved) return;
-      if (!touch) setSelected(null);
-      else if (selected) reset();
-    },
+    onBackgroundClick: letGo,
+    onBackgroundRightClick: letGo,
+    onNodeRightClick: letGo,
     onEngineTick: frameWhenSettled,
     // The engine never stops, so gathered cards can be moved at any time.
     cooldownTicks: Infinity,
@@ -346,7 +358,7 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
   };
 
   return (
-    <main className="stars relative h-dvh w-screen overflow-hidden text-sm" onPointerDownCapture={fingerDown} onPointerMoveCapture={fingerMove}>
+    <main className="stars relative h-dvh w-screen overflow-hidden text-sm" onPointerDownCapture={fingerDown} onPointerMoveCapture={fingerMove} onPointerUpCapture={fingerUp}>
       {dims === '3d' ? (
         <ForceGraph3D
           key="3d"
@@ -468,7 +480,7 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
 
       {current && (
         <p className="pointer-events-none absolute left-1/2 top-3 hidden -translate-x-1/2 whitespace-nowrap rounded-full border border-white/10 bg-slate-950/80 px-3 py-1 text-xs text-slate-300 lg:block">
-          ← leads here · <span className="font-semibold text-white">{current.title}</span> · leads on → · click empty space to release
+          ← leads here · <span className="font-semibold text-white">{current.title}</span> · leads on → · right-click or click empty space to release
         </p>
       )}
 

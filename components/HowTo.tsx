@@ -7,7 +7,8 @@ type Props = { touch: boolean; flat: boolean; reverse: boolean; onReverse: (v: b
 const COMMON: [string, string][] = [
   ['Click a title', 'Its connections come forward and everything else dims. Left side: what leads to it. Right side: where it leads.'],
   ['Click a connected title', 'Follow the thread: that one becomes the center.'],
-  ['Release', 'Click the same title again, click empty space, or press Esc.'],
+  ['Release', 'Right-click, click empty space, or press Esc.'],
+  ['Spin or zoom', 'The chosen titles stay up front.'],
   ['Drag a title', 'Pull it somewhere clear; its connections follow.'],
 ];
 const IN_3D: [string, string][] = [
