@@ -161,7 +161,9 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
 
   const spread = useZoomPull({ fg, nodes: data.nodes, active: dims === '3d', frozen: !!selected });
 
+  const stars = useRef<THREE.Points | null>(null);
   const { onDrag, onDragEnd } = useGather({
+    stars,
     fg, nodes: data.nodes, links: graph.links, saga, on, selected, flat: dims === '2d',
     width: size.width, height: size.height, spread, onDragSelect: setSelected,
   });
@@ -295,9 +297,10 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     for (let i = 0; i < points.length; i++) points[i] = (Math.random() - 0.5) * 6000;
     const geometry = new THREE.BufferGeometry();
     geometry.setAttribute('position', new THREE.BufferAttribute(points, 3));
-    const stars = new THREE.Points(geometry, new THREE.PointsMaterial({ color: 0xffffff, size: 2.2, transparent: true, opacity: 0.75 }));
-    g.scene().add(stars);
-    return () => { g.scene().remove(stars); geometry.dispose(); };
+    const field = new THREE.Points(geometry, new THREE.PointsMaterial({ color: 0xffffff, size: 2.2, transparent: true, opacity: 0.75 }));
+    stars.current = field;
+    g.scene().add(field);
+    return () => { g.scene().remove(field); stars.current = null; geometry.dispose(); };
   }, [dims]);
 
   // Frame the whole map once a new layout has settled. Counted in simulation steps, not seconds:
@@ -320,12 +323,20 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     const material = new THREE.SpriteMaterial({ map: card(n).texture, transparent: true });
     material.opacity = lit && !lit.has(n.id) ? 0.07 : 1;
     material.depthWrite = material.opacity === 1;
-    // Gathered cards always draw on top.
+    // Gathered cards always draw on top, lines included.
     const forward = !!selected && !!near?.has(n.id);
     material.depthTest = !forward;
     const sprite = new THREE.Sprite(material);
     sprite.scale.set(30 / spread.current, (30 * CARD_H) / CARD_W / spread.current, 1);
-    sprite.renderOrder = forward ? 10 : 0;
+    sprite.renderOrder = forward ? 20 : 0; // the library draws its lines at 10
+    sprite.raycast = (ray, hits) => {
+      // The library can keep a drag handler on cards it has since replaced. Those must not be pressable.
+      if (!sprite.parent) return;
+      const found: THREE.Intersection[] = [];
+      THREE.Sprite.prototype.raycast.call(sprite, ray, found);
+      // Gathered cards are drawn on top, so they are clicked first, even with a dim card nearer the camera.
+      hits.push(...found.map((hit) => (forward ? { ...hit, distance: hit.distance / 1000 } : hit)));
+    };
     return sprite;
   }, [card, lit, selected, near, spread]);
 
@@ -337,7 +348,8 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     backgroundColor: 'rgba(0,0,0,0)',
     // A hover tip has no place on a touch screen, where it would stick after a tap.
     nodeLabel: (n: GraphNode) => (touch ? '' : `${n.title} (${n.released.slice(0, 4)})`),
-    enableNodeDrag: !touch,
+    // With titles gathered in 3D, a drag that starts on a card moves the view like any other.
+    enableNodeDrag: !touch && !(dims === '3d' && selected),
     linkVisibility: (l: GraphLink) => on[l.kind],
     linkColor,
     linkCurvature: (l: GraphLink) => STRINGS[l.kind].curve,
