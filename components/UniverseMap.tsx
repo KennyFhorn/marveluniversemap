@@ -13,6 +13,7 @@ import Panel from './Panel';
 import TableView from './TableView';
 import { useZoomPull } from './useZoomPull';
 import { useGather } from './useGather';
+import { FOLLOWS } from './follows';
 import { headliners } from './heroes';
 import { filterFor, search, type Suggestion } from './search';
 
@@ -21,6 +22,7 @@ export const STRINGS: Record<Kind, { label: string; color: string; curve: number
   story: { label: 'Story order', color: '#facc15', curve: 0.22 },
   credits: { label: 'End-credit teases', color: '#ff3b3b', curve: 0.4 },
   crossover: { label: 'Multiverse crossovers', color: '#a78bfa', curve: -0.25 },
+  follows: { label: 'Sequels and spin-offs', color: '#4ade80', curve: -0.4 },
 };
 
 type GraphNode = Title & { x?: number; y?: number; z?: number; fx?: number; fy?: number; fz?: number };
@@ -40,13 +42,17 @@ function Toggle<T extends string>({ value, options, onChange }: { value: T; opti
   );
 }
 
-export default function UniverseMap({ graph }: { graph: Graph }) {
+export default function UniverseMap({ graph: stored }: { graph: Graph }) {
+  const graph = useMemo(() => {
+    const ids = new Set(stored.nodes.map((n) => n.id));
+    return { ...stored, links: [...stored.links, ...FOLLOWS.filter((l) => ids.has(l.source) && ids.has(l.target))] };
+  }, [stored]);
   // Phones and tablets open in 3D depth layers, with slower controls.
   const [touch] = useState(() => window.matchMedia('(pointer: coarse)').matches);
   const [dims, setDims] = useState<'3d' | '2d'>('3d');
   const [layout, setLayout] = useState<LayoutName>(() => (touch ? 'layers' : 'web'));
   const [order, setOrder] = useState<Order>('story');
-  const [on, setOn] = useState<Record<Kind, boolean>>({ release: false, story: true, credits: true, crossover: false });
+  const [on, setOn] = useState<Record<Kind, boolean>>({ release: false, story: true, credits: true, crossover: false, follows: true });
   // The Release / Story buttons and the two order strings always move together.
   const chooseOrder = (next: Order) => {
     setOrder(next);

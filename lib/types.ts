@@ -1,4 +1,4 @@
-export type Kind = 'release' | 'story' | 'credits' | 'crossover';
+export type Kind = 'release' | 'story' | 'credits' | 'crossover' | 'follows';
 
 export type Title = {
   id: string; title: string; type: 'film' | 'series' | 'special'; universe: 'mcu' | 'legacy';
