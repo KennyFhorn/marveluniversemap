@@ -4,7 +4,8 @@ import { cameos, teams, aliases, notCharacters, extraAppearances } from '../data
 export const norm = (s) => s.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g, '');
 
 const strip = (s) => s.replace(/<!--[\s\S]*?-->/g, '').replace(/<ref[^>]*\/>/g, '').replace(/<ref[\s\S]*?<\/ref>/g, '')
-  .replace(/\{\{(?:nowrap|nobr)\|([^{}]*)\}\}/gi, '$1').replace(/\{\{[^{}]*\}\}/g, '').replace(/'{2,}/g, '').replace(/\bDr\.\s+/g, '');
+  .replace(/\{\{(?:nowrap|nobr)\|([^{}]*)\}\}/gi, '$1').replace(/\{\{\s*cast ?list(?:ing)?\s*\|/gi, '')
+  .replace(/\{\{[^{}]*\}\}/g, '').replace(/'{2,}/g, '').replace(/\bDr\.\s+/g, '');
 
 function castSection(text) {
   const heads = [...text.matchAll(/^(==+)\s*(.*?)\s*\1\s*$/gm)];
@@ -32,7 +33,7 @@ function parseCast(text) {
 }
 
 // Cameos written as "... appears as [[Name (Marvel Cinematic Universe)|Name]]" rather than "Actor as Name".
-const CAMEO = /(?:cameo|appear|reprise|return)[^.\[\]]{0,80}? as \[\[[^\]|]*\(Marvel Cinematic Universe\)\|([^\]]*)\]\]/g;
+const CAMEO = /(?:cameo|appears|reprises|reprising|returns)[^.\[\]]{0,80}? as \[\[[^\]|]*\(Marvel Cinematic Universe\)\|([^\]]*)\]\]/g;
 
 const aliasOf = new Map(Object.entries(aliases).map(([from, to]) => [norm(from), to]));
 const skip = new Set(notCharacters.map(norm));
