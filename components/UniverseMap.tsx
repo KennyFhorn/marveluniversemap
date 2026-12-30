@@ -40,10 +40,19 @@ function Toggle<T extends string>({ value, options, onChange }: { value: T; opti
 }
 
 export default function UniverseMap({ graph }: { graph: Graph }) {
-  const [dims, setDims] = useState<'3d' | '2d'>('3d');
+  // Phones and tablets start on the flat map: one finger slides, two fingers zoom, nothing spins.
+  const [touch] = useState(() => window.matchMedia('(pointer: coarse)').matches);
+  const [dims, setDims] = useState<'3d' | '2d'>(() => (touch ? '2d' : '3d'));
   const [layout, setLayout] = useState<LayoutName>('web');
   const [order, setOrder] = useState<Order>('release');
-  const [on, setOn] = useState<Record<Kind, boolean>>({ release: true, story: true, credits: true, crossover: false });
+  const [on, setOn] = useState<Record<Kind, boolean>>({ release: false, story: true, credits: true, crossover: false });
+  // Release order and story order are alternatives: ticking one unticks the other.
+  const toggleString = (kind: Kind) => setOn((now) => {
+    const next = { ...now, [kind]: !now[kind] };
+    if (next[kind] && kind === 'release') next.story = false;
+    if (next[kind] && kind === 'story') next.release = false;
+    return next;
+  });
   const [selected, setSelected] = useState<string | null>(null);
   const [spoilers, setSpoilers] = useState(false);
   const [query, setQuery] = useState('');
@@ -144,6 +153,12 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     if (!controls) return;
     const sign = reverse ? -1 : 1;
     for (const speed of ['rotateSpeed', 'zoomSpeed', 'panSpeed']) controls[speed] = Math.abs(controls[speed]) * sign;
+    if (touch) {
+      // Slower, and no coasting after the finger lifts.
+      controls.staticMoving = true;
+      controls.rotateSpeed = 0.5 * sign;
+      controls.zoomSpeed = 0.6 * sign;
+    }
     const keys = (e: KeyboardEvent) => {
       controls.mouseButtons.LEFT = e.ctrlKey || e.metaKey ? THREE.MOUSE.PAN : e.altKey ? THREE.MOUSE.DOLLY : THREE.MOUSE.ROTATE;
       if (e.key === 'Alt') e.preventDefault();
@@ -151,7 +166,21 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     window.addEventListener('keydown', keys);
     window.addEventListener('keyup', keys);
     return () => { window.removeEventListener('keydown', keys); window.removeEventListener('keyup', keys); };
-  }, [dims, reverse]);
+  }, [dims, reverse, touch]);
+
+  // A slide or pinch must not count as a tap, or lifting the fingers would drop the focus.
+  const gesture = useRef({ down: new Map<number, { x: number; y: number }>(), moved: false });
+  const fingerDown = (e: React.PointerEvent) => {
+    if (e.pointerType !== 'touch') return;
+    const g = gesture.current;
+    if (e.isPrimary) { g.down.clear(); g.moved = false; }
+    g.down.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (g.down.size > 1) g.moved = true;
+  };
+  const fingerMove = (e: React.PointerEvent) => {
+    const start = gesture.current.down.get(e.pointerId);
+    if (start && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 12) gesture.current.moved = true;
+  };
 
   const found = useMemo(() => (picked ? null : search(graph, query, cameos)), [graph, picked, query, cameos]);
   const filter = useMemo(() => (picked ? filterFor(graph, picked.kind, picked.key, cameos) : (found?.filter ?? null)), [graph, picked, found, cameos]);
@@ -170,6 +199,21 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     if (kind === 'title') setSelected(key);
   };
   const clear = () => { setPicked(null); setQuery(''); };
+  // Back to the opening view: nothing selected, nothing filtered, the whole map level and in frame.
+  const reset = () => {
+    setSelected(null);
+    clear();
+    const g = fg.current;
+    if (!g) return;
+    // Wait for gathered cards to get home before framing them.
+    setTimeout(() => {
+      if (dims === '3d') {
+        g.camera().up.set(0, 1, 0);
+        g.cameraPosition({ x: 0, y: 0, z: 1000 }, { x: 0, y: 0, z: 0 }, 0);
+      }
+      g.zoomToFit(600, 40);
+    }, 650);
+  };
 
   // Bring the lit titles into view after a pick.
   useEffect(() => {
@@ -236,7 +280,9 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     height: size.height,
     graphData: data,
     backgroundColor: 'rgba(0,0,0,0)',
-    nodeLabel: (n: GraphNode) => `${n.title} (${n.released.slice(0, 4)})`,
+    // A hover tip has no place on a touch screen, where it would stick after a tap.
+    nodeLabel: (n: GraphNode) => (touch ? '' : `${n.title} (${n.released.slice(0, 4)})`),
+    enableNodeDrag: !touch,
     linkVisibility: (l: GraphLink) => on[l.kind],
     linkColor,
     linkCurvature: (l: GraphLink) => STRINGS[l.kind].curve,
@@ -244,10 +290,17 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     linkDirectionalArrowRelPos: 0.75,
     linkDirectionalParticles: (l: GraphLink) => (l.kind === 'credits' && touches(l) ? 2 : 0),
     linkDirectionalParticleWidth: 2.4,
-    onNodeClick: (n: GraphNode) => setSelected((current) => (current === n.id ? null : n.id)),
+    // On touch screens a second tap keeps the focus; only empty space or Reset lets go.
+    onNodeClick: (n: GraphNode) => {
+      if (!gesture.current.moved) setSelected((current) => (current === n.id && !touch ? null : n.id));
+    },
     onNodeDrag: onDrag,
     onNodeDragEnd: onDragEnd,
-    onBackgroundClick: () => setSelected(null),
+    onBackgroundClick: () => {
+      if (gesture.current.moved) return;
+      if (!touch) setSelected(null);
+      else if (selected) reset();
+    },
     onEngineTick: frameWhenSettled,
     // The engine never stops, so gathered cards can be moved at any time.
     cooldownTicks: Infinity,
@@ -255,7 +308,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
   };
 
   return (
-    <main className="stars relative h-dvh w-screen overflow-hidden text-sm">
+    <main className="stars relative h-dvh w-screen overflow-hidden text-sm" onPointerDownCapture={fingerDown} onPointerMoveCapture={fingerMove}>
       {dims === '3d' ? (
         <ForceGraph3D
           key="3d"
@@ -270,6 +323,8 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
         <ForceGraph2D
           key="2d"
           {...common}
+          minZoom={0.15}
+          maxZoom={6}
           linkWidth={linkWidth}
           autoPauseRedraw={false}
           nodeCanvasObject={(n: GraphNode, ctx: CanvasRenderingContext2D) => {
@@ -301,7 +356,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
               onKeyDown={(e) => e.key === 'Escape' && clear()}
               placeholder="Title, character, actor, team, year…" aria-label="Search the map"
               className="rounded-md border border-white/15 bg-slate-900 px-2 py-1 outline-none focus:border-red-500" />
-            <HowTo flat={dims === '2d'} reverse={reverse} onReverse={setReverse} />
+            <HowTo touch={touch} flat={dims === '2d'} reverse={reverse} onReverse={setReverse} />
             <CharacterMenu graph={graph} cameos={cameos} onPick={pick} />
             {filter && (
               <div className="rounded-md border border-red-600/60 bg-red-950/30 p-2">
@@ -341,7 +396,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
             <p className="text-xs text-slate-400">Strings</p>
             {(Object.keys(STRINGS) as Kind[]).map((kind) => (
               <label key={kind} className="flex cursor-pointer items-center gap-2">
-                <input type="checkbox" checked={on[kind]} onChange={() => setOn({ ...on, [kind]: !on[kind] })} className="accent-red-600" />
+                <input type="checkbox" checked={on[kind]} onChange={() => toggleString(kind)} className="accent-red-600" />
                 <span className="h-1 w-6 rounded" style={{ background: STRINGS[kind].color }} />
                 {STRINGS[kind].label}
               </label>
@@ -364,6 +419,12 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
           </>
         )}
       </header>
+
+      {(touch || selected || picked) && !table && (
+        <button onClick={reset} className={`absolute right-3 top-3 rounded-lg border border-red-500 bg-slate-950/90 px-4 py-2 font-semibold uppercase tracking-wider text-white active:bg-red-600 ${current ? 'md:right-[21.5rem]' : ''}`}>
+          Reset
+        </button>
+      )}
 
       {current && (
         <p className="pointer-events-none absolute left-1/2 top-3 hidden -translate-x-1/2 whitespace-nowrap rounded-full border border-white/10 bg-slate-950/80 px-3 py-1 text-xs text-slate-300 lg:block">

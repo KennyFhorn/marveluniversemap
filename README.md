@@ -11,7 +11,9 @@ An unofficial fan project: every MCU film and Disney+ series (plus the other stu
 
 Click a title to gather its connections into clear space; click empty space or press Esc to release. Dragging a title pulls its connections along. The in-app "How to explore" box lists all controls.
 
-Card numbers are release order (1 is Blade, 1998), or story order when "Story" is selected. In 3D, zooming in pulls the cards closer together. "Table" lists every title in sortable columns. The site installs to a phone home screen as "Marvel Map" (icons: `npm run icons`).
+Card numbers are release order (1 is X-Men, 2000), or story order when "Story" is selected. In 3D, zooming in pulls the cards closer together. "Table" lists every title in sortable columns. The site installs to a phone home screen as "Marvel Map" (icons: `npm run icons`).
+
+On phones and tablets the flat map is the default (one finger slides, two fingers zoom), a tapped title keeps its focus until empty space or "Reset" is tapped, and 3D controls are slower.
 
 Spoiler text stays hidden until you reveal it.
 
