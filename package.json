@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "data": "node scripts/build-data.mjs",
+    "icons": "node scripts/icons.mjs",
     "seed": "node --env-file=.env.local scripts/seed.mjs"
   },
   "dependencies": {
@@ -25,6 +26,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.188.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.1.2"
   }

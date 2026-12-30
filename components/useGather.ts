@@ -19,6 +19,7 @@ type Options = {
   flat: boolean;
   width: number;
   height: number;
+  spread: React.RefObject<number>; // how far zooming has pulled the cards together
   onDragSelect: (id: string) => void;
 };
 
@@ -26,7 +27,7 @@ const at = (n: Node): Vec => ({ x: n.x ?? 0, y: n.y ?? 0, z: n.z ?? 0 });
 const add = (a: Vec, b: Vec): Vec => ({ x: a.x + b.x, y: a.y + b.y, z: a.z + b.z });
 const place = (n: Node, p: Vec) => { n.x = n.fx = p.x; n.y = n.fy = p.y; n.z = n.fz = p.z; };
 
-export function useGather({ fg, nodes, links, on, selected, flat, width, height, onDragSelect }: Options) {
+export function useGather({ fg, nodes, links, on, selected, flat, width, height, spread, onDragSelect }: Options) {
   const homes = useRef(new Map<Node, Home>());
   const cluster = useRef<{ id: string; strings: string; offsets: Map<Node, Vec> } | null>(null);
   const frame = useRef(0);
@@ -79,12 +80,12 @@ export function useGather({ fg, nodes, links, on, selected, flat, width, height,
 
     // Lay out in screen terms (right, up), then convert to graph coordinates.
     const perColumn = 5;
-    const spread = (ids: string[], side: number) => ids.map((other, i) => {
+    const layOut = (ids: string[], side: number) => ids.map((other, i) => {
       const column = Math.floor(i / perColumn);
       const inColumn = Math.min(perColumn, ids.length - column * perColumn);
       return { other, u: side * (85 + column * 45), v: ((inColumn - 1) / 2 - (i % perColumn)) * 58 };
     });
-    const slots = [...spread(before, -1), ...spread(after, 1)];
+    const slots = [...layOut(before, -1), ...layOut(after, 1)];
     const halfW = Math.max(60, ...slots.map((s) => Math.abs(s.u) + 20));
     const halfH = Math.max(45, ...slots.map((s) => Math.abs(s.v) + 30));
     // Screen room left between the menu and the details panel.
@@ -111,11 +112,21 @@ export function useGather({ fg, nodes, links, on, selected, flat, width, height,
       const forward = axis(0, 0, -1);
       const tan = Math.tan((camera.fov * Math.PI) / 360);
       const distance = Math.max(220, halfH / (tan * 0.85), (halfW * height) / (2 * tan * pxHalfW));
-      middle = dragged ? at(center) : add(camera.position, { x: forward.x * distance, y: forward.y * distance, z: forward.z * distance });
+      middle = at(center);
+      if (!dragged) {
+        // Zooming may have pulled the map together: convert the spot in front of the camera into map coordinates.
+        const point = camera.position.clone().add(forward.multiplyScalar(distance));
+        const group = (center as { __threeObj?: { parent?: { worldToLocal: (v: typeof point) => unknown; updateMatrixWorld: () => void } } }).__threeObj?.parent;
+        group?.updateMatrixWorld();
+        group?.worldToLocal(point);
+        middle = { x: point.x, y: point.y, z: point.z };
+      }
     }
 
     const offsets = new Map<Node, Vec>();
-    for (const { other, u, v } of slots) {
+    const s = flat ? 1 : spread.current;
+    for (const { other, u: across, v: down } of slots) {
+      const u = across / s, v = down / s;
       const n = byId.get(other);
       if (n) offsets.set(n, { x: right.x * u + up.x * v, y: right.y * u + up.y * v, z: right.z * u + up.z * v });
     }
@@ -126,7 +137,7 @@ export function useGather({ fg, nodes, links, on, selected, flat, width, height,
     for (const [n, offset] of offsets) targets.set(n, () => add(at(center), offset));
     if (!dragged) targets.set(center, () => middle);
     glide(targets);
-  }, [fg, nodes, links, on, flat, width, height, strings, glide]);
+  }, [fg, nodes, links, on, flat, width, height, spread, strings, glide]);
 
   // A new layout or view replaces the cards, so anything saved about the old ones is stale.
   useEffect(() => {
