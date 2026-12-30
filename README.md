@@ -13,6 +13,8 @@ Click a title to gather its connections into clear space; click empty space or p
 
 Card numbers are release order (1 is X-Men, 2000), or story order when "Story" is selected. In 3D, zooming in pulls the cards closer together. "Table" lists every title in sortable columns. The site installs to a phone home screen as "Marvel Map" (icons: `npm run icons`).
 
+On phones and tablets the flat map is the default (one finger slides, two fingers zoom), a tapped title keeps its focus until empty space or "Reset" is tapped, and 3D controls are slower.
+
 Spoiler text stays hidden until you reveal it.
 
 Search by title, character, actor, team or year, or pick from the character drop-down; matching titles light up.

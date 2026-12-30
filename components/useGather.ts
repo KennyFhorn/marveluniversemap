@@ -100,8 +100,11 @@ export function useGather({ fg, nodes, links, on, selected, flat, width, height,
       middle = { x: Math.max(...xs.map((h) => h.x)) + halfW + 120, y: xs.reduce((sum, h) => sum + h.y, 0) / xs.length, z: 0 };
       if (dragged) middle = at(center);
       else {
-        g.centerAt(middle.x, middle.y, 700);
-        g.zoom(Math.min(4, (height * 0.45) / halfH, pxHalfW / halfW), 700);
+        // On a narrow screen the details sheet covers the bottom, so the cluster sits higher.
+        const narrow = width < 768;
+        const zoom = Math.min(4, (height * (narrow ? 0.24 : 0.45)) / halfH, pxHalfW / halfW);
+        g.centerAt(middle.x, middle.y + (narrow ? (height * 0.14) / zoom : 0), 700);
+        g.zoom(zoom, 700);
       }
     } else {
       // 3D: bring the cluster forward, in front of the camera.
