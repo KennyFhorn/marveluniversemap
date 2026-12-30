@@ -176,6 +176,7 @@ deadpool-2|deadpool-wolverine|Wade's story continues.
 fantastic-four-2005|deadpool-wolverine|Chris Evans returns as Johnny Storm.
 x2|doomsday|The Fox-era X-Men join the Avengers crossover.
 x-men-3|marvels|Kelsey Grammer debuts as Beast.
+x-men|multiverse-of-madness|Patrick Stewart returns as a Charles Xavier from another universe, on the Illuminati beside Reed Richards.
 hulk|incredible-hulk|Reboot, not a sequel: shown for comparison.
 `.trim().split('\n').map((line) => {
   const [from, to, text] = line.split('|');

@@ -2227,6 +2227,12 @@
    "text": "Kelsey Grammer debuts as Beast."
   },
   {
+   "source": "x-men",
+   "target": "multiverse-of-madness",
+   "kind": "crossover",
+   "text": "Patrick Stewart returns as a Charles Xavier from another universe, on the Illuminati beside Reed Richards."
+  },
+  {
    "source": "hulk",
    "target": "incredible-hulk",
    "kind": "crossover",
@@ -2597,6 +2603,18 @@
    ],
    "titles": [
     "agatha"
+   ],
+   "credits": []
+  },
+  {
+   "id": "aliciamasters",
+   "name": "Alicia Masters",
+   "aliases": [],
+   "actors": [
+    "Kerry Washington"
+   ],
+   "titles": [
+    "fantastic-four-2005"
    ],
    "credits": []
   },
@@ -3084,9 +3102,11 @@
     "The Thing"
    ],
    "actors": [
+    "Michael Chiklis",
     "Ebon Moss-Bachrach"
    ],
    "titles": [
+    "fantastic-four-2005",
     "fantastic-four",
     "doomsday",
     "secret-wars"
@@ -3857,7 +3877,8 @@
     "x2",
     "x-men-3",
     "deadpool-2",
-    "doomsday"
+    "doomsday",
+    "multiverse-of-madness"
    ],
    "credits": []
   },
@@ -4016,16 +4037,6 @@
    ],
    "titles": [
     "homecoming"
-   ],
-   "credits": []
-  },
-  {
-   "id": "clairetemple",
-   "name": "Claire Temple",
-   "aliases": [],
-   "actors": [],
-   "titles": [
-    "brand-new-day"
    ],
    "credits": []
   },
@@ -4432,6 +4443,18 @@
    "credits": []
   },
   {
+   "id": "debbiemcilvane",
+   "name": "Debbie McIlvane",
+   "aliases": [],
+   "actors": [
+    "Laurie Holden"
+   ],
+   "titles": [
+    "fantastic-four-2005"
+   ],
+   "credits": []
+  },
+  {
    "id": "demarrdavis",
    "name": "DeMarr Davis",
    "aliases": [
@@ -4501,10 +4524,12 @@
     "God Emperor Doom"
    ],
    "actors": [
+    "Julian McMahon",
     "mid-credits scene",
     "Robert Downey Jr."
    ],
    "titles": [
+    "fantastic-four-2005",
     "fantastic-four",
     "doomsday",
     "secret-wars"
@@ -4724,16 +4749,6 @@
    "credits": []
   },
   {
-   "id": "edwinjarvis",
-   "name": "Edwin Jarvis",
-   "aliases": [],
-   "actors": [],
-   "titles": [
-    "endgame"
-   ],
-   "credits": []
-  },
-  {
    "id": "ego",
    "name": "Ego",
    "aliases": [],
@@ -4754,16 +4769,6 @@
    ],
    "titles": [
     "infinity-war"
-   ],
-   "credits": []
-  },
-  {
-   "id": "elaguila",
-   "name": "El Águila",
-   "aliases": [],
-   "actors": [],
-   "titles": [
-    "she-hulk"
    ],
    "credits": []
   },
@@ -4995,8 +5000,7 @@
    ],
    "titles": [
     "marvel-zombies",
-    "visionquest",
-    "homecoming"
+    "visionquest"
    ],
    "credits": []
   },
@@ -5458,8 +5462,7 @@
     "Jeff Goldblum"
    ],
    "titles": [
-    "ragnarok",
-    "love-and-thunder"
+    "ragnarok"
    ],
    "credits": []
   },
@@ -5646,8 +5649,7 @@
     "endgame",
     "far-from-home",
     "no-way-home",
-    "iron-man-2",
-    "infinity-war"
+    "iron-man-2"
    ],
    "credits": []
   },
@@ -5913,8 +5915,7 @@
    ],
    "titles": [
     "dark-world",
-    "love-and-thunder",
-    "ragnarok"
+    "love-and-thunder"
    ],
    "credits": []
   },
@@ -5957,9 +5958,7 @@
    ],
    "titles": [
     "captain-america",
-    "endgame",
-    "ant-man",
-    "civil-war"
+    "endgame"
    ],
    "credits": []
   },
@@ -6303,8 +6302,7 @@
     "Maximiliano Hernández"
    ],
    "titles": [
-    "endgame",
-    "winter-soldier"
+    "endgame"
    ],
    "credits": []
   },
@@ -6479,6 +6477,18 @@
    "credits": []
   },
   {
+   "id": "jimmyohoolihan",
+   "name": "Jimmy O'Hoolihan",
+   "aliases": [],
+   "actors": [
+    "Kevin McNulty"
+   ],
+   "titles": [
+    "fantastic-four-2005"
+   ],
+   "credits": []
+  },
+  {
    "id": "jimmywoo",
    "name": "Jimmy Woo",
    "aliases": [],
@@ -6571,18 +6581,6 @@
    "credits": []
   },
   {
-   "id": "johnnyblaze",
-   "name": "Johnny Blaze",
-   "aliases": [
-    "Ghost Rider"
-   ],
-   "actors": [],
-   "titles": [
-    "secret-wars"
-   ],
-   "credits": []
-  },
-  {
    "id": "johnnysantini",
    "name": "Johnny Santini",
    "aliases": [],
@@ -6605,6 +6603,7 @@
     "Joseph Quinn"
    ],
    "titles": [
+    "fantastic-four-2005",
     "deadpool-wolverine",
     "fantastic-four",
     "doomsday",
@@ -7134,8 +7133,7 @@
    ],
    "titles": [
     "holiday-special",
-    "guardians-3",
-    "endgame"
+    "guardians-3"
    ],
    "credits": [
     "guardians-2"
@@ -7285,6 +7283,18 @@
    ],
    "titles": [
     "falcon-winter-soldier"
+   ],
+   "credits": []
+  },
+  {
+   "id": "leonard",
+   "name": "Leonard",
+   "aliases": [],
+   "actors": [
+    "Hamish Linklater"
+   ],
+   "titles": [
+    "fantastic-four-2005"
    ],
    "credits": []
   },
@@ -8455,6 +8465,18 @@
    "credits": []
   },
   {
+   "id": "nedcecil",
+   "name": "Ned Cecil",
+   "aliases": [],
+   "actors": [
+    "Michael Kopsa"
+   ],
+   "titles": [
+    "fantastic-four-2005"
+   ],
+   "credits": []
+  },
+  {
    "id": "nedleeds",
    "name": "Ned Leeds",
    "aliases": [
@@ -8638,8 +8660,7 @@
     "Jeff Bridges"
    ],
    "titles": [
-    "iron-man",
-    "far-from-home"
+    "iron-man"
    ],
    "credits": []
   },
@@ -8796,21 +8817,6 @@
    "credits": []
   },
   {
-   "id": "parker",
-   "name": "Parker",
-   "aliases": [],
-   "actors": [
-    "Jacob Batalon",
-    "Isabella Amara",
-    "Tiffany Espensen",
-    "Ethan Dizon"
-   ],
-   "titles": [
-    "infinity-war"
-   ],
-   "credits": []
-  },
-  {
    "id": "parkerrobbins",
    "name": "Parker Robbins",
    "aliases": [
@@ -8913,8 +8919,7 @@
     "iron-man-3",
     "homecoming",
     "infinity-war",
-    "endgame",
-    "avengers"
+    "endgame"
    ],
    "credits": []
   },
@@ -8965,7 +8970,8 @@
     "infinity-war",
     "endgame",
     "holiday-special",
-    "guardians-3"
+    "guardians-3",
+    "love-and-thunder"
    ],
    "credits": []
   },
@@ -9351,6 +9357,16 @@
    "credits": []
   },
   {
+   "id": "razaalwazar",
+   "name": "Raza al-Wazar",
+   "aliases": [],
+   "actors": [],
+   "titles": [
+    "visionquest"
+   ],
+   "credits": []
+  },
+  {
    "id": "razorfist",
    "name": "Razor Fist",
    "aliases": [],
@@ -9395,10 +9411,12 @@
     "Mister Fantastic"
    ],
    "actors": [
+    "Ioan Gruffudd",
     "John Krasinski",
     "Pedro Pascal"
    ],
    "titles": [
+    "fantastic-four-2005",
     "multiverse-of-madness",
     "fantastic-four",
     "doomsday",
@@ -9918,6 +9936,18 @@
    "credits": []
   },
   {
+   "id": "sexynurse",
+   "name": "Sexy Nurse",
+   "aliases": [],
+   "actors": [
+    "Maria Menounos"
+   ],
+   "titles": [
+    "fantastic-four-2005"
+   ],
+   "credits": []
+  },
+  {
    "id": "seymour",
    "name": "Seymour",
    "aliases": [],
@@ -10068,8 +10098,7 @@
    "titles": [
     "thor",
     "dark-world",
-    "love-and-thunder",
-    "loki"
+    "love-and-thunder"
    ],
    "credits": []
   },
@@ -10284,10 +10313,10 @@
     "captain-marvel",
     "endgame",
     "doomsday",
-    "secret-wars",
-    "ant-man"
+    "secret-wars"
    ],
    "credits": [
+    "ant-man",
     "homecoming"
    ]
   },
@@ -10324,9 +10353,11 @@
     "Invisible Woman"
    ],
    "actors": [
+    "Jessica Alba",
     "Vanessa Kirby"
    ],
    "titles": [
+    "fantastic-four-2005",
     "fantastic-four",
     "doomsday",
     "secret-wars"
@@ -10513,12 +10544,11 @@
    "titles": [
     "infinity-war",
     "endgame",
-    "guardians",
-    "age-of-ultron",
-    "civil-war"
+    "guardians"
    ],
    "credits": [
-    "avengers"
+    "avengers",
+    "age-of-ultron"
    ]
   },
   {
@@ -10817,11 +10847,10 @@
    "titles": [
     "falcon-winter-soldier",
     "wakanda-forever",
-    "thunderbolts"
-   ],
-   "credits": [
+    "thunderbolts",
     "black-widow"
-   ]
+   ],
+   "credits": []
   },
   {
    "id": "valkyrie",
@@ -11255,6 +11284,18 @@
    "credits": []
   },
   {
+   "id": "willielumpkin",
+   "name": "Willie Lumpkin",
+   "aliases": [],
+   "actors": [
+    "Stan Lee"
+   ],
+   "titles": [
+    "fantastic-four-2005"
+   ],
+   "credits": []
+  },
+  {
    "id": "wilsonfisk",
    "name": "Wilson Fisk",
    "aliases": [
@@ -11297,7 +11338,8 @@
     "shang-chi",
     "no-way-home",
     "multiverse-of-madness",
-    "she-hulk"
+    "she-hulk",
+    "brand-new-day"
    ],
    "credits": []
   },

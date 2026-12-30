@@ -9,6 +9,8 @@ An unofficial fan project: every MCU film and Disney+ series (plus the other stu
 | Red | End-credit teases (mid-credits and after the full scroll) |
 | Violet (off by default) | Multiverse crossovers |
 
+Click a title to gather its connections into clear space; click empty space or press Esc to release. Dragging a title pulls its connections along. The in-app "How to explore" box lists all controls.
+
 Spoiler text stays hidden until you reveal it.
 
 Search by title, character, actor, team or year, or pick from the character drop-down; matching titles light up.

@@ -8,7 +8,9 @@ import type { Graph, Kind, Link, Title } from '@/lib/types';
 import { CARD_H, CARD_W, drawCard } from './card';
 import { positions, type LayoutName, type Order } from './layout';
 import CharacterMenu from './CharacterMenu';
+import HowTo from './HowTo';
 import Panel from './Panel';
+import { useGather } from './useGather';
 import { filterFor, search, type Suggestion } from './search';
 
 export const STRINGS: Record<Kind, { label: string; color: string; curve: number }> = {
@@ -45,6 +47,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
   const [query, setQuery] = useState('');
   const [picked, setPicked] = useState<{ kind: Suggestion['kind']; key: string } | null>(null);
   const [cameos, setCameos] = useState(true);
+  const [reverse, setReverse] = useState(false);
   const [menu, setMenu] = useState(() => window.innerWidth > 768);
   const [size, setSize] = useState({ width: window.innerWidth, height: window.innerHeight });
   const [images, setImages] = useState(0);
@@ -117,21 +120,49 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     return ids;
   }, [selected, graph.links, on]);
 
+  const { onDrag, onDragEnd } = useGather({
+    fg, nodes: data.nodes, links: graph.links, on, selected, flat: dims === '2d',
+    width: size.width, height: size.height, onDragSelect: setSelected,
+  });
+
+  useEffect(() => setSelected(null), [data]);
+
+  useEffect(() => {
+    const escape = (e: KeyboardEvent) => e.key === 'Escape' && setSelected(null);
+    window.addEventListener('keydown', escape);
+    return () => window.removeEventListener('keydown', escape);
+  }, []);
+
+  // 3D only: Ctrl or Cmd turns a drag into a slide, Alt or Option into a zoom. Reverse flips directions.
+  useEffect(() => {
+    const controls = dims === '3d' ? fg.current?.controls() : null;
+    if (!controls) return;
+    const sign = reverse ? -1 : 1;
+    for (const speed of ['rotateSpeed', 'zoomSpeed', 'panSpeed']) controls[speed] = Math.abs(controls[speed]) * sign;
+    const keys = (e: KeyboardEvent) => {
+      controls.mouseButtons.LEFT = e.ctrlKey || e.metaKey ? THREE.MOUSE.PAN : e.altKey ? THREE.MOUSE.DOLLY : THREE.MOUSE.ROTATE;
+      if (e.key === 'Alt') e.preventDefault();
+    };
+    window.addEventListener('keydown', keys);
+    window.addEventListener('keyup', keys);
+    return () => { window.removeEventListener('keydown', keys); window.removeEventListener('keyup', keys); };
+  }, [dims, reverse]);
+
   const found = useMemo(() => (picked ? null : search(graph, query, cameos)), [graph, picked, query, cameos]);
   const filter = useMemo(() => (picked ? filterFor(graph, picked.kind, picked.key, cameos) : (found?.filter ?? null)), [graph, picked, found, cameos]);
   // A search or character pick decides what is lit; otherwise the clicked title and its neighbors are.
-  const lit = filter?.titles ?? near;
-  const dim = filter ? 0.07 : 0.18;
+  const lit = near ?? filter?.titles ?? null;
+  const dim = 0.07;
 
   const touches = (l: GraphLink) =>
-    filter ? filter.titles.has(endId(l.source)) && filter.titles.has(endId(l.target))
-      : !selected || endId(l.source) === selected || endId(l.target) === selected;
+    selected ? endId(l.source) === selected || endId(l.target) === selected
+      : !filter || (filter.titles.has(endId(l.source)) && filter.titles.has(endId(l.target)));
 
   const pick = (kind: Suggestion['kind'], key: string) => {
     setSelected(null);
     setQuery('');
     setPicked({ kind, key });
-    if (kind === 'title') focus(key);
+    if (kind === 'title') setSelected(key);
   };
   const clear = () => { setPicked(null); setQuery(''); };
 
@@ -139,30 +170,14 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
   useEffect(() => {
     if (!picked || picked.kind === 'title') return;
     const ids = filterFor(graph, picked.kind, picked.key, cameos).titles;
-    if (ids.size < 2) { const [only] = ids; if (only) focus(only); return; }
-    const timer = setTimeout(() => fg.current?.zoomToFit(900, 60, (n: GraphNode) => ids.has(n.id)), 100);
+    if (ids.size < 2) { const [only] = ids; if (only) setSelected(only); return; }
+    // Wait for any gathered cards to get home before framing them.
+    const timer = setTimeout(() => fg.current?.zoomToFit(900, 60, (n: GraphNode) => ids.has(n.id)), 750);
     return () => clearTimeout(timer);
-    // focus changes with the layout; refitting on that alone would fight the user's camera.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [picked, cameos, layout, dims]);
   const linkColor = (l: GraphLink) => (touches(l) ? STRINGS[l.kind].color : '#1e293b');
   const linkWidth = (l: GraphLink) => ((selected || filter) && touches(l) ? 2.5 : l.kind === 'credits' ? 1.4 : 0.7);
-
-  const focus = useCallback((id: string) => {
-    setSelected(id);
-    const node = data.nodes.find((n) => n.id === id);
-    const g = fg.current;
-    if (!node || !g || node.x === undefined || node.y === undefined) return;
-    if (dims === '3d') {
-      const z = node.z ?? 0;
-      const length = Math.hypot(node.x, node.y, z) || 1;
-      const k = 1 + 260 / length;
-      g.cameraPosition({ x: node.x * k, y: node.y * k, z: z * k }, { x: node.x, y: node.y, z }, 900);
-    } else {
-      g.centerAt(node.x, node.y, 700);
-      g.zoom(2.5, 700);
-    }
-  }, [data, dims]);
 
   // Forces and starfield are set up once per 2D/3D engine instance.
   useEffect(() => {
@@ -180,19 +195,31 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     return () => { g.scene().remove(stars); geometry.dispose(); };
   }, [dims]);
 
-  const fitted = useRef('');
-  const fit = () => {
-    const key = `${dims}-${layout}-${order}`;
-    if (fitted.current === key) return;
-    fitted.current = key;
-    fg.current?.zoomToFit(800, 40);
-  };
+  // Frame the whole map once a new layout has had a moment to settle.
+  useEffect(() => {
+    const timer = setTimeout(() => fg.current?.zoomToFit(800, 40), layout === 'web' ? 3500 : 600);
+    return () => clearTimeout(timer);
+  }, [dims, layout, order]);
 
   const litTitles = filter
     ? graph.nodes.filter((n) => filter.titles.has(n.id)).sort((a, b) =>
         order === 'story' ? (a.storyOrder ?? 999) - (b.storyOrder ?? 999) : a.releaseOrder - b.releaseOrder)
     : [];
   const current = graph.nodes.find((n) => n.id === selected);
+
+  // Stable between renders: a new function makes the library rebuild every card and its drag handling.
+  const cardSprite = useCallback((n: GraphNode) => {
+    const material = new THREE.SpriteMaterial({ map: card(n).texture, transparent: true });
+    material.opacity = lit && !lit.has(n.id) ? 0.07 : 1;
+    material.depthWrite = material.opacity === 1;
+    // Gathered cards always draw on top.
+    const forward = !!selected && !!near?.has(n.id);
+    material.depthTest = !forward;
+    const sprite = new THREE.Sprite(material);
+    sprite.scale.set(30, (30 * CARD_H) / CARD_W, 1);
+    sprite.renderOrder = forward ? 10 : 0;
+    return sprite;
+  }, [card, lit, selected, near]);
 
   const common = {
     ref: fg,
@@ -208,10 +235,13 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     linkDirectionalArrowRelPos: 0.75,
     linkDirectionalParticles: (l: GraphLink) => (l.kind === 'credits' && touches(l) ? 2 : 0),
     linkDirectionalParticleWidth: 2.4,
-    onNodeClick: (n: GraphNode) => focus(n.id),
+    onNodeClick: (n: GraphNode) => setSelected((current) => (current === n.id ? null : n.id)),
+    onNodeDrag: onDrag,
+    onNodeDragEnd: onDragEnd,
     onBackgroundClick: () => setSelected(null),
-    onEngineStop: fit,
-    cooldownTicks: 140,
+    // The engine never stops, so gathered cards can be moved at any time.
+    cooldownTicks: Infinity,
+    cooldownTime: Infinity,
   };
 
   return (
@@ -224,14 +254,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
           showNavInfo={false}
           linkWidth={linkWidth}
           linkOpacity={0.55}
-          nodeThreeObject={(n: GraphNode) => {
-            const material = new THREE.SpriteMaterial({ map: card(n).texture, transparent: true });
-            material.opacity = lit && !lit.has(n.id) ? dim : 1;
-            material.depthWrite = material.opacity === 1;
-            const sprite = new THREE.Sprite(material);
-            sprite.scale.set(30, (30 * CARD_H) / CARD_W, 1);
-            return sprite;
-          }}
+          nodeThreeObject={cardSprite}
         />
       ) : (
         <ForceGraph2D
@@ -251,7 +274,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
         />
       )}
 
-      <header className="absolute left-3 top-3 flex max-h-[calc(100dvh-1.5rem)] w-64 flex-col gap-2 overflow-y-auto rounded-xl border border-white/10 bg-slate-950/80 p-3 backdrop-blur">
+      <header className="absolute left-3 top-3 flex max-h-[calc(100dvh-1.5rem)] w-64 flex-col gap-2 overflow-y-auto [&>*]:shrink-0 rounded-xl border border-white/10 bg-slate-950/80 p-3 backdrop-blur">
         <div className="flex items-center justify-between gap-2">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/marvel-logo.svg" alt="Marvel" className="h-7 w-auto" />
@@ -266,6 +289,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
               onKeyDown={(e) => e.key === 'Escape' && clear()}
               placeholder="Title, character, actor, team, year…" aria-label="Search the map"
               className="rounded-md border border-white/15 bg-slate-900 px-2 py-1 outline-none focus:border-red-500" />
+            <HowTo flat={dims === '2d'} reverse={reverse} onReverse={setReverse} />
             <CharacterMenu graph={graph} cameos={cameos} onPick={pick} />
             {filter && (
               <div className="rounded-md border border-red-600/60 bg-red-950/30 p-2">
@@ -285,7 +309,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
                 <ul className="mt-1 max-h-40 overflow-y-auto">
                   {litTitles.map((n) => (
                     <li key={n.id}>
-                      <button onClick={() => focus(n.id)} className="w-full truncate rounded px-1 text-left hover:bg-white/10">
+                      <button onClick={() => setSelected(n.id)} className="w-full truncate rounded px-1 text-left hover:bg-white/10">
                         {n.title} {filter.creditOnly.has(n.id) && <span className="text-xs text-red-400">end credits</span>}
                       </button>
                     </li>
@@ -324,7 +348,13 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
         )}
       </header>
 
-      {current && <Panel key={current.id} title={current} graph={graph} spoilers={spoilers} onPick={focus} onCharacter={(id) => pick('character', id)} onClose={() => setSelected(null)} />}
+      {current && (
+        <p className="pointer-events-none absolute left-1/2 top-3 hidden -translate-x-1/2 whitespace-nowrap rounded-full border border-white/10 bg-slate-950/80 px-3 py-1 text-xs text-slate-300 lg:block">
+          ← leads here · <span className="font-semibold text-white">{current.title}</span> · leads on → · click empty space to release
+        </p>
+      )}
+
+      {current && <Panel key={current.id} title={current} graph={graph} spoilers={spoilers} onPick={setSelected} onCharacter={(id) => pick('character', id)} onClose={() => setSelected(null)} />}
     </main>
   );
 }

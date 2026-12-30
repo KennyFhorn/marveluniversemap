@@ -277,4 +277,5 @@ MATCH (a:Title {id: "deadpool-2"}), (b:Title {id: "deadpool-wolverine"}) MERGE (
 MATCH (a:Title {id: "fantastic-four-2005"}), (b:Title {id: "deadpool-wolverine"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Chris Evans returns as Johnny Storm.";
 MATCH (a:Title {id: "x2"}), (b:Title {id: "doomsday"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "The Fox-era X-Men join the Avengers crossover.";
 MATCH (a:Title {id: "x-men-3"}), (b:Title {id: "marvels"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Kelsey Grammer debuts as Beast.";
+MATCH (a:Title {id: "x-men"}), (b:Title {id: "multiverse-of-madness"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Patrick Stewart returns as a Charles Xavier from another universe, on the Illuminati beside Reed Richards.";
 MATCH (a:Title {id: "hulk"}), (b:Title {id: "incredible-hulk"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Reboot, not a sequel: shown for comparison.";
