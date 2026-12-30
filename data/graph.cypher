@@ -1,4 +1,3 @@
-MERGE (t:Title {id: "blade"}) SET t.title = "Blade", t.type = "film", t.released = date("1998-08-21"), t.imdb = "tt0120611";
 MERGE (t:Title {id: "x-men"}) SET t.title = "X-Men", t.type = "film", t.released = date("2000-07-14"), t.imdb = "tt0120903";
 MERGE (t:Title {id: "spider-man"}) SET t.title = "Spider-Man", t.type = "film", t.released = date("2002-05-03"), t.imdb = "tt0145487";
 MERGE (t:Title {id: "daredevil"}) SET t.title = "Daredevil", t.type = "film", t.released = date("2003-02-14"), t.imdb = "tt0287978";
@@ -78,7 +77,6 @@ MERGE (t:Title {id: "brand-new-day"}) SET t.title = "Spider-Man: Brand New Day",
 MERGE (t:Title {id: "visionquest"}) SET t.title = "VisionQuest", t.type = "series", t.released = date("2026-10-13"), t.imdb = "tt23112594";
 MERGE (t:Title {id: "doomsday"}) SET t.title = "Avengers: Doomsday", t.type = "film", t.released = date("2026-12-18"), t.imdb = "tt21357150";
 MERGE (t:Title {id: "secret-wars"}) SET t.title = "Avengers: Secret Wars (upcoming)", t.type = "film", t.released = date("2027-12-17"), t.imdb = "tt21361444";
-MATCH (a:Title {id: "blade"}), (b:Title {id: "x-men"}) MERGE (a)-[r:RELEASE]->(b);
 MATCH (a:Title {id: "x-men"}), (b:Title {id: "spider-man"}) MERGE (a)-[r:RELEASE]->(b);
 MATCH (a:Title {id: "spider-man"}), (b:Title {id: "daredevil"}) MERGE (a)-[r:RELEASE]->(b);
 MATCH (a:Title {id: "daredevil"}), (b:Title {id: "x2"}) MERGE (a)-[r:RELEASE]->(b);
@@ -268,7 +266,6 @@ MATCH (a:Title {id: "spider-man"}), (b:Title {id: "no-way-home"}) MERGE (a)-[r:C
 MATCH (a:Title {id: "spider-man-2"}), (b:Title {id: "no-way-home"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Doctor Octopus returns.";
 MATCH (a:Title {id: "amazing-spider-man"}), (b:Title {id: "no-way-home"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Andrew Garfield's Peter Parker returns.";
 MATCH (a:Title {id: "amazing-spider-man-2"}), (b:Title {id: "no-way-home"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Electro returns.";
-MATCH (a:Title {id: "blade"}), (b:Title {id: "deadpool-wolverine"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Wesley Snipes returns as Blade.";
 MATCH (a:Title {id: "daredevil"}), (b:Title {id: "deadpool-wolverine"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Jennifer Garner returns as Elektra.";
 MATCH (a:Title {id: "x-men"}), (b:Title {id: "deadpool-wolverine"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Deadpool teams with a variant Wolverine.";
 MATCH (a:Title {id: "logan"}), (b:Title {id: "deadpool-wolverine"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "The story starts at Logan's grave.";

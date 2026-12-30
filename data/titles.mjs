@@ -2,7 +2,6 @@
 // Columns: id | title | type | universe | US release date | Wikipedia article | IMDb id override
 // type: film | series | special.  universe: mcu | legacy (other studios' films that feed the multiverse)
 export const titles = `
-blade|Blade|film|legacy|1998-08-21|Blade (1998 film)
 x-men|X-Men|film|legacy|2000-07-14|X-Men (film)
 spider-man|Spider-Man|film|legacy|2002-05-03|Spider-Man (2002 film)
 daredevil|Daredevil|film|legacy|2003-02-14|Daredevil (film)
@@ -179,7 +178,6 @@ spider-man|no-way-home|Tobey Maguire's Peter Parker and his villains return.
 spider-man-2|no-way-home|Doctor Octopus returns.
 amazing-spider-man|no-way-home|Andrew Garfield's Peter Parker returns.
 amazing-spider-man-2|no-way-home|Electro returns.
-blade|deadpool-wolverine|Wesley Snipes returns as Blade.
 daredevil|deadpool-wolverine|Jennifer Garner returns as Elektra.
 x-men|deadpool-wolverine|Deadpool teams with a variant Wolverine.
 logan|deadpool-wolverine|The story starts at Logan's grave.

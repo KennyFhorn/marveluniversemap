@@ -87,4 +87,5 @@ export const notCharacters = ['The New York Times', 'U', 'U.S', 'DODC', 'Departm
   'Chinatown', 'Selim', 'Parker', 'Professor', 'Stark', 'Dr', 'Aamir Khan'];
 
 // Appearances the cast lists phrase in a way the parser misses. title id | characters
-export const extraAppearances = { 'incredible-hulk': ['Tony Stark'], 'multiverse-of-madness': ['Charles Xavier'] };
+export const extraAppearances = {
+  'deadpool-wolverine': ['Blade'], 'incredible-hulk': ['Tony Stark'], 'multiverse-of-madness': ['Charles Xavier'] };
