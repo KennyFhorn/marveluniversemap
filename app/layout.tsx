@@ -1,10 +1,14 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Marvel Universe Map (unofficial fan project)',
   description: 'Every Marvel film and Disney+ series as a 3D web: release order, story order and end-credit teases.',
+  applicationName: 'Marvel Map',
+  appleWebApp: { capable: true, title: 'Marvel Map', statusBarStyle: 'black-translucent' },
 };
+
+export const viewport: Viewport = { themeColor: '#03040c' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

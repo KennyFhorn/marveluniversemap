@@ -10,6 +10,8 @@ import { positions, type LayoutName, type Order } from './layout';
 import CharacterMenu from './CharacterMenu';
 import HowTo from './HowTo';
 import Panel from './Panel';
+import TableView from './TableView';
+import { useZoomPull } from './useZoomPull';
 import { useGather } from './useGather';
 import { filterFor, search, type Suggestion } from './search';
 
@@ -48,6 +50,7 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
   const [picked, setPicked] = useState<{ kind: Suggestion['kind']; key: string } | null>(null);
   const [cameos, setCameos] = useState(true);
   const [reverse, setReverse] = useState(false);
+  const [table, setTable] = useState(false);
   const [menu, setMenu] = useState(() => window.innerWidth > 768);
   const [size, setSize] = useState({ width: window.innerWidth, height: window.innerHeight });
   const [images, setImages] = useState(0);
@@ -120,9 +123,11 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     return ids;
   }, [selected, graph.links, on]);
 
+  const spread = useZoomPull({ fg, nodes: data.nodes, active: dims === '3d', frozen: !!selected });
+
   const { onDrag, onDragEnd } = useGather({
     fg, nodes: data.nodes, links: graph.links, on, selected, flat: dims === '2d',
-    width: size.width, height: size.height, onDragSelect: setSelected,
+    width: size.width, height: size.height, spread, onDragSelect: setSelected,
   });
 
   useEffect(() => setSelected(null), [data]);
@@ -205,7 +210,8 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     ? graph.nodes.filter((n) => filter.titles.has(n.id)).sort((a, b) =>
         order === 'story' ? (a.storyOrder ?? 999) - (b.storyOrder ?? 999) : a.releaseOrder - b.releaseOrder)
     : [];
-  const current = graph.nodes.find((n) => n.id === selected);
+  const current = table ? undefined : graph.nodes.find((n) => n.id === selected);
+  const first = graph.nodes.find((n) => (order === 'story' ? n.storyOrder : n.releaseOrder) === 1)!;
 
   // Stable between renders: a new function makes the library rebuild every card and its drag handling.
   const cardSprite = useCallback((n: GraphNode) => {
@@ -216,10 +222,10 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
     const forward = !!selected && !!near?.has(n.id);
     material.depthTest = !forward;
     const sprite = new THREE.Sprite(material);
-    sprite.scale.set(30, (30 * CARD_H) / CARD_W, 1);
+    sprite.scale.set(30 / spread.current, (30 * CARD_H) / CARD_W / spread.current, 1);
     sprite.renderOrder = forward ? 10 : 0;
     return sprite;
-  }, [card, lit, selected, near]);
+  }, [card, lit, selected, near, spread]);
 
   const common = {
     ref: fg,
@@ -274,6 +280,8 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
         />
       )}
 
+      {table && <TableView graph={graph} only={filter?.titles ?? null} onPick={(id) => { setTable(false); setSelected(id); }} />}
+
       <header className="absolute left-3 top-3 flex max-h-[calc(100dvh-1.5rem)] w-64 flex-col gap-2 overflow-y-auto [&>*]:shrink-0 rounded-xl border border-white/10 bg-slate-950/80 p-3 backdrop-blur">
         <div className="flex items-center justify-between gap-2">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -317,10 +325,15 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
                 </ul>
               </div>
             )}
-            <Toggle value={dims} onChange={setDims} options={[['3d', '3D'], ['2d', '2D']]} />
+            <Toggle value={table ? 'table' : dims} onChange={(v) => { setTable(v === 'table'); if (v !== 'table') setDims(v); setSelected(null); }}
+              options={[['3d', '3D'], ['2d', '2D'], ['table', 'Table']]} />
             <Toggle value={layout} onChange={setLayout} options={[['web', 'Web'], ['spiral', 'Spiral'], ['layers', 'Layers']]} />
             <p className="text-xs text-slate-400">Number and arrange by</p>
             <Toggle value={order} onChange={setOrder} options={[['release', 'Release'], ['story', 'Story']]} />
+            <p className="text-xs text-slate-400">
+              Card number = {order === 'story' ? 'in-universe story order' : 'release order'}. #1 is{' '}
+              <button onClick={() => { setTable(false); setSelected(first.id); }} className="text-sky-300 hover:underline">{first.title} ({first.released.slice(0, 4)})</button>.
+            </p>
             <p className="text-xs text-slate-400">Strings</p>
             {(Object.keys(STRINGS) as Kind[]).map((kind) => (
               <label key={kind} className="flex cursor-pointer items-center gap-2">
