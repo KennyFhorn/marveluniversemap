@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef } from 'react';
+import * as THREE from 'three';
 import type { Kind, Link } from '@/lib/types';
 
 /* "Gather": the chosen title and everything directly connected to it move into clear space,
@@ -24,13 +25,40 @@ type Options = {
   onDragSelect: (id: string) => void;
 };
 
+// In 3D the gathered cards are pinned to the camera, so they stay up front while the universe turns.
+// "seen" holds where each sits as the camera sees it; "reach" is the zoom distance at that moment.
+type Pinned = { reach: number; seen: Map<Node, Vec> };
+type Sprite = Node & { __threeObj?: THREE.Object3D };
+
+function lens(g: { camera: () => THREE.Camera; controls: () => { target: THREE.Vector3 } }, member: Node) {
+  const camera = g.camera(), group = (member as Sprite).__threeObj?.parent;
+  camera.updateMatrixWorld();
+  group?.updateMatrixWorld();
+  const reach = camera.position.distanceTo(g.controls().target);
+  return {
+    reach,
+    // Zooming moves the pinned cards nearer or farther by the same proportion.
+    toMap: (p: Vec, k: number): Vec => {
+      const v = camera.localToWorld(new THREE.Vector3(p.x, p.y, p.z * k));
+      group?.worldToLocal(v);
+      return { x: v.x, y: v.y, z: v.z };
+    },
+    toSeen: (p: Vec): Vec => {
+      const v = new THREE.Vector3(p.x, p.y, p.z);
+      group?.localToWorld(v);
+      camera.worldToLocal(v);
+      return { x: v.x, y: v.y, z: v.z };
+    },
+  };
+}
+
 const at = (n: Node): Vec => ({ x: n.x ?? 0, y: n.y ?? 0, z: n.z ?? 0 });
 const add = (a: Vec, b: Vec): Vec => ({ x: a.x + b.x, y: a.y + b.y, z: a.z + b.z });
 const place = (n: Node, p: Vec) => { n.x = n.fx = p.x; n.y = n.fy = p.y; n.z = n.fz = p.z; };
 
 export function useGather({ fg, nodes, links, saga, on, selected, flat, width, height, spread, onDragSelect }: Options) {
   const homes = useRef(new Map<Node, Home>());
-  const cluster = useRef<{ id: string; strings: string; offsets: Map<Node, Vec> } | null>(null);
+  const cluster = useRef<{ id: string; strings: string; offsets: Map<Node, Vec>; pinned?: Pinned } | null>(null);
   const frame = useRef(0);
   const strings = JSON.stringify([on, saga]);
 
@@ -99,7 +127,8 @@ export function useGather({ fg, nodes, links, saga, on, selected, flat, width, h
 
     let right: Vec = { x: 1, y: 0, z: 0 };
     let up: Vec = { x: 0, y: flat ? -1 : 1, z: 0 };
-    let middle: Vec;
+    let middle: Vec = at(center);
+    let distance = 0;
     if (flat) {
       // 2D: use empty space just past the right edge of the map, and move the view there.
       const xs = [...homes.current.values()];
@@ -118,24 +147,14 @@ export function useGather({ fg, nodes, links, saga, on, selected, flat, width, h
       const axis = (x: number, y: number, z: number) => camera.position.clone().set(x, y, z).applyQuaternion(camera.quaternion);
       right = axis(1, 0, 0);
       up = axis(0, 1, 0);
-      const forward = axis(0, 0, -1);
       const tan = Math.tan((camera.fov * Math.PI) / 360);
-      const distance = Math.max(220, halfH / (tan * 0.85), (halfW * height) / (2 * tan * pxHalfW));
-      middle = at(center);
-      if (!dragged) {
-        // Zooming may have pulled the map together: convert the spot in front of the camera into map coordinates.
-        const point = camera.position.clone().add(forward.multiplyScalar(distance));
-        const group = (center as { __threeObj?: { parent?: { worldToLocal: (v: typeof point) => unknown; updateMatrixWorld: () => void } } }).__threeObj?.parent;
-        group?.updateMatrixWorld();
-        group?.worldToLocal(point);
-        middle = { x: point.x, y: point.y, z: point.z };
-      }
+      distance = Math.max(220, halfH / (tan * 0.85), (halfW * height) / (2 * tan * pxHalfW));
     }
 
     const offsets = new Map<Node, Vec>();
-    const s = flat ? 1 : spread.current;
+    const scale = flat ? 1 : spread.current;
     for (const { other, u: across, v: down } of slots) {
-      const u = across / s, v = down / s;
+      const u = across / scale, v = down / scale;
       const n = byId.get(other);
       if (n) offsets.set(n, { x: right.x * u + up.x * v, y: right.y * u + up.y * v, z: right.z * u + up.z * v });
     }
@@ -143,8 +162,19 @@ export function useGather({ fg, nodes, links, saga, on, selected, flat, width, h
 
     const targets = new Map<Node, () => Vec>();
     for (const [n, home] of homes.current) if (n !== center && !offsets.has(n)) targets.set(n, () => home);
-    for (const [n, offset] of offsets) targets.set(n, () => add(at(center), offset));
-    if (!dragged) targets.set(center, () => middle);
+    if (flat || dragged) {
+      for (const [n, offset] of offsets) targets.set(n, () => add(at(center), offset));
+      if (!dragged) targets.set(center, () => middle);
+    } else {
+      const seen = new Map<Node, Vec>([[center, { x: 0, y: 0, z: -distance }]]);
+      for (const { other, u, v } of slots) {
+        const n = byId.get(other);
+        if (n) seen.set(n, { x: u, y: v, z: -distance });
+      }
+      const pinned = { reach: lens(g, center).reach, seen };
+      cluster.current.pinned = pinned;
+      for (const [n, p] of seen) targets.set(n, () => { const l = lens(g, center); return l.toMap(p, l.reach / pinned.reach); });
+    }
     glide(targets);
   }, [fg, nodes, links, saga, selected, on, flat, width, height, spread, strings, glide]);
 
@@ -160,9 +190,24 @@ export function useGather({ fg, nodes, links, saga, on, selected, flat, width, h
     else if (cluster.current?.id !== selected || cluster.current.strings !== strings) gather(selected);
   }, [selected, strings, gather, release]);
 
+  // Keep the pinned cards in front of the camera as it spins, zooms or slides.
+  useEffect(() => {
+    const controls = flat ? null : fg.current?.controls();
+    if (!controls) return;
+    const follow = () => {
+      const pinned = cluster.current?.pinned;
+      if (!pinned) return;
+      const l = lens(fg.current, pinned.seen.keys().next().value!);
+      for (const [n, p] of pinned.seen) place(n, l.toMap(p, l.reach / pinned.reach));
+    };
+    controls.addEventListener('change', follow);
+    return () => controls.removeEventListener('change', follow);
+  }, [fg, nodes, flat]);
+
   // Dragging a title pulls its connections along behind it.
   const onDrag = useCallback((node: Node) => {
     const c = cluster.current;
+    if (c) c.pinned = undefined; // held by the mouse until the drag ends
     const member = c && [...c.offsets.keys()].includes(node);
     if (!c || (c.id !== node.id && !member)) gather(node.id, true);
     else if (c.id === node.id) for (const [n, offset] of c.offsets) place(n, add(at(node), offset));
@@ -178,7 +223,12 @@ export function useGather({ fg, nodes, links, saga, on, selected, flat, width, h
       const p = at(node), q = at(center);
       c.offsets.set(node, { x: p.x - q.x, y: p.y - q.y, z: p.z - q.z });
     }
-  }, [nodes, onDragSelect]);
+    if (flat) return;
+    // Pin the cards again where they were dropped.
+    const center = nodes.find((n) => n.id === c.id)!;
+    const l = lens(fg.current, center);
+    c.pinned = { reach: l.reach, seen: new Map([center, ...c.offsets.keys()].map((n) => [n, l.toSeen(at(n))])) };
+  }, [fg, flat, nodes, onDragSelect]);
 
   return { onDrag, onDragEnd };
 }
