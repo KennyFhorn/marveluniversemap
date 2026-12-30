@@ -1,0 +1,269 @@
+'use client';
+
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import ForceGraph2D from 'react-force-graph-2d';
+import ForceGraph3D from 'react-force-graph-3d';
+import * as THREE from 'three';
+import type { Graph, Kind, Link, Title } from '@/lib/types';
+import { CARD_H, CARD_W, drawCard } from './card';
+import { positions, type LayoutName, type Order } from './layout';
+import Panel from './Panel';
+
+export const STRINGS: Record<Kind, { label: string; color: string; curve: number }> = {
+  release: { label: 'Release order', color: '#38bdf8', curve: 0 },
+  story: { label: 'Story order', color: '#facc15', curve: 0.22 },
+  credits: { label: 'End-credit teases', color: '#ff3b3b', curve: 0.4 },
+  crossover: { label: 'Multiverse crossovers', color: '#a78bfa', curve: -0.25 },
+};
+
+type GraphNode = Title & { x?: number; y?: number; z?: number; fx?: number; fy?: number; fz?: number };
+type GraphLink = Omit<Link, 'source' | 'target'> & { source: string | GraphNode; target: string | GraphNode };
+const endId = (end: string | GraphNode) => (typeof end === 'string' ? end : end.id);
+
+function Toggle<T extends string>({ value, options, onChange }: { value: T; options: [T, string][]; onChange: (v: T) => void }) {
+  return (
+    <div className="flex overflow-hidden rounded-md border border-white/15">
+      {options.map(([key, label]) => (
+        <button key={key} onClick={() => onChange(key)} aria-pressed={value === key}
+          className={`flex-1 px-2 py-1 ${value === key ? 'bg-red-600 text-white' : 'text-slate-300 hover:bg-white/10'}`}>
+          {label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+export default function UniverseMap({ graph }: { graph: Graph }) {
+  const [dims, setDims] = useState<'3d' | '2d'>('3d');
+  const [layout, setLayout] = useState<LayoutName>('web');
+  const [order, setOrder] = useState<Order>('release');
+  const [on, setOn] = useState<Record<Kind, boolean>>({ release: true, story: true, credits: true, crossover: false });
+  const [selected, setSelected] = useState<string | null>(null);
+  const [spoilers, setSpoilers] = useState(false);
+  const [query, setQuery] = useState('');
+  const [menu, setMenu] = useState(() => window.innerWidth > 768);
+  const [size, setSize] = useState({ width: window.innerWidth, height: window.innerHeight });
+  const [images, setImages] = useState(0);
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const fg = useRef<any>(null);
+  const cards = useRef(new Map<string, { canvas: HTMLCanvasElement; image: HTMLImageElement | null; texture: THREE.CanvasTexture }>());
+
+  useEffect(() => {
+    const resize = () => setSize({ width: window.innerWidth, height: window.innerHeight });
+    window.addEventListener('resize', resize);
+    return () => window.removeEventListener('resize', resize);
+  }, []);
+
+  const badgeOf = useCallback((n: Title) => (order === 'story' ? n.storyOrder : n.releaseOrder), [order]);
+
+  const card = useCallback((n: Title) => {
+    let c = cards.current.get(n.id);
+    if (!c) {
+      const canvas = document.createElement('canvas');
+      drawCard(canvas, n, null, badgeOf(n));
+      const texture = new THREE.CanvasTexture(canvas);
+      texture.colorSpace = THREE.SRGBColorSpace;
+      c = { canvas, image: null, texture };
+      cards.current.set(n.id, c);
+      if (n.poster) {
+        const image = new Image();
+        image.crossOrigin = 'anonymous';
+        image.onload = () => { cards.current.get(n.id)!.image = image; setImages((v) => v + 1); };
+        image.src = n.poster;
+      }
+    }
+    return c;
+  }, [badgeOf]);
+
+  // Repaint cards when a poster arrives or the numbering changes.
+  useEffect(() => {
+    for (const n of graph.nodes) {
+      const c = cards.current.get(n.id);
+      if (!c) continue;
+      drawCard(c.canvas, n, c.image, badgeOf(n));
+      c.texture.needsUpdate = true;
+    }
+  }, [graph.nodes, badgeOf, images]);
+
+  // The graph libraries mutate what they are given, so hand them copies.
+  const data = useMemo(() => {
+    const fixed = positions(graph.nodes, layout, order);
+    return {
+      nodes: graph.nodes.map((n): GraphNode => {
+        const p = fixed.get(n.id);
+        if (!p) return { ...n };
+        const flat = dims === '2d';
+        // In 2D the depth layers are spread side by side so they do not stack.
+        const x = flat && layout === 'layers' ? p.x - p.z * 3 : p.x;
+        const y = flat && layout === 'spiral' ? p.z : p.y;
+        return { ...n, fx: x, fy: flat ? -y : y, fz: p.z, x, y: flat ? -y : y, z: p.z };
+      }),
+      links: graph.links.map((l): GraphLink => ({ ...l })),
+    };
+  }, [graph, layout, order, dims]);
+
+  const near = useMemo(() => {
+    if (!selected) return null;
+    const ids = new Set([selected]);
+    for (const l of graph.links) {
+      if (!on[l.kind]) continue;
+      if (l.source === selected) ids.add(l.target);
+      if (l.target === selected) ids.add(l.source);
+    }
+    return ids;
+  }, [selected, graph.links, on]);
+
+  const touches = (l: GraphLink) => !selected || endId(l.source) === selected || endId(l.target) === selected;
+  const linkColor = (l: GraphLink) => (touches(l) ? STRINGS[l.kind].color : '#1e293b');
+  const linkWidth = (l: GraphLink) => (selected && touches(l) ? 2.5 : l.kind === 'credits' ? 1.4 : 0.7);
+
+  const focus = useCallback((id: string) => {
+    setSelected(id);
+    const node = data.nodes.find((n) => n.id === id);
+    const g = fg.current;
+    if (!node || !g || node.x === undefined || node.y === undefined) return;
+    if (dims === '3d') {
+      const z = node.z ?? 0;
+      const length = Math.hypot(node.x, node.y, z) || 1;
+      const k = 1 + 260 / length;
+      g.cameraPosition({ x: node.x * k, y: node.y * k, z: z * k }, { x: node.x, y: node.y, z }, 900);
+    } else {
+      g.centerAt(node.x, node.y, 700);
+      g.zoom(2.5, 700);
+    }
+  }, [data, dims]);
+
+  // Forces and starfield are set up once per 2D/3D engine instance.
+  useEffect(() => {
+    const g = fg.current;
+    if (!g) return;
+    g.d3Force('charge').strength(-260);
+    g.d3Force('link').distance(70);
+    if (dims !== '3d') return;
+    const points = new Float32Array(6000);
+    for (let i = 0; i < points.length; i++) points[i] = (Math.random() - 0.5) * 6000;
+    const geometry = new THREE.BufferGeometry();
+    geometry.setAttribute('position', new THREE.BufferAttribute(points, 3));
+    const stars = new THREE.Points(geometry, new THREE.PointsMaterial({ color: 0xffffff, size: 2.2, transparent: true, opacity: 0.75 }));
+    g.scene().add(stars);
+    return () => { g.scene().remove(stars); geometry.dispose(); };
+  }, [dims]);
+
+  const fitted = useRef('');
+  const fit = () => {
+    const key = `${dims}-${layout}-${order}`;
+    if (fitted.current === key) return;
+    fitted.current = key;
+    fg.current?.zoomToFit(800, 40);
+  };
+
+  const results = query.trim()
+    ? graph.nodes.filter((n) => n.title.toLowerCase().includes(query.trim().toLowerCase())).slice(0, 8)
+    : [];
+  const current = graph.nodes.find((n) => n.id === selected);
+
+  const common = {
+    ref: fg,
+    width: size.width,
+    height: size.height,
+    graphData: data,
+    backgroundColor: 'rgba(0,0,0,0)',
+    nodeLabel: (n: GraphNode) => `${n.title} (${n.released.slice(0, 4)})`,
+    linkVisibility: (l: GraphLink) => on[l.kind],
+    linkColor,
+    linkCurvature: (l: GraphLink) => STRINGS[l.kind].curve,
+    linkDirectionalArrowLength: (l: GraphLink) => (l.kind === 'crossover' ? 0 : 5),
+    linkDirectionalArrowRelPos: 0.75,
+    linkDirectionalParticles: (l: GraphLink) => (l.kind === 'credits' && touches(l) ? 2 : 0),
+    linkDirectionalParticleWidth: 2.4,
+    onNodeClick: (n: GraphNode) => focus(n.id),
+    onBackgroundClick: () => setSelected(null),
+    onEngineStop: fit,
+    cooldownTicks: 140,
+  };
+
+  return (
+    <main className="stars relative h-dvh w-screen overflow-hidden text-sm">
+      {dims === '3d' ? (
+        <ForceGraph3D
+          key="3d"
+          {...common}
+          rendererConfig={{ alpha: true, antialias: true }}
+          showNavInfo={false}
+          linkWidth={linkWidth}
+          linkOpacity={0.55}
+          nodeThreeObject={(n: GraphNode) => {
+            const material = new THREE.SpriteMaterial({ map: card(n).texture, transparent: true });
+            material.opacity = near && !near.has(n.id) ? 0.18 : 1;
+            const sprite = new THREE.Sprite(material);
+            sprite.scale.set(30, (30 * CARD_H) / CARD_W, 1);
+            return sprite;
+          }}
+        />
+      ) : (
+        <ForceGraph2D
+          key="2d"
+          {...common}
+          linkWidth={linkWidth}
+          autoPauseRedraw={false}
+          nodeCanvasObject={(n: GraphNode, ctx: CanvasRenderingContext2D) => {
+            ctx.globalAlpha = near && !near.has(n.id) ? 0.18 : 1;
+            ctx.drawImage(card(n).canvas, n.x! - 15, n.y! - 25, 30, (30 * CARD_H) / CARD_W);
+            ctx.globalAlpha = 1;
+          }}
+          nodePointerAreaPaint={(n: GraphNode, color: string, ctx: CanvasRenderingContext2D) => {
+            ctx.fillStyle = color;
+            ctx.fillRect(n.x! - 15, n.y! - 25, 30, 50);
+          }}
+        />
+      )}
+
+      <header className="absolute left-3 top-3 flex max-h-[calc(100dvh-1.5rem)] w-64 flex-col gap-2 overflow-y-auto rounded-xl border border-white/10 bg-slate-950/80 p-3 backdrop-blur">
+        <div className="flex items-center justify-between gap-2">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/marvel-logo.svg" alt="Marvel" className="h-7 w-auto" />
+          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-300">Universe map</span>
+          <button onClick={() => setMenu(!menu)} aria-label="Toggle controls" className="rounded px-2 text-lg hover:bg-white/10">
+            {menu ? '−' : '+'}
+          </button>
+        </div>
+        {menu && (
+          <>
+            <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Find a title…"
+              className="rounded-md border border-white/15 bg-slate-900 px-2 py-1 outline-none focus:border-red-500" />
+            {results.map((n) => (
+              <button key={n.id} onClick={() => { focus(n.id); setQuery(''); }} className="truncate rounded px-2 text-left hover:bg-white/10">
+                {n.title} <span className="text-slate-500">{n.released.slice(0, 4)}</span>
+              </button>
+            ))}
+            <Toggle value={dims} onChange={setDims} options={[['3d', '3D'], ['2d', '2D']]} />
+            <Toggle value={layout} onChange={setLayout} options={[['web', 'Web'], ['spiral', 'Spiral'], ['layers', 'Layers']]} />
+            <p className="text-xs text-slate-400">Number and arrange by</p>
+            <Toggle value={order} onChange={setOrder} options={[['release', 'Release'], ['story', 'Story']]} />
+            <p className="text-xs text-slate-400">Strings</p>
+            {(Object.keys(STRINGS) as Kind[]).map((kind) => (
+              <label key={kind} className="flex cursor-pointer items-center gap-2">
+                <input type="checkbox" checked={on[kind]} onChange={() => setOn({ ...on, [kind]: !on[kind] })} className="accent-red-600" />
+                <span className="h-1 w-6 rounded" style={{ background: STRINGS[kind].color }} />
+                {STRINGS[kind].label}
+              </label>
+            ))}
+            <label className="flex cursor-pointer items-center gap-2 border-t border-white/10 pt-2">
+              <input type="checkbox" checked={spoilers} onChange={() => setSpoilers(!spoilers)} className="accent-red-600" />
+              Show all spoilers
+            </label>
+            <button onClick={() => { setSelected(null); fg.current?.zoomToFit(800, 40); }} className="rounded-md border border-white/15 py-1 hover:bg-white/10">
+              Show whole map
+            </button>
+            <p className="text-xs leading-snug text-slate-500">
+              Borders: red film · blue series · purple special · grey other studios. Unofficial fan project, not affiliated with Marvel or Disney.
+              Posters and marks belong to their owners; thumbnails load from Wikipedia.
+            </p>
+          </>
+        )}
+      </header>
+
+      {current && <Panel key={current.id} title={current} graph={graph} spoilers={spoilers} onPick={focus} onClose={() => setSelected(null)} />}
+    </main>
+  );
+}

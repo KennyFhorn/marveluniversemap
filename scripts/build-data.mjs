@@ -1,0 +1,60 @@
+// Builds data/graph.json from data/titles.mjs, adding IMDb IDs (Wikidata) and poster thumbnails (Wikipedia).
+import fs from 'node:fs';
+import { titles, storyOrder, credits, crossovers } from '../data/titles.mjs';
+
+const UA = { headers: { 'User-Agent': 'marveluniversemap-fan-project/0.1' } };
+const get = async (url) => {
+  const res = await fetch(url, UA);
+  if (!res.ok) throw new Error(`${res.status} ${url}`);
+  return res.json();
+};
+
+const pages = new Map();
+for (let i = 0; i < titles.length; i += 40) {
+  const batch = titles.slice(i, i + 40).map((t) => t.wiki);
+  const d = await get('https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1' +
+    '&prop=pageprops|pageimages&piprop=thumbnail&pithumbsize=250&pilicense=any&pilimit=50&titles=' + encodeURIComponent(batch.join('|')));
+  const resolved = new Map(batch.map((t) => [t, t]));
+  for (const r of [...(d.query.normalized ?? []), ...(d.query.redirects ?? [])])
+    for (const [k, v] of resolved) if (v === r.from) resolved.set(k, r.to);
+  for (const [k, v] of resolved) pages.set(k, d.query.pages.find((p) => p.title === v));
+}
+
+const qids = [...new Set([...pages.values()].map((p) => p?.pageprops?.wikibase_item).filter(Boolean))];
+const imdbByQid = new Map();
+for (let i = 0; i < qids.length; i += 45) {
+  const d = await get('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=' + qids.slice(i, i + 45).join('|'));
+  for (const [q, e] of Object.entries(d.entities)) imdbByQid.set(q, e.claims?.P345?.[0]?.mainsnak.datavalue?.value);
+}
+
+const byDate = [...titles].sort((a, b) => a.released.localeCompare(b.released));
+const story = storyOrder.map((s) => ({ id: s.replace('*', ''), estimated: s.endsWith('*') }));
+const ids = new Set(titles.map((t) => t.id));
+for (const id of [...story.map((s) => s.id), ...[...credits, ...crossovers].flatMap((l) => [l.from, l.to])])
+  if (id && !ids.has(id)) throw new Error(`Unknown title id: ${id}`);
+
+const nodes = byDate.map((t, i) => {
+  const page = pages.get(t.wiki);
+  const at = story.findIndex((s) => s.id === t.id);
+  return {
+    id: t.id, title: t.title, type: t.type, universe: t.universe, released: t.released,
+    releaseOrder: i + 1,
+    storyOrder: at < 0 ? null : at + 1,
+    storyEstimated: at >= 0 && story[at].estimated,
+    imdb: t.imdb || imdbByQid.get(page?.pageprops?.wikibase_item) || null,
+    wiki: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(t.wiki.replaceAll(' ', '_')),
+    poster: page?.thumbnail?.source ?? null,
+  };
+});
+
+const links = [];
+byDate.slice(1).forEach((t, i) => links.push({ source: byDate[i].id, target: t.id, kind: 'release' }));
+story.slice(1).forEach((s, i) => links.push({ source: story[i].id, target: s.id, kind: 'story' }));
+for (const c of credits) if (c.to) links.push({ source: c.from, target: c.to, kind: 'credits', slot: c.slot, text: c.text, theory: c.theory, oneSource: c.oneSource });
+for (const c of crossovers) links.push({ source: c.from, target: c.to, kind: 'crossover', text: c.text });
+const loose = credits.filter((c) => !c.to).map(({ from, slot, text }) => ({ from, slot, text }));
+
+fs.writeFileSync(new URL('../data/graph.json', import.meta.url), JSON.stringify({ nodes, links, loose }, null, 1));
+console.log(`${nodes.length} titles, ${links.length} links, ${loose.length} loose threads`);
+console.log('no IMDb id:', nodes.filter((n) => !n.imdb).map((n) => n.id).join(' ') || 'none');
+console.log('no poster:', nodes.filter((n) => !n.poster).map((n) => n.id).join(' ') || 'none');

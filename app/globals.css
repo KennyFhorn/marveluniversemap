@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+html, body { height: 100%; overflow: hidden; }
+
+/* Static starfield behind the graph (the 3D view adds its own moving stars). */
+.stars {
+  background-color: #03040c;
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+    radial-gradient(1px 1px at 90px 140px, #bfd4ff, transparent),
+    radial-gradient(1.5px 1.5px at 160px 60px, #fff8, transparent),
+    radial-gradient(1px 1px at 230px 210px, #ffd9b0, transparent),
+    radial-gradient(ellipse at 70% 20%, #2a0b3a66, transparent 55%),
+    radial-gradient(ellipse at 20% 80%, #3a0b1466, transparent 55%);
+  background-size: 190px 190px, 260px 260px, 340px 340px, 420px 420px, 100% 100%, 100% 100%;
+}

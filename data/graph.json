@@ -1,0 +1,2298 @@
+{
+ "nodes": [
+  {
+   "id": "blade",
+   "title": "Blade",
+   "type": "film",
+   "universe": "legacy",
+   "released": "1998-08-21",
+   "releaseOrder": 1,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0120611",
+   "wiki": "https://en.wikipedia.org/wiki/Blade_(1998_film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/19/Blade_movie.jpg/250px-Blade_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "x-men",
+   "title": "X-Men",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2000-07-14",
+   "releaseOrder": 2,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0120903",
+   "wiki": "https://en.wikipedia.org/wiki/X-Men_(film)",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/8/81/X-MenfilmPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "spider-man",
+   "title": "Spider-Man",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2002-05-03",
+   "releaseOrder": 3,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0145487",
+   "wiki": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/6c/Spider-Man_%282002_film%29_poster.jpg/250px-Spider-Man_%282002_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "daredevil",
+   "title": "Daredevil",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2003-02-14",
+   "releaseOrder": 4,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0287978",
+   "wiki": "https://en.wikipedia.org/wiki/Daredevil_(film)",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/0/04/Daredevil_poster.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "x2",
+   "title": "X2: X-Men United",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2003-05-02",
+   "releaseOrder": 5,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0290334",
+   "wiki": "https://en.wikipedia.org/wiki/X2_(film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3e/X2_poster.jpg/250px-X2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "hulk",
+   "title": "Hulk",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2003-06-20",
+   "releaseOrder": 6,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0286716",
+   "wiki": "https://en.wikipedia.org/wiki/Hulk_(film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/59/Hulk_movie.jpg/250px-Hulk_movie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "spider-man-2",
+   "title": "Spider-Man 2",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2004-06-30",
+   "releaseOrder": 7,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0316654",
+   "wiki": "https://en.wikipedia.org/wiki/Spider-Man_2",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4e/Spider-Man_2_USA_poster.jpg/250px-Spider-Man_2_USA_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "fantastic-four-2005",
+   "title": "Fantastic Four (2005)",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2005-07-08",
+   "releaseOrder": 8,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0120667",
+   "wiki": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/Fantastic_Four_poster.jpg/250px-Fantastic_Four_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "x-men-3",
+   "title": "X-Men: The Last Stand",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2006-05-26",
+   "releaseOrder": 9,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0376994",
+   "wiki": "https://en.wikipedia.org/wiki/X-Men%3A_The_Last_Stand",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/13/X-Men_The_Last_Stand_2006_theatrical_poster.jpg/250px-X-Men_The_Last_Stand_2006_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "spider-man-3",
+   "title": "Spider-Man 3",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2007-05-04",
+   "releaseOrder": 10,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0413300",
+   "wiki": "https://en.wikipedia.org/wiki/Spider-Man_3",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7a/Spider-Man_3%2C_International_Poster.jpg/250px-Spider-Man_3%2C_International_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "iron-man",
+   "title": "Iron Man",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2008-05-02",
+   "releaseOrder": 11,
+   "storyOrder": 4,
+   "storyEstimated": false,
+   "imdb": "tt0371746",
+   "wiki": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Iron_Man_%282008_film%29_poster.jpg/250px-Iron_Man_%282008_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "incredible-hulk",
+   "title": "The Incredible Hulk",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2008-06-13",
+   "releaseOrder": 12,
+   "storyOrder": 6,
+   "storyEstimated": false,
+   "imdb": "tt0800080",
+   "wiki": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f0/The_Incredible_Hulk_%28film%29_poster.jpg/250px-The_Incredible_Hulk_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "iron-man-2",
+   "title": "Iron Man 2",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2010-05-07",
+   "releaseOrder": 13,
+   "storyOrder": 5,
+   "storyEstimated": false,
+   "imdb": "tt1228705",
+   "wiki": "https://en.wikipedia.org/wiki/Iron_Man_2",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ed/Iron_Man_2_poster.jpg/250px-Iron_Man_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "thor",
+   "title": "Thor",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2011-05-06",
+   "releaseOrder": 14,
+   "storyOrder": 7,
+   "storyEstimated": false,
+   "imdb": "tt0800369",
+   "wiki": "https://en.wikipedia.org/wiki/Thor_(film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/95/Thor_%28film%29_poster.jpg/250px-Thor_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "captain-america",
+   "title": "Captain America: The First Avenger",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2011-07-22",
+   "releaseOrder": 15,
+   "storyOrder": 2,
+   "storyEstimated": false,
+   "imdb": "tt0458339",
+   "wiki": "https://en.wikipedia.org/wiki/Captain_America%3A_The_First_Avenger",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/37/Captain_America_The_First_Avenger_poster.jpg/250px-Captain_America_The_First_Avenger_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "avengers",
+   "title": "The Avengers",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2012-05-04",
+   "releaseOrder": 16,
+   "storyOrder": 8,
+   "storyEstimated": false,
+   "imdb": "tt0848228",
+   "wiki": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8a/The_Avengers_%282012_film%29_poster.jpg/250px-The_Avengers_%282012_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "amazing-spider-man",
+   "title": "The Amazing Spider-Man",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2012-07-03",
+   "releaseOrder": 17,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt0948470",
+   "wiki": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e0/The_Amazing_Spider-Man_%28film%29_poster.jpg/250px-The_Amazing_Spider-Man_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "iron-man-3",
+   "title": "Iron Man 3",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2013-05-03",
+   "releaseOrder": 18,
+   "storyOrder": 10,
+   "storyEstimated": false,
+   "imdb": "tt1300854",
+   "wiki": "https://en.wikipedia.org/wiki/Iron_Man_3",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/19/Iron_Man_3_poster.jpg/250px-Iron_Man_3_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "dark-world",
+   "title": "Thor: The Dark World",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2013-11-08",
+   "releaseOrder": 19,
+   "storyOrder": 9,
+   "storyEstimated": false,
+   "imdb": "tt1981115",
+   "wiki": "https://en.wikipedia.org/wiki/Thor%3A_The_Dark_World",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7f/Thor_The_Dark_World_poster.jpg/250px-Thor_The_Dark_World_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "winter-soldier",
+   "title": "Captain America: The Winter Soldier",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2014-04-04",
+   "releaseOrder": 20,
+   "storyOrder": 11,
+   "storyEstimated": false,
+   "imdb": "tt1843866",
+   "wiki": "https://en.wikipedia.org/wiki/Captain_America%3A_The_Winter_Soldier",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9e/Captain_America_The_Winter_Soldier_poster.jpg/250px-Captain_America_The_Winter_Soldier_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "amazing-spider-man-2",
+   "title": "The Amazing Spider-Man 2",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2014-05-02",
+   "releaseOrder": 21,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt1872181",
+   "wiki": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/24/The_Amazing_Spider-Man_2_poster.jpg/250px-The_Amazing_Spider-Man_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "guardians",
+   "title": "Guardians of the Galaxy",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2014-08-01",
+   "releaseOrder": 22,
+   "storyOrder": 12,
+   "storyEstimated": false,
+   "imdb": "tt2015381",
+   "wiki": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/33/Guardians_of_the_Galaxy_%28film%29_poster.jpg/250px-Guardians_of_the_Galaxy_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "age-of-ultron",
+   "title": "Avengers: Age of Ultron",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2015-05-01",
+   "releaseOrder": 23,
+   "storyOrder": 14,
+   "storyEstimated": false,
+   "imdb": "tt2395427",
+   "wiki": "https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/Avengers_Age_of_Ultron_poster.jpg/250px-Avengers_Age_of_Ultron_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "ant-man",
+   "title": "Ant-Man",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2015-07-17",
+   "releaseOrder": 24,
+   "storyOrder": 15,
+   "storyEstimated": false,
+   "imdb": "tt0478970",
+   "wiki": "https://en.wikipedia.org/wiki/Ant-Man_(film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/Ant-Man_%28film%29_poster.jpg/250px-Ant-Man_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "deadpool",
+   "title": "Deadpool",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2016-02-12",
+   "releaseOrder": 25,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt1431045",
+   "wiki": "https://en.wikipedia.org/wiki/Deadpool_(film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/23/Deadpool_%282016_poster%29.png/250px-Deadpool_%282016_poster%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "civil-war",
+   "title": "Captain America: Civil War",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2016-05-06",
+   "releaseOrder": 26,
+   "storyOrder": 16,
+   "storyEstimated": false,
+   "imdb": "tt3498820",
+   "wiki": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/53/Captain_America_Civil_War_poster.jpg/250px-Captain_America_Civil_War_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "doctor-strange",
+   "title": "Doctor Strange",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2016-11-04",
+   "releaseOrder": 27,
+   "storyOrder": 20,
+   "storyEstimated": false,
+   "imdb": "tt1211837",
+   "wiki": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a1/Doctor_Strange_%282016_film%29_poster.jpg/250px-Doctor_Strange_%282016_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "logan",
+   "title": "Logan",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2017-03-03",
+   "releaseOrder": 28,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt3315342",
+   "wiki": "https://en.wikipedia.org/wiki/Logan_(film)",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/3/37/Logan_2017_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "guardians-2",
+   "title": "Guardians of the Galaxy Vol. 2",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2017-05-05",
+   "releaseOrder": 29,
+   "storyOrder": 13,
+   "storyEstimated": false,
+   "imdb": "tt3896198",
+   "wiki": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._2",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/32/Guardians_of_the_Galaxy_Vol._2_poster.jpg/250px-Guardians_of_the_Galaxy_Vol._2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "homecoming",
+   "title": "Spider-Man: Homecoming",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2017-07-07",
+   "releaseOrder": 30,
+   "storyOrder": 19,
+   "storyEstimated": false,
+   "imdb": "tt2250912",
+   "wiki": "https://en.wikipedia.org/wiki/Spider-Man%3A_Homecoming",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f9/Spider-Man_Homecoming_poster.jpg/250px-Spider-Man_Homecoming_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "ragnarok",
+   "title": "Thor: Ragnarok",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2017-11-03",
+   "releaseOrder": 31,
+   "storyOrder": 21,
+   "storyEstimated": false,
+   "imdb": "tt3501632",
+   "wiki": "https://en.wikipedia.org/wiki/Thor%3A_Ragnarok",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/7/7d/Thor_Ragnarok_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "black-panther",
+   "title": "Black Panther",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2018-02-16",
+   "releaseOrder": 32,
+   "storyOrder": 18,
+   "storyEstimated": false,
+   "imdb": "tt1825683",
+   "wiki": "https://en.wikipedia.org/wiki/Black_Panther_(film)",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/d/d6/Black_Panther_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "infinity-war",
+   "title": "Avengers: Infinity War",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2018-04-27",
+   "releaseOrder": 33,
+   "storyOrder": 23,
+   "storyEstimated": false,
+   "imdb": "tt4154756",
+   "wiki": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/4/4d/Avengers_Infinity_War_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "deadpool-2",
+   "title": "Deadpool 2",
+   "type": "film",
+   "universe": "legacy",
+   "released": "2018-05-18",
+   "releaseOrder": 34,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt5463162",
+   "wiki": "https://en.wikipedia.org/wiki/Deadpool_2",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/c/cf/Deadpool_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "ant-man-wasp",
+   "title": "Ant-Man and the Wasp",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2018-07-06",
+   "releaseOrder": 35,
+   "storyOrder": 22,
+   "storyEstimated": false,
+   "imdb": "tt5095030",
+   "wiki": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/2/2c/Ant-Man_and_the_Wasp_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "captain-marvel",
+   "title": "Captain Marvel",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2019-03-08",
+   "releaseOrder": 36,
+   "storyOrder": 3,
+   "storyEstimated": false,
+   "imdb": "tt4154664",
+   "wiki": "https://en.wikipedia.org/wiki/Captain_Marvel_(film)",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/4/4e/Captain_Marvel_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "endgame",
+   "title": "Avengers: Endgame",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2019-04-26",
+   "releaseOrder": 37,
+   "storyOrder": 24,
+   "storyEstimated": false,
+   "imdb": "tt4154796",
+   "wiki": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "far-from-home",
+   "title": "Spider-Man: Far From Home",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2019-07-02",
+   "releaseOrder": 38,
+   "storyOrder": 34,
+   "storyEstimated": false,
+   "imdb": "tt6320628",
+   "wiki": "https://en.wikipedia.org/wiki/Spider-Man%3A_Far_From_Home",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/b/bd/Spider-Man_Far_From_Home_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "wandavision",
+   "title": "WandaVision",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2021-01-15",
+   "releaseOrder": 39,
+   "storyOrder": 31,
+   "storyEstimated": false,
+   "imdb": "tt9140560",
+   "wiki": "https://en.wikipedia.org/wiki/WandaVision",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/20/WandaVision_logo.png/250px-WandaVision_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "falcon-winter-soldier",
+   "title": "The Falcon and the Winter Soldier",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2021-03-19",
+   "releaseOrder": 40,
+   "storyOrder": 33,
+   "storyEstimated": false,
+   "imdb": "tt9208876",
+   "wiki": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/The_Falcon_and_the_Winter_Soldier_logo.png/250px-The_Falcon_and_the_Winter_Soldier_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "loki",
+   "title": "Loki (Season 1)",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2021-06-09",
+   "releaseOrder": 41,
+   "storyOrder": 25,
+   "storyEstimated": false,
+   "imdb": "tt9140554",
+   "wiki": "https://en.wikipedia.org/wiki/Loki_season_1",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c9/Loki_season_1_poster.jpeg/250px-Loki_season_1_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "black-widow",
+   "title": "Black Widow",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2021-07-09",
+   "releaseOrder": 42,
+   "storyOrder": 17,
+   "storyEstimated": false,
+   "imdb": "tt3480822",
+   "wiki": "https://en.wikipedia.org/wiki/Black_Widow_(2021_film)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e9/Black_Widow_%282021_film%29_poster.jpg/250px-Black_Widow_%282021_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "what-if",
+   "title": "What If...? (Season 1)",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2021-08-11",
+   "releaseOrder": 43,
+   "storyOrder": 27,
+   "storyEstimated": false,
+   "imdb": "tt10168312",
+   "wiki": "https://en.wikipedia.org/wiki/What_If...%3F_season_1",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/91/What_If...%3F_season_1_poster.jpeg/250px-What_If...%3F_season_1_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "shang-chi",
+   "title": "Shang-Chi and the Legend of the Ten Rings",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2021-09-03",
+   "releaseOrder": 44,
+   "storyOrder": 32,
+   "storyEstimated": false,
+   "imdb": "tt9376612",
+   "wiki": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/74/Shang-Chi_and_the_Legend_of_the_Ten_Rings_poster.jpeg/250px-Shang-Chi_and_the_Legend_of_the_Ten_Rings_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "eternals",
+   "title": "Eternals",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2021-11-05",
+   "releaseOrder": 45,
+   "storyOrder": 35,
+   "storyEstimated": false,
+   "imdb": "tt9032400",
+   "wiki": "https://en.wikipedia.org/wiki/Eternals_(film)",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/9/9b/Eternals_%28film%29_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "hawkeye",
+   "title": "Hawkeye",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2021-11-24",
+   "releaseOrder": 46,
+   "storyOrder": 38,
+   "storyEstimated": false,
+   "imdb": "tt10160804",
+   "wiki": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7a/Hawkeye_%28miniseries%29_logo.png/250px-Hawkeye_%28miniseries%29_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "no-way-home",
+   "title": "Spider-Man: No Way Home",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2021-12-17",
+   "releaseOrder": 47,
+   "storyOrder": 36,
+   "storyEstimated": false,
+   "imdb": "tt10872600",
+   "wiki": "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/00/Spider-Man_No_Way_Home_poster.jpg/250px-Spider-Man_No_Way_Home_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "moon-knight",
+   "title": "Moon Knight",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2022-03-30",
+   "releaseOrder": 48,
+   "storyOrder": 39,
+   "storyEstimated": false,
+   "imdb": "tt10234724",
+   "wiki": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a8/Moon_Knight_%28miniseries%29_logo.jpg/250px-Moon_Knight_%28miniseries%29_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "multiverse-of-madness",
+   "title": "Doctor Strange in the Multiverse of Madness",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2022-05-06",
+   "releaseOrder": 49,
+   "storyOrder": 37,
+   "storyEstimated": false,
+   "imdb": "tt9419884",
+   "wiki": "https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/17/Doctor_Strange_in_the_Multiverse_of_Madness_poster.jpg/250px-Doctor_Strange_in_the_Multiverse_of_Madness_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "ms-marvel",
+   "title": "Ms. Marvel",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2022-06-08",
+   "releaseOrder": 50,
+   "storyOrder": 43,
+   "storyEstimated": false,
+   "imdb": "tt10857164",
+   "wiki": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ac/Ms._Marvel_%28miniseries%29_logo.jpg/250px-Ms._Marvel_%28miniseries%29_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "love-and-thunder",
+   "title": "Thor: Love and Thunder",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2022-07-08",
+   "releaseOrder": 51,
+   "storyOrder": 44,
+   "storyEstimated": false,
+   "imdb": "tt10648342",
+   "wiki": "https://en.wikipedia.org/wiki/Thor%3A_Love_and_Thunder",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/88/Thor_Love_and_Thunder_poster.jpeg/250px-Thor_Love_and_Thunder_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "she-hulk",
+   "title": "She-Hulk: Attorney at Law",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2022-08-18",
+   "releaseOrder": 52,
+   "storyOrder": 42,
+   "storyEstimated": false,
+   "imdb": "tt10857160",
+   "wiki": "https://en.wikipedia.org/wiki/She-Hulk%3A_Attorney_at_Law",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/32/She-Hulk_Attorney_at_Law_logo.jpg/250px-She-Hulk_Attorney_at_Law_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "werewolf-by-night",
+   "title": "Werewolf by Night",
+   "type": "special",
+   "universe": "mcu",
+   "released": "2022-10-07",
+   "releaseOrder": 53,
+   "storyOrder": 46,
+   "storyEstimated": false,
+   "imdb": "tt15318872",
+   "wiki": "https://en.wikipedia.org/wiki/Werewolf_by_Night_(TV_special)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/06/Werewolf_by_Night_%28TV_special%29_poster.jpg/250px-Werewolf_by_Night_%28TV_special%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "wakanda-forever",
+   "title": "Black Panther: Wakanda Forever",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2022-11-11",
+   "releaseOrder": 54,
+   "storyOrder": 40,
+   "storyEstimated": false,
+   "imdb": "tt9114286",
+   "wiki": "https://en.wikipedia.org/wiki/Black_Panther%3A_Wakanda_Forever",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/Black_Panther_Wakanda_Forever_poster.jpg/250px-Black_Panther_Wakanda_Forever_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "holiday-special",
+   "title": "The Guardians of the Galaxy Holiday Special",
+   "type": "special",
+   "universe": "mcu",
+   "released": "2022-11-25",
+   "releaseOrder": 55,
+   "storyOrder": 47,
+   "storyEstimated": false,
+   "imdb": "tt13623136",
+   "wiki": "https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e3/The_Guardians_of_the_Galaxy_Holiday_Special_poster.jpg/250px-The_Guardians_of_the_Galaxy_Holiday_Special_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "quantumania",
+   "title": "Ant-Man and the Wasp: Quantumania",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2023-02-17",
+   "releaseOrder": 56,
+   "storyOrder": 48,
+   "storyEstimated": false,
+   "imdb": "tt10954600",
+   "wiki": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp%3A_Quantumania",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/30/Ant-Man_and_the_Wasp_Quantumania_poster.jpg/250px-Ant-Man_and_the_Wasp_Quantumania_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "guardians-3",
+   "title": "Guardians of the Galaxy Vol. 3",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2023-05-05",
+   "releaseOrder": 57,
+   "storyOrder": 49,
+   "storyEstimated": false,
+   "imdb": "tt6791350",
+   "wiki": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_Vol._3",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/74/Guardians_of_the_Galaxy_Vol._3_poster.jpg/250px-Guardians_of_the_Galaxy_Vol._3_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "secret-invasion",
+   "title": "Secret Invasion",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2023-06-21",
+   "releaseOrder": 58,
+   "storyOrder": 50,
+   "storyEstimated": false,
+   "imdb": "tt13157618",
+   "wiki": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/91/Secret_Invasion_%28miniseries%29_logo.jpg/250px-Secret_Invasion_%28miniseries%29_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "loki-2",
+   "title": "Loki (Season 2)",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2023-10-05",
+   "releaseOrder": 59,
+   "storyOrder": 26,
+   "storyEstimated": true,
+   "imdb": "tt9140554",
+   "wiki": "https://en.wikipedia.org/wiki/Loki_season_2",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4b/Loki_season_2_poster.jpg/250px-Loki_season_2_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "marvels",
+   "title": "The Marvels",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2023-11-10",
+   "releaseOrder": 60,
+   "storyOrder": 51,
+   "storyEstimated": false,
+   "imdb": "tt10676048",
+   "wiki": "https://en.wikipedia.org/wiki/The_Marvels",
+   "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/The_Marvels_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "id": "what-if-2",
+   "title": "What If...? (Season 2)",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2023-12-22",
+   "releaseOrder": 61,
+   "storyOrder": 28,
+   "storyEstimated": true,
+   "imdb": "tt10168312",
+   "wiki": "https://en.wikipedia.org/wiki/What_If...%3F_season_2",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b4/What_If...%3F_season_2_poster.jpeg/250px-What_If...%3F_season_2_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "echo",
+   "title": "Echo",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2024-01-09",
+   "releaseOrder": 62,
+   "storyOrder": 41,
+   "storyEstimated": false,
+   "imdb": "tt13966962",
+   "wiki": "https://en.wikipedia.org/wiki/Echo_(miniseries)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/99/Echo_%28miniseries%29_logo.jpg/250px-Echo_%28miniseries%29_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "deadpool-wolverine",
+   "title": "Deadpool & Wolverine",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2024-07-26",
+   "releaseOrder": 63,
+   "storyOrder": 52,
+   "storyEstimated": false,
+   "imdb": "tt6263850",
+   "wiki": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4c/Deadpool_%26_Wolverine_poster.jpg/250px-Deadpool_%26_Wolverine_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "agatha",
+   "title": "Agatha All Along",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2024-09-18",
+   "releaseOrder": 64,
+   "storyOrder": 53,
+   "storyEstimated": false,
+   "imdb": "tt15571732",
+   "wiki": "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/70/Agatha_All_Along_logo.jpg/250px-Agatha_All_Along_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "what-if-3",
+   "title": "What If...? (Season 3)",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2024-12-22",
+   "releaseOrder": 65,
+   "storyOrder": 29,
+   "storyEstimated": true,
+   "imdb": "tt10168312",
+   "wiki": "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/What_If...%3F_season_3_poster.jpeg/250px-What_If...%3F_season_3_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "friendly-neighborhood",
+   "title": "Your Friendly Neighborhood Spider-Man",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2025-01-29",
+   "releaseOrder": 66,
+   "storyOrder": null,
+   "storyEstimated": false,
+   "imdb": "tt16027074",
+   "wiki": "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a8/Your_Friendly_Neighborhood_Spider-Man_logo.png/250px-Your_Friendly_Neighborhood_Spider-Man_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "brave-new-world",
+   "title": "Captain America: Brave New World",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2025-02-14",
+   "releaseOrder": 67,
+   "storyOrder": 55,
+   "storyEstimated": false,
+   "imdb": "tt14513804",
+   "wiki": "https://en.wikipedia.org/wiki/Captain_America%3A_Brave_New_World",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/Captain_America_Brave_New_World_poster.jpg/250px-Captain_America_Brave_New_World_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "daredevil-born-again",
+   "title": "Daredevil: Born Again (Season 1)",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2025-03-04",
+   "releaseOrder": 68,
+   "storyOrder": 54,
+   "storyEstimated": false,
+   "imdb": "tt18923754",
+   "wiki": "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again_season_1",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7d/Daredevil_Born_Again_season_1_poster.jpg/250px-Daredevil_Born_Again_season_1_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "thunderbolts",
+   "title": "Thunderbolts*",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2025-05-02",
+   "releaseOrder": 69,
+   "storyOrder": 56,
+   "storyEstimated": false,
+   "imdb": "tt20969586",
+   "wiki": "https://en.wikipedia.org/wiki/Thunderbolts*",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/Thunderbolts%2A_poster.jpg/250px-Thunderbolts%2A_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "ironheart",
+   "title": "Ironheart",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2025-06-24",
+   "releaseOrder": 70,
+   "storyOrder": 45,
+   "storyEstimated": false,
+   "imdb": "tt13623126",
+   "wiki": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e9/Ironheart_%28miniseries%29_logo.png/250px-Ironheart_%28miniseries%29_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "fantastic-four",
+   "title": "The Fantastic Four: First Steps",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2025-07-25",
+   "releaseOrder": 71,
+   "storyOrder": 57,
+   "storyEstimated": false,
+   "imdb": "tt10676052",
+   "wiki": "https://en.wikipedia.org/wiki/The_Fantastic_Four%3A_First_Steps",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/13/The_Fantastic_Four_First_Steps_poster.jpg/250px-The_Fantastic_Four_First_Steps_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "eyes-of-wakanda",
+   "title": "Eyes of Wakanda",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2025-08-01",
+   "releaseOrder": 72,
+   "storyOrder": 1,
+   "storyEstimated": false,
+   "imdb": "tt13968252",
+   "wiki": "https://en.wikipedia.org/wiki/Eyes_of_Wakanda",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fd/Eyes_of_Wakanda_logo.jpg/250px-Eyes_of_Wakanda_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "marvel-zombies",
+   "title": "Marvel Zombies",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2025-09-24",
+   "releaseOrder": 73,
+   "storyOrder": 30,
+   "storyEstimated": false,
+   "imdb": "tt16027014",
+   "wiki": "https://en.wikipedia.org/wiki/Marvel_Zombies_(miniseries)",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1a/Marvel_Zombies_%28TV_series%29_logo.png/250px-Marvel_Zombies_%28TV_series%29_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "wonder-man",
+   "title": "Wonder Man",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2026-01-27",
+   "releaseOrder": 74,
+   "storyOrder": 58,
+   "storyEstimated": false,
+   "imdb": "tt21066182",
+   "wiki": "https://en.wikipedia.org/wiki/Wonder_Man_(miniseries)",
+   "poster": null
+  },
+  {
+   "id": "daredevil-born-again-2",
+   "title": "Daredevil: Born Again (Season 2)",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2026-03-24",
+   "releaseOrder": 75,
+   "storyOrder": 59,
+   "storyEstimated": true,
+   "imdb": "tt18923754",
+   "wiki": "https://en.wikipedia.org/wiki/Daredevil%3A_Born_Again_season_2",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/02/Daredevil_Born_Again_season_2_poster.jpeg/250px-Daredevil_Born_Again_season_2_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "punisher-last-kill",
+   "title": "The Punisher: One Last Kill",
+   "type": "special",
+   "universe": "mcu",
+   "released": "2026-05-12",
+   "releaseOrder": 76,
+   "storyOrder": 60,
+   "storyEstimated": false,
+   "imdb": "tt36042156",
+   "wiki": "https://en.wikipedia.org/wiki/The_Punisher%3A_One_Last_Kill",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a0/The_Punisher_One_Last_Kill_poster.jpg/250px-The_Punisher_One_Last_Kill_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "brand-new-day",
+   "title": "Spider-Man: Brand New Day",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2026-07-31",
+   "releaseOrder": 77,
+   "storyOrder": 61,
+   "storyEstimated": true,
+   "imdb": "tt22084616",
+   "wiki": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Spider-Man_Brand_New_Day_poster.jpg/250px-Spider-Man_Brand_New_Day_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "visionquest",
+   "title": "VisionQuest",
+   "type": "series",
+   "universe": "mcu",
+   "released": "2026-10-13",
+   "releaseOrder": 78,
+   "storyOrder": 62,
+   "storyEstimated": false,
+   "imdb": "tt23112594",
+   "wiki": "https://en.wikipedia.org/wiki/VisionQuest",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d5/VisionQuest_logo.jpg/250px-VisionQuest_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "doomsday",
+   "title": "Avengers: Doomsday",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2026-12-18",
+   "releaseOrder": 79,
+   "storyOrder": 63,
+   "storyEstimated": true,
+   "imdb": "tt21357150",
+   "wiki": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+   "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ee/Avengers_Doomsday_poster.jpg/250px-Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+   "id": "secret-wars",
+   "title": "Avengers: Secret Wars (upcoming)",
+   "type": "film",
+   "universe": "mcu",
+   "released": "2027-12-17",
+   "releaseOrder": 80,
+   "storyOrder": 64,
+   "storyEstimated": true,
+   "imdb": "tt21361444",
+   "wiki": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+   "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/250px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  }
+ ],
+ "links": [
+  {
+   "source": "blade",
+   "target": "x-men",
+   "kind": "release"
+  },
+  {
+   "source": "x-men",
+   "target": "spider-man",
+   "kind": "release"
+  },
+  {
+   "source": "spider-man",
+   "target": "daredevil",
+   "kind": "release"
+  },
+  {
+   "source": "daredevil",
+   "target": "x2",
+   "kind": "release"
+  },
+  {
+   "source": "x2",
+   "target": "hulk",
+   "kind": "release"
+  },
+  {
+   "source": "hulk",
+   "target": "spider-man-2",
+   "kind": "release"
+  },
+  {
+   "source": "spider-man-2",
+   "target": "fantastic-four-2005",
+   "kind": "release"
+  },
+  {
+   "source": "fantastic-four-2005",
+   "target": "x-men-3",
+   "kind": "release"
+  },
+  {
+   "source": "x-men-3",
+   "target": "spider-man-3",
+   "kind": "release"
+  },
+  {
+   "source": "spider-man-3",
+   "target": "iron-man",
+   "kind": "release"
+  },
+  {
+   "source": "iron-man",
+   "target": "incredible-hulk",
+   "kind": "release"
+  },
+  {
+   "source": "incredible-hulk",
+   "target": "iron-man-2",
+   "kind": "release"
+  },
+  {
+   "source": "iron-man-2",
+   "target": "thor",
+   "kind": "release"
+  },
+  {
+   "source": "thor",
+   "target": "captain-america",
+   "kind": "release"
+  },
+  {
+   "source": "captain-america",
+   "target": "avengers",
+   "kind": "release"
+  },
+  {
+   "source": "avengers",
+   "target": "amazing-spider-man",
+   "kind": "release"
+  },
+  {
+   "source": "amazing-spider-man",
+   "target": "iron-man-3",
+   "kind": "release"
+  },
+  {
+   "source": "iron-man-3",
+   "target": "dark-world",
+   "kind": "release"
+  },
+  {
+   "source": "dark-world",
+   "target": "winter-soldier",
+   "kind": "release"
+  },
+  {
+   "source": "winter-soldier",
+   "target": "amazing-spider-man-2",
+   "kind": "release"
+  },
+  {
+   "source": "amazing-spider-man-2",
+   "target": "guardians",
+   "kind": "release"
+  },
+  {
+   "source": "guardians",
+   "target": "age-of-ultron",
+   "kind": "release"
+  },
+  {
+   "source": "age-of-ultron",
+   "target": "ant-man",
+   "kind": "release"
+  },
+  {
+   "source": "ant-man",
+   "target": "deadpool",
+   "kind": "release"
+  },
+  {
+   "source": "deadpool",
+   "target": "civil-war",
+   "kind": "release"
+  },
+  {
+   "source": "civil-war",
+   "target": "doctor-strange",
+   "kind": "release"
+  },
+  {
+   "source": "doctor-strange",
+   "target": "logan",
+   "kind": "release"
+  },
+  {
+   "source": "logan",
+   "target": "guardians-2",
+   "kind": "release"
+  },
+  {
+   "source": "guardians-2",
+   "target": "homecoming",
+   "kind": "release"
+  },
+  {
+   "source": "homecoming",
+   "target": "ragnarok",
+   "kind": "release"
+  },
+  {
+   "source": "ragnarok",
+   "target": "black-panther",
+   "kind": "release"
+  },
+  {
+   "source": "black-panther",
+   "target": "infinity-war",
+   "kind": "release"
+  },
+  {
+   "source": "infinity-war",
+   "target": "deadpool-2",
+   "kind": "release"
+  },
+  {
+   "source": "deadpool-2",
+   "target": "ant-man-wasp",
+   "kind": "release"
+  },
+  {
+   "source": "ant-man-wasp",
+   "target": "captain-marvel",
+   "kind": "release"
+  },
+  {
+   "source": "captain-marvel",
+   "target": "endgame",
+   "kind": "release"
+  },
+  {
+   "source": "endgame",
+   "target": "far-from-home",
+   "kind": "release"
+  },
+  {
+   "source": "far-from-home",
+   "target": "wandavision",
+   "kind": "release"
+  },
+  {
+   "source": "wandavision",
+   "target": "falcon-winter-soldier",
+   "kind": "release"
+  },
+  {
+   "source": "falcon-winter-soldier",
+   "target": "loki",
+   "kind": "release"
+  },
+  {
+   "source": "loki",
+   "target": "black-widow",
+   "kind": "release"
+  },
+  {
+   "source": "black-widow",
+   "target": "what-if",
+   "kind": "release"
+  },
+  {
+   "source": "what-if",
+   "target": "shang-chi",
+   "kind": "release"
+  },
+  {
+   "source": "shang-chi",
+   "target": "eternals",
+   "kind": "release"
+  },
+  {
+   "source": "eternals",
+   "target": "hawkeye",
+   "kind": "release"
+  },
+  {
+   "source": "hawkeye",
+   "target": "no-way-home",
+   "kind": "release"
+  },
+  {
+   "source": "no-way-home",
+   "target": "moon-knight",
+   "kind": "release"
+  },
+  {
+   "source": "moon-knight",
+   "target": "multiverse-of-madness",
+   "kind": "release"
+  },
+  {
+   "source": "multiverse-of-madness",
+   "target": "ms-marvel",
+   "kind": "release"
+  },
+  {
+   "source": "ms-marvel",
+   "target": "love-and-thunder",
+   "kind": "release"
+  },
+  {
+   "source": "love-and-thunder",
+   "target": "she-hulk",
+   "kind": "release"
+  },
+  {
+   "source": "she-hulk",
+   "target": "werewolf-by-night",
+   "kind": "release"
+  },
+  {
+   "source": "werewolf-by-night",
+   "target": "wakanda-forever",
+   "kind": "release"
+  },
+  {
+   "source": "wakanda-forever",
+   "target": "holiday-special",
+   "kind": "release"
+  },
+  {
+   "source": "holiday-special",
+   "target": "quantumania",
+   "kind": "release"
+  },
+  {
+   "source": "quantumania",
+   "target": "guardians-3",
+   "kind": "release"
+  },
+  {
+   "source": "guardians-3",
+   "target": "secret-invasion",
+   "kind": "release"
+  },
+  {
+   "source": "secret-invasion",
+   "target": "loki-2",
+   "kind": "release"
+  },
+  {
+   "source": "loki-2",
+   "target": "marvels",
+   "kind": "release"
+  },
+  {
+   "source": "marvels",
+   "target": "what-if-2",
+   "kind": "release"
+  },
+  {
+   "source": "what-if-2",
+   "target": "echo",
+   "kind": "release"
+  },
+  {
+   "source": "echo",
+   "target": "deadpool-wolverine",
+   "kind": "release"
+  },
+  {
+   "source": "deadpool-wolverine",
+   "target": "agatha",
+   "kind": "release"
+  },
+  {
+   "source": "agatha",
+   "target": "what-if-3",
+   "kind": "release"
+  },
+  {
+   "source": "what-if-3",
+   "target": "friendly-neighborhood",
+   "kind": "release"
+  },
+  {
+   "source": "friendly-neighborhood",
+   "target": "brave-new-world",
+   "kind": "release"
+  },
+  {
+   "source": "brave-new-world",
+   "target": "daredevil-born-again",
+   "kind": "release"
+  },
+  {
+   "source": "daredevil-born-again",
+   "target": "thunderbolts",
+   "kind": "release"
+  },
+  {
+   "source": "thunderbolts",
+   "target": "ironheart",
+   "kind": "release"
+  },
+  {
+   "source": "ironheart",
+   "target": "fantastic-four",
+   "kind": "release"
+  },
+  {
+   "source": "fantastic-four",
+   "target": "eyes-of-wakanda",
+   "kind": "release"
+  },
+  {
+   "source": "eyes-of-wakanda",
+   "target": "marvel-zombies",
+   "kind": "release"
+  },
+  {
+   "source": "marvel-zombies",
+   "target": "wonder-man",
+   "kind": "release"
+  },
+  {
+   "source": "wonder-man",
+   "target": "daredevil-born-again-2",
+   "kind": "release"
+  },
+  {
+   "source": "daredevil-born-again-2",
+   "target": "punisher-last-kill",
+   "kind": "release"
+  },
+  {
+   "source": "punisher-last-kill",
+   "target": "brand-new-day",
+   "kind": "release"
+  },
+  {
+   "source": "brand-new-day",
+   "target": "visionquest",
+   "kind": "release"
+  },
+  {
+   "source": "visionquest",
+   "target": "doomsday",
+   "kind": "release"
+  },
+  {
+   "source": "doomsday",
+   "target": "secret-wars",
+   "kind": "release"
+  },
+  {
+   "source": "eyes-of-wakanda",
+   "target": "captain-america",
+   "kind": "story"
+  },
+  {
+   "source": "captain-america",
+   "target": "captain-marvel",
+   "kind": "story"
+  },
+  {
+   "source": "captain-marvel",
+   "target": "iron-man",
+   "kind": "story"
+  },
+  {
+   "source": "iron-man",
+   "target": "iron-man-2",
+   "kind": "story"
+  },
+  {
+   "source": "iron-man-2",
+   "target": "incredible-hulk",
+   "kind": "story"
+  },
+  {
+   "source": "incredible-hulk",
+   "target": "thor",
+   "kind": "story"
+  },
+  {
+   "source": "thor",
+   "target": "avengers",
+   "kind": "story"
+  },
+  {
+   "source": "avengers",
+   "target": "dark-world",
+   "kind": "story"
+  },
+  {
+   "source": "dark-world",
+   "target": "iron-man-3",
+   "kind": "story"
+  },
+  {
+   "source": "iron-man-3",
+   "target": "winter-soldier",
+   "kind": "story"
+  },
+  {
+   "source": "winter-soldier",
+   "target": "guardians",
+   "kind": "story"
+  },
+  {
+   "source": "guardians",
+   "target": "guardians-2",
+   "kind": "story"
+  },
+  {
+   "source": "guardians-2",
+   "target": "age-of-ultron",
+   "kind": "story"
+  },
+  {
+   "source": "age-of-ultron",
+   "target": "ant-man",
+   "kind": "story"
+  },
+  {
+   "source": "ant-man",
+   "target": "civil-war",
+   "kind": "story"
+  },
+  {
+   "source": "civil-war",
+   "target": "black-widow",
+   "kind": "story"
+  },
+  {
+   "source": "black-widow",
+   "target": "black-panther",
+   "kind": "story"
+  },
+  {
+   "source": "black-panther",
+   "target": "homecoming",
+   "kind": "story"
+  },
+  {
+   "source": "homecoming",
+   "target": "doctor-strange",
+   "kind": "story"
+  },
+  {
+   "source": "doctor-strange",
+   "target": "ragnarok",
+   "kind": "story"
+  },
+  {
+   "source": "ragnarok",
+   "target": "ant-man-wasp",
+   "kind": "story"
+  },
+  {
+   "source": "ant-man-wasp",
+   "target": "infinity-war",
+   "kind": "story"
+  },
+  {
+   "source": "infinity-war",
+   "target": "endgame",
+   "kind": "story"
+  },
+  {
+   "source": "endgame",
+   "target": "loki",
+   "kind": "story"
+  },
+  {
+   "source": "loki",
+   "target": "loki-2",
+   "kind": "story"
+  },
+  {
+   "source": "loki-2",
+   "target": "what-if",
+   "kind": "story"
+  },
+  {
+   "source": "what-if",
+   "target": "what-if-2",
+   "kind": "story"
+  },
+  {
+   "source": "what-if-2",
+   "target": "what-if-3",
+   "kind": "story"
+  },
+  {
+   "source": "what-if-3",
+   "target": "marvel-zombies",
+   "kind": "story"
+  },
+  {
+   "source": "marvel-zombies",
+   "target": "wandavision",
+   "kind": "story"
+  },
+  {
+   "source": "wandavision",
+   "target": "shang-chi",
+   "kind": "story"
+  },
+  {
+   "source": "shang-chi",
+   "target": "falcon-winter-soldier",
+   "kind": "story"
+  },
+  {
+   "source": "falcon-winter-soldier",
+   "target": "far-from-home",
+   "kind": "story"
+  },
+  {
+   "source": "far-from-home",
+   "target": "eternals",
+   "kind": "story"
+  },
+  {
+   "source": "eternals",
+   "target": "no-way-home",
+   "kind": "story"
+  },
+  {
+   "source": "no-way-home",
+   "target": "multiverse-of-madness",
+   "kind": "story"
+  },
+  {
+   "source": "multiverse-of-madness",
+   "target": "hawkeye",
+   "kind": "story"
+  },
+  {
+   "source": "hawkeye",
+   "target": "moon-knight",
+   "kind": "story"
+  },
+  {
+   "source": "moon-knight",
+   "target": "wakanda-forever",
+   "kind": "story"
+  },
+  {
+   "source": "wakanda-forever",
+   "target": "echo",
+   "kind": "story"
+  },
+  {
+   "source": "echo",
+   "target": "she-hulk",
+   "kind": "story"
+  },
+  {
+   "source": "she-hulk",
+   "target": "ms-marvel",
+   "kind": "story"
+  },
+  {
+   "source": "ms-marvel",
+   "target": "love-and-thunder",
+   "kind": "story"
+  },
+  {
+   "source": "love-and-thunder",
+   "target": "ironheart",
+   "kind": "story"
+  },
+  {
+   "source": "ironheart",
+   "target": "werewolf-by-night",
+   "kind": "story"
+  },
+  {
+   "source": "werewolf-by-night",
+   "target": "holiday-special",
+   "kind": "story"
+  },
+  {
+   "source": "holiday-special",
+   "target": "quantumania",
+   "kind": "story"
+  },
+  {
+   "source": "quantumania",
+   "target": "guardians-3",
+   "kind": "story"
+  },
+  {
+   "source": "guardians-3",
+   "target": "secret-invasion",
+   "kind": "story"
+  },
+  {
+   "source": "secret-invasion",
+   "target": "marvels",
+   "kind": "story"
+  },
+  {
+   "source": "marvels",
+   "target": "deadpool-wolverine",
+   "kind": "story"
+  },
+  {
+   "source": "deadpool-wolverine",
+   "target": "agatha",
+   "kind": "story"
+  },
+  {
+   "source": "agatha",
+   "target": "daredevil-born-again",
+   "kind": "story"
+  },
+  {
+   "source": "daredevil-born-again",
+   "target": "brave-new-world",
+   "kind": "story"
+  },
+  {
+   "source": "brave-new-world",
+   "target": "thunderbolts",
+   "kind": "story"
+  },
+  {
+   "source": "thunderbolts",
+   "target": "fantastic-four",
+   "kind": "story"
+  },
+  {
+   "source": "fantastic-four",
+   "target": "wonder-man",
+   "kind": "story"
+  },
+  {
+   "source": "wonder-man",
+   "target": "daredevil-born-again-2",
+   "kind": "story"
+  },
+  {
+   "source": "daredevil-born-again-2",
+   "target": "punisher-last-kill",
+   "kind": "story"
+  },
+  {
+   "source": "punisher-last-kill",
+   "target": "brand-new-day",
+   "kind": "story"
+  },
+  {
+   "source": "brand-new-day",
+   "target": "visionquest",
+   "kind": "story"
+  },
+  {
+   "source": "visionquest",
+   "target": "doomsday",
+   "kind": "story"
+  },
+  {
+   "source": "doomsday",
+   "target": "secret-wars",
+   "kind": "story"
+  },
+  {
+   "source": "iron-man",
+   "target": "avengers",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Nick Fury tells Tony Stark he is part of a bigger universe and raises the Avenger Initiative.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "iron-man-2",
+   "target": "thor",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Agent Coulson finds a large hammer in New Mexico.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "thor",
+   "target": "avengers",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Fury asks Erik Selvig to study the Tesseract while Loki secretly steers him.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "captain-america",
+   "target": "avengers",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Fury approaches Steve Rogers with a mission of worldwide consequence.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "avengers",
+   "target": "infinity-war",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "The Other reports the failed invasion to his master, Thanos.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "iron-man-3",
+   "target": "age-of-ultron",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Tony unloads on a dozing Bruce Banner.",
+   "theory": true,
+   "oneSource": false
+  },
+  {
+   "source": "dark-world",
+   "target": "guardians",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Sif and Volstagg hand the Aether to the Collector, who wants the other Stones.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "winter-soldier",
+   "target": "age-of-ultron",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Baron Strucker studies Loki's scepter and two enhanced twins.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "winter-soldier",
+   "target": "civil-war",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Bucky visits his own memorial at the Smithsonian.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "age-of-ultron",
+   "target": "infinity-war",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Thanos takes up the gauntlet and will collect the Stones himself.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "ant-man",
+   "target": "civil-war",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Steve Rogers and Sam Wilson are holding Bucky.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "civil-war",
+   "target": "black-panther",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Bucky, sheltered in Wakanda, goes back into cryosleep.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "civil-war",
+   "target": "homecoming",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Peter Parker tests the Spider-Signal in the gear Stark built.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "doctor-strange",
+   "target": "ragnarok",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Strange agrees to help Thor and Loki find Odin.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "guardians-2",
+   "target": "guardians-3",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Ayesha creates a new being she names Adam.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "homecoming",
+   "target": "brand-new-day",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Mac Gargan asks Toomes who Spider-Man really is.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "ragnarok",
+   "target": "infinity-war",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "A huge ship intercepts the Asgardians.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "black-panther",
+   "target": "infinity-war",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Bucky is recovering in Wakanda, ready for what comes next.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "ant-man-wasp",
+   "target": "endgame",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Scott is stranded in the Quantum Realm as his team turns to dust.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "deadpool",
+   "target": "deadpool-2",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Deadpool announces that Cable will be in the sequel.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "endgame",
+   "target": "doomsday",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Encore re-release (2026): Doom takes the Hulk from Banner's cell.",
+   "theory": false,
+   "oneSource": true
+  },
+  {
+   "source": "infinity-war",
+   "target": "captain-marvel",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Fury pages Captain Marvel just before he disappears.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "captain-marvel",
+   "target": "endgame",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Carol Danvers answers the pager and meets the Avengers.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "far-from-home",
+   "target": "no-way-home",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "J. Jonah Jameson exposes Spider-Man's identity to the world.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "far-from-home",
+   "target": "secret-invasion",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Fury and Hill are Skrulls in disguise while the real Fury is in space.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "wandavision",
+   "target": "multiverse-of-madness",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Wanda studies the Darkhold and hears her sons calling.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "wandavision",
+   "target": "marvels",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "A Skrull tells Monica Rambeau a friend of her mother wants to meet.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "loki",
+   "target": "loki-2",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "The series confirms Loki will return for a second season.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "what-if",
+   "target": "what-if-2",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Captain Carter finds the Hydra Stomper armor with someone inside.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "black-widow",
+   "target": "hawkeye",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Val sends Yelena after Clint Barton.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "shang-chi",
+   "target": "brand-new-day",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Wong, Banner and Carol study the rings; Banner's inhibitor device appears.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "no-way-home",
+   "target": "multiverse-of-madness",
+   "kind": "credits",
+   "slot": "end",
+   "text": "A trailer for Doctor Strange in the Multiverse of Madness.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "ms-marvel",
+   "target": "marvels",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Kamala's bangle swaps her with Carol Danvers.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "quantumania",
+   "target": "loki-2",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Loki and Mobius spot Victor Timely, a Kang variant.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "marvels",
+   "target": "doomsday",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Monica wakes in another universe, watched over by Hank McCoy (Beast).",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "echo",
+   "target": "daredevil-born-again",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Fisk sees New York has no front-runner for mayor.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "daredevil-born-again",
+   "target": "punisher-last-kill",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Frank Castle tricks a guard and starts breaking out.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "brave-new-world",
+   "target": "doomsday",
+   "kind": "credits",
+   "slot": "end",
+   "text": "The Leader warns Sam Wilson of an attack from other worlds.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "thunderbolts",
+   "target": "fantastic-four",
+   "kind": "credits",
+   "slot": "end",
+   "text": "A ship bearing a large \"4\" arrives from another dimension.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "thunderbolts",
+   "target": "doomsday",
+   "kind": "credits",
+   "slot": "end",
+   "text": "The New Avengers detect trouble from outside their universe.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "fantastic-four",
+   "target": "doomsday",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Doctor Doom sits with young Franklin Richards.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "brand-new-day",
+   "target": "doomsday",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Ned's tracker places Spider-Man in outer space.",
+   "theory": true,
+   "oneSource": false
+  },
+  {
+   "source": "visionquest",
+   "target": "doomsday",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Doom \"awakens\" Wanda at Mount Wundagore to claim her power.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "doomsday",
+   "target": "secret-wars",
+   "kind": "credits",
+   "slot": "end",
+   "text": "An army of Red Hulks rides dinosaurs across Battleworld.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "spider-man",
+   "target": "no-way-home",
+   "kind": "crossover",
+   "text": "Tobey Maguire's Peter Parker and his villains return."
+  },
+  {
+   "source": "spider-man-2",
+   "target": "no-way-home",
+   "kind": "crossover",
+   "text": "Doctor Octopus returns."
+  },
+  {
+   "source": "amazing-spider-man",
+   "target": "no-way-home",
+   "kind": "crossover",
+   "text": "Andrew Garfield's Peter Parker returns."
+  },
+  {
+   "source": "amazing-spider-man-2",
+   "target": "no-way-home",
+   "kind": "crossover",
+   "text": "Electro returns."
+  },
+  {
+   "source": "blade",
+   "target": "deadpool-wolverine",
+   "kind": "crossover",
+   "text": "Wesley Snipes returns as Blade."
+  },
+  {
+   "source": "daredevil",
+   "target": "deadpool-wolverine",
+   "kind": "crossover",
+   "text": "Jennifer Garner returns as Elektra."
+  },
+  {
+   "source": "x-men",
+   "target": "deadpool-wolverine",
+   "kind": "crossover",
+   "text": "Deadpool teams with a variant Wolverine."
+  },
+  {
+   "source": "logan",
+   "target": "deadpool-wolverine",
+   "kind": "crossover",
+   "text": "The story starts at Logan's grave."
+  },
+  {
+   "source": "deadpool",
+   "target": "deadpool-2",
+   "kind": "crossover",
+   "text": "Direct sequel."
+  },
+  {
+   "source": "deadpool-2",
+   "target": "deadpool-wolverine",
+   "kind": "crossover",
+   "text": "Wade's story continues."
+  },
+  {
+   "source": "fantastic-four-2005",
+   "target": "deadpool-wolverine",
+   "kind": "crossover",
+   "text": "Chris Evans returns as Johnny Storm."
+  },
+  {
+   "source": "x2",
+   "target": "doomsday",
+   "kind": "crossover",
+   "text": "The Fox-era X-Men join the Avengers crossover."
+  },
+  {
+   "source": "x-men-3",
+   "target": "marvels",
+   "kind": "crossover",
+   "text": "Kelsey Grammer debuts as Beast."
+  },
+  {
+   "source": "hulk",
+   "target": "incredible-hulk",
+   "kind": "crossover",
+   "text": "Reboot, not a sequel: shown for comparison."
+  }
+ ],
+ "loose": [
+  {
+   "from": "doctor-strange",
+   "slot": "end",
+   "text": "Mordo takes back a student's magic: there are too many sorcerers."
+  },
+  {
+   "from": "x-men-3",
+   "slot": "end",
+   "text": "Professor Xavier's mind turns up in another body."
+  },
+  {
+   "from": "no-way-home",
+   "slot": "mid",
+   "text": "Eddie Brock leaves a drop of the symbiote on the bar."
+  },
+  {
+   "from": "falcon-winter-soldier",
+   "slot": "mid",
+   "text": "Sharon Carter is pardoned and plans to sell government secrets."
+  },
+  {
+   "from": "shang-chi",
+   "slot": "end",
+   "text": "Xialing takes charge of the Ten Rings."
+  },
+  {
+   "from": "eternals",
+   "slot": "both",
+   "text": "Eros arrives, and an unseen voice (Blade) speaks to Dane Whitman."
+  },
+  {
+   "from": "moon-knight",
+   "slot": "mid",
+   "text": "Jake Lockley, a third alter, is still working for Khonshu."
+  },
+  {
+   "from": "multiverse-of-madness",
+   "slot": "mid",
+   "text": "Clea warns Strange of an incursion he caused."
+  },
+  {
+   "from": "love-and-thunder",
+   "slot": "mid",
+   "text": "Zeus sends Hercules to kill Thor."
+  },
+  {
+   "from": "she-hulk",
+   "slot": "mid",
+   "text": "Wong breaks Blonsky out of prison."
+  },
+  {
+   "from": "wakanda-forever",
+   "slot": "mid",
+   "text": "Shuri meets her nephew, T'Challa's son."
+  },
+  {
+   "from": "visionquest",
+   "slot": "mid",
+   "text": "Ultron has kept Jocasta's data drive."
+  }
+ ]
+}
