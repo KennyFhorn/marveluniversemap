@@ -4,7 +4,7 @@ import { useState } from 'react';
 import type { Graph, Title } from '@/lib/types';
 
 type Props = { title: Title; graph: Graph; spoilers: boolean; onPick: (id: string) => void; onClose: () => void };
-type Tease = { key: string; other: string | null; text: string; slot: string; theory?: boolean };
+type Tease = { key: string; other: string | null; text: string; slot: string; theory?: boolean; oneSource?: boolean };
 const SLOT: Record<string, string> = { mid: 'mid-credits', end: 'after the full credits', both: 'mid and end credits' };
 
 export default function Panel({ title, graph, spoilers, onPick, onClose }: Props) {
@@ -14,11 +14,11 @@ export default function Panel({ title, graph, spoilers, onPick, onClose }: Props
   const credits = graph.links.filter((l) => l.kind === 'credits');
 
   const out: Tease[] = [
-    ...credits.filter((l) => l.source === title.id).map((l) => ({ key: l.target, other: l.target, text: l.text!, slot: l.slot!, theory: l.theory })),
+    ...credits.filter((l) => l.source === title.id).map((l) => ({ key: l.target, other: l.target, text: l.text!, slot: l.slot!, theory: l.theory, oneSource: l.oneSource })),
     ...graph.loose.filter((l) => l.from === title.id).map((l) => ({ key: l.text, other: null, text: l.text, slot: l.slot })),
   ];
   const into: Tease[] = credits.filter((l) => l.target === title.id)
-    .map((l) => ({ key: l.source, other: l.source, text: l.text!, slot: l.slot!, theory: l.theory }));
+    .map((l) => ({ key: l.source, other: l.source, text: l.text!, slot: l.slot!, theory: l.theory, oneSource: l.oneSource }));
   const crossovers = graph.links.filter((l) => l.kind === 'crossover' && (l.source === title.id || l.target === title.id));
 
   const chip = (id: string) => (
@@ -34,6 +34,7 @@ export default function Panel({ title, graph, spoilers, onPick, onClose }: Props
             <div>
               {show ? <>{arrow} {t.other ? chip(t.other) : <span className="text-slate-400">Loose thread (not tied up yet)</span>}</> : 'Hidden tease'}
               {show && t.theory && <span className="ml-1 rounded bg-amber-500/20 px-1 text-xs text-amber-300">theory</span>}
+              {show && t.oneSource && <span className="ml-1 rounded bg-amber-500/20 px-1 text-xs text-amber-300">one source</span>}
             </div>
             <p className="text-slate-300">{show ? t.text : `A scene ${SLOT[t.slot]}.`}</p>
           </li>

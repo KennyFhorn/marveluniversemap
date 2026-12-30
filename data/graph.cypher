@@ -75,7 +75,7 @@ MERGE (t:Title {id: "wonder-man"}) SET t.title = "Wonder Man", t.type = "series"
 MERGE (t:Title {id: "daredevil-born-again-2"}) SET t.title = "Daredevil: Born Again (Season 2)", t.type = "series", t.released = date("2026-03-24"), t.imdb = "tt18923754";
 MERGE (t:Title {id: "punisher-last-kill"}) SET t.title = "The Punisher: One Last Kill", t.type = "special", t.released = date("2026-05-12"), t.imdb = "tt36042156";
 MERGE (t:Title {id: "brand-new-day"}) SET t.title = "Spider-Man: Brand New Day", t.type = "film", t.released = date("2026-07-31"), t.imdb = "tt22084616";
-MERGE (t:Title {id: "visionquest"}) SET t.title = "VisionQuest", t.type = "series", t.released = date("2026-10-14"), t.imdb = "tt23112594";
+MERGE (t:Title {id: "visionquest"}) SET t.title = "VisionQuest", t.type = "series", t.released = date("2026-10-13"), t.imdb = "tt23112594";
 MERGE (t:Title {id: "doomsday"}) SET t.title = "Avengers: Doomsday", t.type = "film", t.released = date("2026-12-18"), t.imdb = "tt21357150";
 MERGE (t:Title {id: "secret-wars"}) SET t.title = "Avengers: Secret Wars (upcoming)", t.type = "film", t.released = date("2027-12-17"), t.imdb = "tt21361444";
 MATCH (a:Title {id: "blade"}), (b:Title {id: "x-men"}) MERGE (a)-[r:RELEASE]->(b);
@@ -232,13 +232,15 @@ MATCH (a:Title {id: "winter-soldier"}), (b:Title {id: "civil-war"}) MERGE (a)-[r
 MATCH (a:Title {id: "age-of-ultron"}), (b:Title {id: "infinity-war"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Thanos takes up the gauntlet and will collect the Stones himself.";
 MATCH (a:Title {id: "ant-man"}), (b:Title {id: "civil-war"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Steve Rogers and Sam Wilson are holding Bucky.";
 MATCH (a:Title {id: "civil-war"}), (b:Title {id: "black-panther"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Bucky, sheltered in Wakanda, goes back into cryosleep.";
-MATCH (a:Title {id: "civil-war"}), (b:Title {id: "homecoming"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Peter Parker explores the web shooters Stark built.";
+MATCH (a:Title {id: "civil-war"}), (b:Title {id: "homecoming"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Peter Parker tests the Spider-Signal in the gear Stark built.";
 MATCH (a:Title {id: "doctor-strange"}), (b:Title {id: "ragnarok"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Strange agrees to help Thor and Loki find Odin.";
 MATCH (a:Title {id: "guardians-2"}), (b:Title {id: "guardians-3"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Ayesha creates a new being she names Adam.";
 MATCH (a:Title {id: "homecoming"}), (b:Title {id: "brand-new-day"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Mac Gargan asks Toomes who Spider-Man really is.";
 MATCH (a:Title {id: "ragnarok"}), (b:Title {id: "infinity-war"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "A huge ship intercepts the Asgardians.";
 MATCH (a:Title {id: "black-panther"}), (b:Title {id: "infinity-war"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Bucky is recovering in Wakanda, ready for what comes next.";
 MATCH (a:Title {id: "ant-man-wasp"}), (b:Title {id: "endgame"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Scott is stranded in the Quantum Realm as his team turns to dust.";
+MATCH (a:Title {id: "deadpool"}), (b:Title {id: "deadpool-2"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Deadpool announces that Cable will be in the sequel.";
+MATCH (a:Title {id: "endgame"}), (b:Title {id: "doomsday"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Encore re-release (2026): Doom takes the Hulk from Banner's cell.";
 MATCH (a:Title {id: "infinity-war"}), (b:Title {id: "captain-marvel"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Fury pages Captain Marvel just before he disappears.";
 MATCH (a:Title {id: "captain-marvel"}), (b:Title {id: "endgame"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Carol Danvers answers the pager and meets the Avengers.";
 MATCH (a:Title {id: "far-from-home"}), (b:Title {id: "no-way-home"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "J. Jonah Jameson exposes Spider-Man's identity to the world.";
@@ -254,7 +256,7 @@ MATCH (a:Title {id: "ms-marvel"}), (b:Title {id: "marvels"}) MERGE (a)-[r:CREDIT
 MATCH (a:Title {id: "quantumania"}), (b:Title {id: "loki-2"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Loki and Mobius spot Victor Timely, a Kang variant.";
 MATCH (a:Title {id: "marvels"}), (b:Title {id: "doomsday"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Monica wakes in another universe, watched over by Hank McCoy (Beast).";
 MATCH (a:Title {id: "echo"}), (b:Title {id: "daredevil-born-again"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Fisk sees New York has no front-runner for mayor.";
-MATCH (a:Title {id: "daredevil-born-again"}), (b:Title {id: "daredevil-born-again-2"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Frank Castle engineers his escape.";
+MATCH (a:Title {id: "daredevil-born-again"}), (b:Title {id: "punisher-last-kill"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "Frank Castle tricks a guard and starts breaking out.";
 MATCH (a:Title {id: "brave-new-world"}), (b:Title {id: "doomsday"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "The Leader warns Sam Wilson of an attack from other worlds.";
 MATCH (a:Title {id: "thunderbolts"}), (b:Title {id: "fantastic-four"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "A ship bearing a large \"4\" arrives from another dimension.";
 MATCH (a:Title {id: "thunderbolts"}), (b:Title {id: "doomsday"}) MERGE (a)-[r:CREDITS]->(b) SET r.text = "The New Avengers detect trouble from outside their universe.";
@@ -273,7 +275,6 @@ MATCH (a:Title {id: "logan"}), (b:Title {id: "deadpool-wolverine"}) MERGE (a)-[r
 MATCH (a:Title {id: "deadpool"}), (b:Title {id: "deadpool-2"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Direct sequel.";
 MATCH (a:Title {id: "deadpool-2"}), (b:Title {id: "deadpool-wolverine"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Wade's story continues.";
 MATCH (a:Title {id: "fantastic-four-2005"}), (b:Title {id: "deadpool-wolverine"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Chris Evans returns as Johnny Storm.";
-MATCH (a:Title {id: "x-men"}), (b:Title {id: "marvels"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Kelsey Grammer's Beast comes from the X-Men films.";
 MATCH (a:Title {id: "x2"}), (b:Title {id: "doomsday"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "The Fox-era X-Men join the Avengers crossover.";
 MATCH (a:Title {id: "x-men-3"}), (b:Title {id: "marvels"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Kelsey Grammer debuts as Beast.";
 MATCH (a:Title {id: "hulk"}), (b:Title {id: "incredible-hulk"}) MERGE (a)-[r:CROSSOVER]->(b) SET r.text = "Reboot, not a sequel: shown for comparison.";

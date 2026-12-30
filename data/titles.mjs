@@ -79,7 +79,7 @@ wonder-man|Wonder Man|series|mcu|2026-01-27|Wonder Man (miniseries)
 daredevil-born-again-2|Daredevil: Born Again (Season 2)|series|mcu|2026-03-24|Daredevil: Born Again season 2|tt18923754
 punisher-last-kill|The Punisher: One Last Kill|special|mcu|2026-05-12|The Punisher: One Last Kill
 brand-new-day|Spider-Man: Brand New Day|film|mcu|2026-07-31|Spider-Man: Brand New Day
-visionquest|VisionQuest|series|mcu|2026-10-14|VisionQuest
+visionquest|VisionQuest|series|mcu|2026-10-13|VisionQuest
 doomsday|Avengers: Doomsday|film|mcu|2026-12-18|Avengers: Doomsday
 secret-wars|Avengers: Secret Wars (upcoming)|film|mcu|2027-12-17|Avengers: Secret Wars
 `.trim().split('\n').map((line) => {
@@ -112,7 +112,7 @@ winter-soldier|civil-war|end|Bucky visits his own memorial at the Smithsonian.
 age-of-ultron|infinity-war|mid|Thanos takes up the gauntlet and will collect the Stones himself.
 ant-man|civil-war|end|Steve Rogers and Sam Wilson are holding Bucky.
 civil-war|black-panther|mid|Bucky, sheltered in Wakanda, goes back into cryosleep.
-civil-war|homecoming|end|Peter Parker explores the web shooters Stark built.
+civil-war|homecoming|end|Peter Parker tests the Spider-Signal in the gear Stark built.
 doctor-strange|ragnarok|mid|Strange agrees to help Thor and Loki find Odin.
 doctor-strange||end|Mordo takes back a student's magic: there are too many sorcerers.
 guardians-2|guardians-3|mid|Ayesha creates a new being she names Adam.
@@ -120,6 +120,10 @@ homecoming|brand-new-day|mid|Mac Gargan asks Toomes who Spider-Man really is.
 ragnarok|infinity-war|mid|A huge ship intercepts the Asgardians.
 black-panther|infinity-war|end|Bucky is recovering in Wakanda, ready for what comes next.
 ant-man-wasp|endgame|mid|Scott is stranded in the Quantum Realm as his team turns to dust.
+deadpool|deadpool-2|end|Deadpool announces that Cable will be in the sequel.
+x-men-3||end|Professor Xavier's mind turns up in another body.
+no-way-home||mid|Eddie Brock leaves a drop of the symbiote on the bar.
+endgame|doomsday|mid|Encore re-release (2026): Doom takes the Hulk from Banner's cell.|single
 infinity-war|captain-marvel|end|Fury pages Captain Marvel just before he disappears.
 captain-marvel|endgame|mid|Carol Danvers answers the pager and meets the Avengers.
 far-from-home|no-way-home|mid|J. Jonah Jameson exposes Spider-Man's identity to the world.
@@ -143,7 +147,7 @@ wakanda-forever||mid|Shuri meets her nephew, T'Challa's son.
 quantumania|loki-2|end|Loki and Mobius spot Victor Timely, a Kang variant.
 marvels|doomsday|mid|Monica wakes in another universe, watched over by Hank McCoy (Beast).
 echo|daredevil-born-again|mid|Fisk sees New York has no front-runner for mayor.
-daredevil-born-again|daredevil-born-again-2|mid|Frank Castle engineers his escape.
+daredevil-born-again|punisher-last-kill|end|Frank Castle tricks a guard and starts breaking out.
 brave-new-world|doomsday|end|The Leader warns Sam Wilson of an attack from other worlds.
 thunderbolts|fantastic-four|end|A ship bearing a large "4" arrives from another dimension.
 thunderbolts|doomsday|end|The New Avengers detect trouble from outside their universe.
@@ -154,7 +158,7 @@ visionquest||mid|Ultron has kept Jocasta's data drive.
 doomsday|secret-wars|end|An army of Red Hulks rides dinosaurs across Battleworld.
 `.trim().split('\n').map((line) => {
   const [from, to, slot, text, flag] = line.split('|');
-  return { from, to: to || null, slot, text, theory: flag === 'theory' };
+  return { from, to: to || null, slot, text, theory: flag === 'theory', oneSource: flag === 'single' };
 });
 
 // Story crossovers that are not end-credit teases. Off by default in the UI.
@@ -170,7 +174,6 @@ logan|deadpool-wolverine|The story starts at Logan's grave.
 deadpool|deadpool-2|Direct sequel.
 deadpool-2|deadpool-wolverine|Wade's story continues.
 fantastic-four-2005|deadpool-wolverine|Chris Evans returns as Johnny Storm.
-x-men|marvels|Kelsey Grammer's Beast comes from the X-Men films.
 x2|doomsday|The Fox-era X-Men join the Avengers crossover.
 x-men-3|marvels|Kelsey Grammer debuts as Beast.
 hulk|incredible-hulk|Reboot, not a sequel: shown for comparison.

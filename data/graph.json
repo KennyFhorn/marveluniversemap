@@ -1006,7 +1006,7 @@
    "title": "VisionQuest",
    "type": "series",
    "universe": "mcu",
-   "released": "2026-10-14",
+   "released": "2026-10-13",
    "releaseOrder": 78,
    "storyOrder": 62,
    "storyEstimated": false,
@@ -1758,7 +1758,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Nick Fury tells Tony Stark he is part of a bigger universe and raises the Avenger Initiative.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "iron-man-2",
@@ -1766,7 +1767,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Agent Coulson finds a large hammer in New Mexico.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "thor",
@@ -1774,7 +1776,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Fury asks Erik Selvig to study the Tesseract while Loki secretly steers him.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "captain-america",
@@ -1782,7 +1785,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Fury approaches Steve Rogers with a mission of worldwide consequence.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "avengers",
@@ -1790,7 +1794,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "The Other reports the failed invasion to his master, Thanos.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "iron-man-3",
@@ -1798,7 +1803,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Tony unloads on a dozing Bruce Banner.",
-   "theory": true
+   "theory": true,
+   "oneSource": false
   },
   {
    "source": "dark-world",
@@ -1806,7 +1812,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Sif and Volstagg hand the Aether to the Collector, who wants the other Stones.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "winter-soldier",
@@ -1814,7 +1821,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Baron Strucker studies Loki's scepter and two enhanced twins.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "winter-soldier",
@@ -1822,7 +1830,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Bucky visits his own memorial at the Smithsonian.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "age-of-ultron",
@@ -1830,7 +1839,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Thanos takes up the gauntlet and will collect the Stones himself.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "ant-man",
@@ -1838,7 +1848,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Steve Rogers and Sam Wilson are holding Bucky.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "civil-war",
@@ -1846,15 +1857,17 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Bucky, sheltered in Wakanda, goes back into cryosleep.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "civil-war",
    "target": "homecoming",
    "kind": "credits",
    "slot": "end",
-   "text": "Peter Parker explores the web shooters Stark built.",
-   "theory": false
+   "text": "Peter Parker tests the Spider-Signal in the gear Stark built.",
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "doctor-strange",
@@ -1862,7 +1875,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Strange agrees to help Thor and Loki find Odin.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "guardians-2",
@@ -1870,7 +1884,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Ayesha creates a new being she names Adam.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "homecoming",
@@ -1878,7 +1893,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Mac Gargan asks Toomes who Spider-Man really is.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "ragnarok",
@@ -1886,7 +1902,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "A huge ship intercepts the Asgardians.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "black-panther",
@@ -1894,7 +1911,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Bucky is recovering in Wakanda, ready for what comes next.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "ant-man-wasp",
@@ -1902,7 +1920,26 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Scott is stranded in the Quantum Realm as his team turns to dust.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "deadpool",
+   "target": "deadpool-2",
+   "kind": "credits",
+   "slot": "end",
+   "text": "Deadpool announces that Cable will be in the sequel.",
+   "theory": false,
+   "oneSource": false
+  },
+  {
+   "source": "endgame",
+   "target": "doomsday",
+   "kind": "credits",
+   "slot": "mid",
+   "text": "Encore re-release (2026): Doom takes the Hulk from Banner's cell.",
+   "theory": false,
+   "oneSource": true
   },
   {
    "source": "infinity-war",
@@ -1910,7 +1947,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Fury pages Captain Marvel just before he disappears.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "captain-marvel",
@@ -1918,7 +1956,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Carol Danvers answers the pager and meets the Avengers.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "far-from-home",
@@ -1926,7 +1965,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "J. Jonah Jameson exposes Spider-Man's identity to the world.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "far-from-home",
@@ -1934,7 +1974,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Fury and Hill are Skrulls in disguise while the real Fury is in space.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "wandavision",
@@ -1942,7 +1983,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Wanda studies the Darkhold and hears her sons calling.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "wandavision",
@@ -1950,7 +1992,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "A Skrull tells Monica Rambeau a friend of her mother wants to meet.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "loki",
@@ -1958,7 +2001,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "The series confirms Loki will return for a second season.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "what-if",
@@ -1966,7 +2010,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Captain Carter finds the Hydra Stomper armor with someone inside.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "black-widow",
@@ -1974,7 +2019,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Val sends Yelena after Clint Barton.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "shang-chi",
@@ -1982,7 +2028,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Wong, Banner and Carol study the rings; Banner's inhibitor device appears.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "no-way-home",
@@ -1990,7 +2037,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "A trailer for Doctor Strange in the Multiverse of Madness.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "ms-marvel",
@@ -1998,7 +2046,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Kamala's bangle swaps her with Carol Danvers.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "quantumania",
@@ -2006,7 +2055,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Loki and Mobius spot Victor Timely, a Kang variant.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "marvels",
@@ -2014,7 +2064,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Monica wakes in another universe, watched over by Hank McCoy (Beast).",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "echo",
@@ -2022,15 +2073,17 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Fisk sees New York has no front-runner for mayor.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "daredevil-born-again",
-   "target": "daredevil-born-again-2",
+   "target": "punisher-last-kill",
    "kind": "credits",
-   "slot": "mid",
-   "text": "Frank Castle engineers his escape.",
-   "theory": false
+   "slot": "end",
+   "text": "Frank Castle tricks a guard and starts breaking out.",
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "brave-new-world",
@@ -2038,7 +2091,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "The Leader warns Sam Wilson of an attack from other worlds.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "thunderbolts",
@@ -2046,7 +2100,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "A ship bearing a large \"4\" arrives from another dimension.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "thunderbolts",
@@ -2054,7 +2109,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "The New Avengers detect trouble from outside their universe.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "fantastic-four",
@@ -2062,7 +2118,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Doctor Doom sits with young Franklin Richards.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "brand-new-day",
@@ -2070,7 +2127,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "Ned's tracker places Spider-Man in outer space.",
-   "theory": true
+   "theory": true,
+   "oneSource": false
   },
   {
    "source": "visionquest",
@@ -2078,7 +2136,8 @@
    "kind": "credits",
    "slot": "mid",
    "text": "Doom \"awakens\" Wanda at Mount Wundagore to claim her power.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "doomsday",
@@ -2086,7 +2145,8 @@
    "kind": "credits",
    "slot": "end",
    "text": "An army of Red Hulks rides dinosaurs across Battleworld.",
-   "theory": false
+   "theory": false,
+   "oneSource": false
   },
   {
    "source": "spider-man",
@@ -2155,12 +2215,6 @@
    "text": "Chris Evans returns as Johnny Storm."
   },
   {
-   "source": "x-men",
-   "target": "marvels",
-   "kind": "crossover",
-   "text": "Kelsey Grammer's Beast comes from the X-Men films."
-  },
-  {
    "source": "x2",
    "target": "doomsday",
    "kind": "crossover",
@@ -2184,6 +2238,16 @@
    "from": "doctor-strange",
    "slot": "end",
    "text": "Mordo takes back a student's magic: there are too many sorcerers."
+  },
+  {
+   "from": "x-men-3",
+   "slot": "end",
+   "text": "Professor Xavier's mind turns up in another body."
+  },
+  {
+   "from": "no-way-home",
+   "slot": "mid",
+   "text": "Eddie Brock leaves a drop of the symbiote on the bar."
   },
   {
    "from": "falcon-winter-soldier",

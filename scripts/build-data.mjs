@@ -50,7 +50,7 @@ const nodes = byDate.map((t, i) => {
 const links = [];
 byDate.slice(1).forEach((t, i) => links.push({ source: byDate[i].id, target: t.id, kind: 'release' }));
 story.slice(1).forEach((s, i) => links.push({ source: story[i].id, target: s.id, kind: 'story' }));
-for (const c of credits) if (c.to) links.push({ source: c.from, target: c.to, kind: 'credits', slot: c.slot, text: c.text, theory: c.theory });
+for (const c of credits) if (c.to) links.push({ source: c.from, target: c.to, kind: 'credits', slot: c.slot, text: c.text, theory: c.theory, oneSource: c.oneSource });
 for (const c of crossovers) links.push({ source: c.from, target: c.to, kind: 'crossover', text: c.text });
 const loose = credits.filter((c) => !c.to).map(({ from, slot, text }) => ({ from, slot, text }));
 
