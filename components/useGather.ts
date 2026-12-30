@@ -198,7 +198,12 @@ export function useGather({ fg, nodes, links, saga, on, selected, flat, width, h
       const pinned = cluster.current?.pinned;
       if (!pinned) return;
       const l = lens(fg.current, pinned.seen.keys().next().value!);
-      for (const [n, p] of pinned.seen) place(n, l.toMap(p, l.reach / pinned.reach));
+      for (const [n, p] of pinned.seen) {
+        const q = l.toMap(p, l.reach / pinned.reach);
+        place(n, q);
+        // Move the card now as well: waiting for the next engine step leaves it a frame behind the camera.
+        (n as Sprite).__threeObj?.position.set(q.x, q.y, q.z);
+      }
     };
     controls.addEventListener('change', follow);
     return () => controls.removeEventListener('change', follow);
