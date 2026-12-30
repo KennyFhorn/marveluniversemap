@@ -22,43 +22,58 @@ type Options = {
   width: number;
   height: number;
   spread: React.RefObject<number>; // how far zooming has pulled the cards together
+  stars: React.RefObject<THREE.Object3D | null>;
   onDragSelect: (id: string) => void;
 };
 
-// In 3D the gathered cards are pinned to the camera, so they stay up front while the universe turns.
-// "seen" holds where each sits as the camera sees it; "reach" is the zoom distance at that moment.
-type Pinned = { reach: number; seen: Map<Node, Vec> };
+/* In 3D the gathered cards stay put in space and the camera turns, slides and zooms around them.
+   Everything else is moved along with the camera, so on screen the backdrop holds still. */
+type View = {
+  controls: Controls;
+  seenFrom: THREE.Matrix4; // where the camera was when the backdrop froze
+  position: THREE.Vector3;
+  quaternion: THREE.Quaternion;
+  up: THREE.Vector3;
+  target: THREE.Vector3;
+  panSpeed: number;
+  screen: Screen;
+  turn: number; // what rotation speed was multiplied by
+  backdrop: Map<Node, Vec>;
+};
+type Screen = { width: number; height: number };
+type Controls = {
+  target: THREE.Vector3; panSpeed: number; rotateSpeed: number; screen: Screen;
+  staticMoving: boolean; dynamicDampingFactor: number;
+};
 type Sprite = Node & { __threeObj?: THREE.Object3D };
 
-function lens(g: { camera: () => THREE.Camera; controls: () => { target: THREE.Vector3 } }, member: Node) {
-  const camera = g.camera(), group = (member as Sprite).__threeObj?.parent;
+// The movement the camera has made since the backdrop froze.
+function travel(camera: THREE.Camera, view: View) {
   camera.updateMatrixWorld();
+  return camera.matrixWorld.clone().multiply(view.seenFrom.clone().invert());
+}
+
+// Applies a movement made in the scene to a position in the cards' own coordinates.
+function carry(n: Node, p: Vec, movement: THREE.Matrix4): Vec {
+  const group = (n as Sprite).__threeObj?.parent;
   group?.updateMatrixWorld();
-  const reach = camera.position.distanceTo(g.controls().target);
-  return {
-    reach,
-    // Zooming moves the pinned cards nearer or farther by the same proportion.
-    toMap: (p: Vec, k: number): Vec => {
-      const v = camera.localToWorld(new THREE.Vector3(p.x, p.y, p.z * k));
-      group?.worldToLocal(v);
-      return { x: v.x, y: v.y, z: v.z };
-    },
-    toSeen: (p: Vec): Vec => {
-      const v = new THREE.Vector3(p.x, p.y, p.z);
-      group?.localToWorld(v);
-      camera.worldToLocal(v);
-      return { x: v.x, y: v.y, z: v.z };
-    },
-  };
+  const v = new THREE.Vector3(p.x, p.y, p.z);
+  group?.localToWorld(v);
+  v.applyMatrix4(movement);
+  group?.worldToLocal(v);
+  return { x: v.x, y: v.y, z: v.z };
 }
 
 const at = (n: Node): Vec => ({ x: n.x ?? 0, y: n.y ?? 0, z: n.z ?? 0 });
 const add = (a: Vec, b: Vec): Vec => ({ x: a.x + b.x, y: a.y + b.y, z: a.z + b.z });
 const place = (n: Node, p: Vec) => { n.x = n.fx = p.x; n.y = n.fy = p.y; n.z = n.fz = p.z; };
+// Moves the card now as well: waiting for the next engine step leaves it a frame behind the camera.
+const shift = (n: Node, p: Vec) => { place(n, p); (n as Sprite).__threeObj?.position.set(p.x, p.y, p.z); };
 
-export function useGather({ fg, nodes, links, saga, on, selected, flat, width, height, spread, onDragSelect }: Options) {
+export function useGather({ fg, nodes, links, saga, on, selected, flat, width, height, spread, stars, onDragSelect }: Options) {
   const homes = useRef(new Map<Node, Home>());
-  const cluster = useRef<{ id: string; strings: string; offsets: Map<Node, Vec>; pinned?: Pinned } | null>(null);
+  const cluster = useRef<{ id: string; strings: string; offsets: Map<Node, Vec> } | null>(null);
+  const view = useRef<View | null>(null);
   const frame = useRef(0);
   const strings = JSON.stringify([on, saga]);
 
@@ -70,30 +85,82 @@ export function useGather({ fg, nodes, links, saga, on, selected, flat, width, h
     const step = (now: number) => {
       const t = Math.min(1, (now - start) / 600);
       const e = 1 - (1 - t) ** 3;
+      const held = view.current;
+      const movement = held && travel(fg.current.camera(), held);
       for (const [n, target] of targets) {
         const a = from.get(n)!, b = target();
-        place(n, { x: a.x + (b.x - a.x) * e, y: a.y + (b.y - a.y) * e, z: a.z + (b.z - a.z) * e });
+        const p = { x: a.x + (b.x - a.x) * e, y: a.y + (b.y - a.y) * e, z: a.z + (b.z - a.z) * e };
+        place(n, movement && held.backdrop.has(n) ? carry(n, p, movement) : p);
       }
       if (t < 1) frame.current = requestAnimationFrame(step);
       else done?.();
     };
     frame.current = requestAnimationFrame(step);
-  }, []);
+  }, [fg]);
+
+  // Freeze the backdrop and turn the camera's pivot to the chosen title, "depth" straight ahead.
+  const hold = useCallback((members: Set<Node>, depth: number) => {
+    const camera: THREE.PerspectiveCamera = fg.current.camera(), controls: Controls = fg.current.controls();
+    camera.updateMatrixWorld();
+    view.current = {
+      controls,
+      seenFrom: camera.matrixWorld.clone(),
+      position: camera.position.clone(),
+      quaternion: camera.quaternion.clone(),
+      up: camera.up.clone(),
+      target: controls.target.clone(),
+      panSpeed: Math.abs(controls.panSpeed),
+      screen: { width: controls.screen.width, height: controls.screen.height },
+      turn: height / controls.screen.width,
+      backdrop: new Map([...homes.current].filter(([n]) => !members.has(n))),
+    };
+    // The pivot stays on the line of sight, so nothing jumps.
+    controls.target.copy(camera.position).add(camera.getWorldDirection(new THREE.Vector3()).multiplyScalar(depth));
+    // Sliding keeps up with the pointer or finger. The controls never learn the real screen size, so give it
+    // to them (square, so both directions match) and keep spinning as quick as before. A coasting slide adds
+    // up to 1 / damping times the drag.
+    controls.screen.width = controls.screen.height = height;
+    controls.rotateSpeed *= view.current.turn;
+    const coast = controls.staticMoving ? 1 : controls.dynamicDampingFactor;
+    controls.panSpeed = Math.sign(controls.panSpeed || 1) * coast * 2 * Math.tan((camera.fov * Math.PI) / 360);
+  }, [fg, height]);
+
+  // Puts the camera back where it was, taking the cards with it so nothing jumps on screen.
+  const unwind = useCallback(() => {
+    const held = view.current;
+    if (!held) return;
+    view.current = null;
+    stars.current?.position.set(0, 0, 0);
+    stars.current?.quaternion.identity();
+    const g = fg.current;
+    if (g?.controls?.() !== held.controls) return; // that 3D view is gone
+    const back = travel(g.camera(), held).invert();
+    for (const n of homes.current.keys()) shift(n, carry(n, at(n), back));
+    g.camera().position.copy(held.position);
+    g.camera().quaternion.copy(held.quaternion);
+    g.camera().up.copy(held.up);
+    held.controls.target.copy(held.target);
+    held.controls.panSpeed = Math.sign(held.controls.panSpeed) * held.panSpeed;
+    held.controls.rotateSpeed /= held.turn;
+    Object.assign(held.controls.screen, held.screen);
+  }, [fg, stars]);
 
   const release = useCallback(() => {
     if (!cluster.current) return;
     cluster.current = null;
+    unwind();
     const saved = [...homes.current];
     glide(new Map(saved.map(([n, home]) => [n, () => home])), () => {
       for (const [n, home] of saved) Object.assign(n, { fx: home.fx, fy: home.fy, fz: home.fz });
       homes.current.clear();
     });
-  }, [glide]);
+  }, [glide, unwind]);
 
   const gather = useCallback((id: string, dragged = false) => {
     const g = fg.current;
     const center = nodes.find((n) => n.id === id);
     if (!g || !center || center.x === undefined) return;
+    unwind(); // choosing another title starts again from the unturned view
 
     // Remember where everything was, and hold it all still so only the cluster moves.
     if (homes.current.size === 0)
@@ -166,53 +233,58 @@ export function useGather({ fg, nodes, links, saga, on, selected, flat, width, h
       for (const [n, offset] of offsets) targets.set(n, () => add(at(center), offset));
       if (!dragged) targets.set(center, () => middle);
     } else {
-      const seen = new Map<Node, Vec>([[center, { x: 0, y: 0, z: -distance }]]);
+      // Fixed spots in front of the camera as it is now.
+      const camera = g.camera(), group = (center as Sprite).__threeObj?.parent;
+      camera.updateMatrixWorld();
+      group?.updateMatrixWorld();
+      const spot = (u: number, v: number): Vec => {
+        const p = camera.localToWorld(new THREE.Vector3(u, v, -distance));
+        group?.worldToLocal(p);
+        return { x: p.x, y: p.y, z: p.z };
+      };
+      const spots = new Map<Node, Vec>([[center, spot(0, 0)]]);
       for (const { other, u, v } of slots) {
         const n = byId.get(other);
-        if (n) seen.set(n, { x: u, y: v, z: -distance });
+        if (n) spots.set(n, spot(u, v));
       }
-      const pinned = { reach: lens(g, center).reach, seen };
-      cluster.current.pinned = pinned;
-      for (const [n, p] of seen) targets.set(n, () => { const l = lens(g, center); return l.toMap(p, l.reach / pinned.reach); });
+      for (const [n, p] of spots) targets.set(n, () => p);
+      hold(new Set(spots.keys()), distance);
     }
     glide(targets);
-  }, [fg, nodes, links, saga, selected, on, flat, width, height, spread, strings, glide]);
+  }, [fg, nodes, links, saga, selected, on, flat, width, height, spread, strings, glide, hold, unwind]);
 
   // A new layout or view replaces the cards, so anything saved about the old ones is stale.
   useEffect(() => {
     cancelAnimationFrame(frame.current);
+    unwind();
     homes.current.clear();
     cluster.current = null;
-  }, [nodes]);
+  }, [nodes, unwind]);
 
   useEffect(() => {
     if (!selected) release();
     else if (cluster.current?.id !== selected || cluster.current.strings !== strings) gather(selected);
   }, [selected, strings, gather, release]);
 
-  // Keep the pinned cards in front of the camera as it spins, zooms or slides.
+  // Hold the backdrop and the stars still as the camera turns, zooms or slides.
   useEffect(() => {
     const controls = flat ? null : fg.current?.controls();
     if (!controls) return;
     const follow = () => {
-      const pinned = cluster.current?.pinned;
-      if (!pinned) return;
-      const l = lens(fg.current, pinned.seen.keys().next().value!);
-      for (const [n, p] of pinned.seen) {
-        const q = l.toMap(p, l.reach / pinned.reach);
-        place(n, q);
-        // Move the card now as well: waiting for the next engine step leaves it a frame behind the camera.
-        (n as Sprite).__threeObj?.position.set(q.x, q.y, q.z);
-      }
+      const held = view.current;
+      if (!held) return;
+      const movement = travel(fg.current.camera(), held);
+      for (const [n, home] of held.backdrop) shift(n, carry(n, home, movement));
+      stars.current?.position.setFromMatrixPosition(movement);
+      stars.current?.quaternion.setFromRotationMatrix(movement);
     };
     controls.addEventListener('change', follow);
     return () => controls.removeEventListener('change', follow);
-  }, [fg, nodes, flat]);
+  }, [fg, nodes, flat, stars]);
 
   // Dragging a title pulls its connections along behind it.
   const onDrag = useCallback((node: Node) => {
     const c = cluster.current;
-    if (c) c.pinned = undefined; // held by the mouse until the drag ends
     const member = c && [...c.offsets.keys()].includes(node);
     if (!c || (c.id !== node.id && !member)) gather(node.id, true);
     else if (c.id === node.id) for (const [n, offset] of c.offsets) place(n, add(at(node), offset));
@@ -222,18 +294,15 @@ export function useGather({ fg, nodes, links, saga, on, selected, flat, width, h
     const c = cluster.current;
     if (!c) return;
     place(node, at(node));
-    if (c.id === node.id) onDragSelect(node.id);
-    else if (c.offsets.has(node)) {
-      const center = nodes.find((n) => n.id === c.id)!;
+    const center = nodes.find((n) => n.id === c.id)!;
+    if (c.id === node.id) {
+      if (!flat) c.strings = ''; // in 3D a dropped title comes up front, the same as a clicked one
+      onDragSelect(node.id);
+    } else if (c.offsets.has(node)) {
       const p = at(node), q = at(center);
       c.offsets.set(node, { x: p.x - q.x, y: p.y - q.y, z: p.z - q.z });
     }
-    if (flat) return;
-    // Pin the cards again where they were dropped.
-    const center = nodes.find((n) => n.id === c.id)!;
-    const l = lens(fg.current, center);
-    c.pinned = { reach: l.reach, seen: new Map([center, ...c.offsets.keys()].map((n) => [n, l.toSeen(at(n))])) };
-  }, [fg, flat, nodes, onDragSelect]);
+  }, [flat, nodes, onDragSelect]);
 
   return { onDrag, onDragEnd };
 }
