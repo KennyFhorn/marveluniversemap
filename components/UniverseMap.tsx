@@ -258,7 +258,6 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
         order === 'story' ? (a.storyOrder ?? 999) - (b.storyOrder ?? 999) : a.releaseOrder - b.releaseOrder)
     : [];
   const current = table ? undefined : graph.nodes.find((n) => n.id === selected);
-  const first = graph.nodes.find((n) => (order === 'story' ? n.storyOrder : n.releaseOrder) === 1)!;
 
   // Stable between renders: a new function makes the library rebuild every card and its drag handling.
   const cardSprite = useCallback((n: GraphNode) => {
@@ -389,10 +388,6 @@ export default function UniverseMap({ graph }: { graph: Graph }) {
             <Toggle value={layout} onChange={setLayout} options={[['web', 'Web'], ['spiral', 'Spiral'], ['layers', 'Layers']]} />
             <p className="text-xs text-slate-400">Number and arrange by</p>
             <Toggle value={order} onChange={setOrder} options={[['release', 'Release'], ['story', 'Story']]} />
-            <p className="text-xs text-slate-400">
-              Card number = {order === 'story' ? 'in-universe story order' : 'release order'}. #1 is{' '}
-              <button onClick={() => { setTable(false); setSelected(first.id); }} className="text-sky-300 hover:underline">{first.title} ({first.released.slice(0, 4)})</button>.
-            </p>
             <p className="text-xs text-slate-400">Strings</p>
             {(Object.keys(STRINGS) as Kind[]).map((kind) => (
               <label key={kind} className="flex cursor-pointer items-center gap-2">
