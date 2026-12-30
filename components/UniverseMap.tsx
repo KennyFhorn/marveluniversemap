@@ -63,6 +63,9 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     else setOn({ ...on, [kind]: !on[kind] });
   };
   const [selected, setSelected] = useState<string | null>(null);
+  // The X on the details panel only puts the panel away; the gathered titles stay.
+  const [panelClosed, setPanelClosed] = useState(false);
+  useEffect(() => setPanelClosed(false), [selected]);
   const [spoilers, setSpoilers] = useState(false);
   const [query, setQuery] = useState('');
   const [picked, setPicked] = useState<{ kind: Suggestion['kind']; key: string } | null>(null);
@@ -344,7 +347,9 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     linkDirectionalParticleWidth: 2.4,
     // Clicking the chosen title again keeps it; only empty space, a right-click or Reset lets go.
     onNodeClick: (n: GraphNode) => {
-      if (!gesture.current.moved) setSelected(n.id);
+      if (gesture.current.moved) return;
+      setSelected(n.id);
+      setPanelClosed(false); // tapping the chosen title again brings its details back
     },
     onNodeDrag: onDrag,
     onNodeDragEnd: onDragEnd,
@@ -473,7 +478,7 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
       </header>
 
       {(touch || selected || picked) && !table && (
-        <button onClick={reset} className={`absolute right-3 top-3 rounded-lg border border-red-500 bg-slate-950/90 px-4 py-2 font-semibold uppercase tracking-wider text-white active:bg-red-600 ${current ? 'md:right-[21.5rem]' : ''}`}>
+        <button onClick={reset} className={`absolute right-3 top-3 rounded-lg border border-red-500 bg-slate-950/90 px-4 py-2 font-semibold uppercase tracking-wider text-white active:bg-red-600 ${current && !panelClosed ? 'md:right-[21.5rem]' : ''}`}>
           Reset
         </button>
       )}
@@ -484,7 +489,7 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
         </p>
       )}
 
-      {current && <Panel key={current.id} title={current} graph={graph} spoilers={spoilers} onPick={setSelected} onCharacter={(id) => pick('character', id)} onClose={() => setSelected(null)} />}
+      {current && !panelClosed && <Panel key={current.id} title={current} graph={graph} spoilers={spoilers} onPick={setSelected} onCharacter={(id) => pick('character', id)} onClose={() => setPanelClosed(true)} />}
     </main>
   );
 }
