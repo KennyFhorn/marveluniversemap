@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
@@ -16,7 +17,9 @@ export const viewport: Viewport = { themeColor: '#03040c' };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="bg-[#03040c] text-slate-100 antialiased">{children}</body>
+      <body className="bg-[#03040c] text-slate-100 antialiased">{children}
+        <Script src="/_vercel/insights/script.js" />
+      </body>
     </html>
   );
 }
