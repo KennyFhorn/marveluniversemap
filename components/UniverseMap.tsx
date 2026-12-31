@@ -196,9 +196,9 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     const sign = reverse ? -1 : 1;
     for (const speed of ['rotateSpeed', 'zoomSpeed', 'panSpeed']) controls[speed] = Math.abs(controls[speed]) * sign;
     if (touch) {
-      // Slower, and no coasting after the finger lifts.
+      // A swipe turns the map well over the distance of the finger, with no coasting after it lifts.
       controls.staticMoving = true;
-      controls.rotateSpeed = 0.5 * sign;
+      controls.rotateSpeed = 1.5 * sign;
       controls.zoomSpeed = 0.6 * sign;
     }
     const keys = (e: KeyboardEvent) => {
