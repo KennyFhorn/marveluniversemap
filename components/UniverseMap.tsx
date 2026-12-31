@@ -189,6 +189,13 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     return () => window.removeEventListener('pointerup', restore, true);
   }, [dims]);
 
+  // How far a drag or swipe turns the 3D map. Set apart from the effect below, so flipping the direction
+  // keeps the speed a gathered cluster has adjusted.
+  useEffect(() => {
+    const controls = dims === '3d' ? fg.current?.controls() : null;
+    if (controls) controls.rotateSpeed = touch ? 1.5 : 3;
+  }, [dims, touch]);
+
   // 3D only: Ctrl or Cmd turns a drag into a slide, Alt or Option into a zoom. Reverse flips directions.
   useEffect(() => {
     const controls = dims === '3d' ? fg.current?.controls() : null;
@@ -196,9 +203,8 @@ export default function UniverseMap({ graph: stored }: { graph: Graph }) {
     const sign = reverse ? -1 : 1;
     for (const speed of ['rotateSpeed', 'zoomSpeed', 'panSpeed']) controls[speed] = Math.abs(controls[speed]) * sign;
     if (touch) {
-      // Slower, and no coasting after the finger lifts.
+      // No coasting after the finger lifts.
       controls.staticMoving = true;
-      controls.rotateSpeed = 0.5 * sign;
       controls.zoomSpeed = 0.6 * sign;
     }
     const keys = (e: KeyboardEvent) => {
